@@ -1,0 +1,1001 @@
+worker_id,full_name,role,department,shift,skill_level,availability_status,overtime_hours,attendance_rate,hired_at
+WRK-0001,Operator 0001,Operator,Reliability,Morning,Junior,on_duty,8.1,93.7,2024-04-24T06:24:47Z
+WRK-0002,Operator 0002,Operator,Assembly,Afternoon,Lead,on_leave,1.4,96.5,2024-08-20T11:10:57Z
+WRK-0003,Operator 0003,Engineer,Packaging,Night,Junior,on_leave,2.0,99.2,2025-06-05T14:50:47Z
+WRK-0004,Operator 0004,Operator,Quality Assurance,Morning,Senior,on_duty,9.6,95.8,2024-12-01T16:30:08Z
+WRK-0005,Operator 0005,Technician,Forming,Night,Mid,on_duty,17.6,97.6,2026-07-14T00:25:34Z
+WRK-0006,Operator 0006,Operator,Packaging,Afternoon,Junior,on_duty,15.6,88.3,2024-08-13T10:40:39Z
+WRK-0007,Operator 0007,Technician,Reliability,Afternoon,Junior,on_leave,2.0,93.3,2024-11-25T04:24:25Z
+WRK-0008,Operator 0008,Engineer,Quality Assurance,Morning,Senior,on_duty,11.9,99.1,2026-06-29T03:38:07Z
+WRK-0009,Operator 0009,Technician,Assembly,Night,Junior,on_duty,14.8,90.5,2025-07-13T14:37:22Z
+WRK-0010,Operator 0010,Engineer,Packaging,Morning,Junior,on_duty,13.7,88.5,2024-03-18T09:17:31Z
+WRK-0011,Operator 0011,Operator,Quality Assurance,Night,Mid,off_shift,4.8,94.4,2025-08-24T08:43:22Z
+WRK-0012,Operator 0012,Technician,Quality Assurance,Night,Lead,on_duty,18.0,99.0,2024-05-14T12:52:00Z
+WRK-0013,Operator 0013,Operator,Quality Assurance,Night,Lead,on_duty,4.9,86.9,2024-10-30T13:29:45Z
+WRK-0014,Operator 0014,Engineer,Assembly,Morning,Mid,off_shift,17.3,96.4,2024-09-13T08:02:58Z
+WRK-0015,Operator 0015,Supervisor,Forming,Morning,Junior,on_duty,7.1,98.3,2024-02-27T10:23:01Z
+WRK-0016,Operator 0016,Engineer,Machining,Morning,Lead,on_duty,7.1,97.7,2024-07-27T18:03:00Z
+WRK-0017,Operator 0017,Manager,Assembly,Morning,Mid,on_leave,13.2,91.9,2024-09-14T01:59:28Z
+WRK-0018,Operator 0018,Engineer,Packaging,Night,Senior,on_duty,12.0,99.7,2025-03-12T02:56:16Z
+WRK-0019,Operator 0019,Admin,Assembly,Night,Junior,on_leave,15.9,99.0,2024-05-22T19:45:17Z
+WRK-0020,Operator 0020,Engineer,Packaging,Morning,Senior,on_duty,16.7,88.1,2026-10-31T01:12:04Z
+WRK-0021,Operator 0021,Technician,Machining,Afternoon,Mid,on_duty,5.4,95.0,2026-01-17T16:50:20Z
+WRK-0022,Operator 0022,Supervisor,Reliability,Night,Lead,on_duty,4.7,90.6,2026-02-28T14:25:04Z
+WRK-0023,Operator 0023,Admin,Reliability,Afternoon,Senior,on_duty,15.0,90.3,2024-08-21T16:28:15Z
+WRK-0024,Operator 0024,Engineer,Quality Assurance,Morning,Mid,on_duty,3.4,90.2,2026-10-22T02:14:00Z
+WRK-0025,Operator 0025,Manager,Forming,Night,Mid,on_duty,5.4,89.2,2024-03-05T00:01:11Z
+WRK-0026,Operator 0026,Operator,Packaging,Afternoon,Junior,off_shift,14.5,96.0,2026-03-30T22:28:11Z
+WRK-0027,Operator 0027,Engineer,Assembly,Night,Mid,on_duty,15.8,91.1,2025-05-23T15:07:45Z
+WRK-0028,Operator 0028,Operator,Packaging,Morning,Junior,on_duty,3.9,93.0,2026-08-13T10:40:28Z
+WRK-0029,Operator 0029,Supervisor,Reliability,Night,Junior,on_duty,14.4,95.5,2026-06-16T01:37:28Z
+WRK-0030,Operator 0030,Technician,Packaging,Afternoon,Lead,on_duty,10.0,89.7,2026-01-28T00:26:08Z
+WRK-0031,Operator 0031,Technician,Quality Assurance,Afternoon,Junior,on_duty,14.9,86.4,2024-12-05T07:03:10Z
+WRK-0032,Operator 0032,Operator,Quality Assurance,Afternoon,Junior,on_leave,2.9,95.4,2026-09-28T09:42:36Z
+WRK-0033,Operator 0033,Technician,Machining,Afternoon,Lead,on_duty,1.9,91.3,2024-09-17T15:36:14Z
+WRK-0034,Operator 0034,Supervisor,Quality Assurance,Night,Junior,on_duty,15.1,86.3,2025-08-27T02:28:17Z
+WRK-0035,Operator 0035,Manager,Machining,Afternoon,Lead,on_leave,7.9,89.3,2025-08-22T20:52:59Z
+WRK-0036,Operator 0036,Manager,Packaging,Morning,Junior,off_shift,2.6,89.2,2025-09-17T11:48:19Z
+WRK-0037,Operator 0037,Technician,Assembly,Afternoon,Junior,off_shift,14.0,97.4,2026-09-27T14:09:52Z
+WRK-0038,Operator 0038,Operator,Assembly,Night,Lead,on_duty,16.0,87.4,2025-07-27T21:17:04Z
+WRK-0039,Operator 0039,Engineer,Machining,Afternoon,Senior,off_shift,13.8,93.3,2024-04-18T17:46:20Z
+WRK-0040,Operator 0040,Operator,Quality Assurance,Afternoon,Mid,on_duty,1.5,97.6,2025-01-16T19:06:49Z
+WRK-0041,Operator 0041,Supervisor,Machining,Afternoon,Mid,on_duty,10.1,96.8,2025-04-21T11:29:51Z
+WRK-0042,Operator 0042,Operator,Packaging,Night,Junior,on_duty,12.7,91.3,2025-03-10T21:02:33Z
+WRK-0043,Operator 0043,Operator,Reliability,Night,Lead,on_leave,2.2,99.0,2025-10-28T08:18:26Z
+WRK-0044,Operator 0044,Manager,Forming,Night,Junior,on_leave,17.1,97.0,2026-07-12T20:31:25Z
+WRK-0045,Operator 0045,Technician,Quality Assurance,Night,Lead,on_duty,3.9,87.2,2025-01-11T04:28:50Z
+WRK-0046,Operator 0046,Operator,Assembly,Night,Lead,off_shift,11.9,98.9,2026-05-22T10:52:07Z
+WRK-0047,Operator 0047,Supervisor,Machining,Night,Junior,on_duty,6.4,98.6,2024-05-29T20:42:23Z
+WRK-0048,Operator 0048,Technician,Machining,Afternoon,Senior,off_shift,17.3,97.5,2024-06-17T01:04:25Z
+WRK-0049,Operator 0049,Operator,Packaging,Morning,Lead,on_duty,9.1,96.3,2026-08-10T08:02:48Z
+WRK-0050,Operator 0050,Technician,Machining,Morning,Mid,off_shift,14.7,88.0,2026-06-13T00:09:56Z
+WRK-0051,Operator 0051,Operator,Reliability,Afternoon,Junior,on_duty,0.4,93.0,2024-10-03T05:57:09Z
+WRK-0052,Operator 0052,Engineer,Reliability,Afternoon,Junior,on_duty,10.5,88.0,2024-08-12T06:39:55Z
+WRK-0053,Operator 0053,Operator,Packaging,Night,Lead,on_duty,5.6,89.5,2024-03-15T08:20:44Z
+WRK-0054,Operator 0054,Engineer,Quality Assurance,Night,Junior,on_duty,11.4,94.9,2024-10-13T03:30:06Z
+WRK-0055,Operator 0055,Supervisor,Forming,Afternoon,Senior,on_duty,7.0,96.9,2025-07-25T04:07:31Z
+WRK-0056,Operator 0056,Technician,Forming,Night,Mid,on_duty,6.8,90.6,2025-12-14T03:45:52Z
+WRK-0057,Operator 0057,Supervisor,Reliability,Night,Senior,on_duty,8.3,88.1,2026-06-12T13:40:59Z
+WRK-0058,Operator 0058,Operator,Machining,Afternoon,Lead,on_duty,8.5,99.7,2026-02-09T01:45:03Z
+WRK-0059,Operator 0059,Supervisor,Forming,Night,Junior,on_duty,13.5,88.8,2024-08-20T14:14:49Z
+WRK-0060,Operator 0060,Engineer,Machining,Afternoon,Junior,on_duty,13.8,86.7,2024-03-16T02:41:15Z
+WRK-0061,Operator 0061,Operator,Reliability,Morning,Senior,on_duty,4.2,89.0,2025-03-31T04:05:14Z
+WRK-0062,Operator 0062,Technician,Forming,Night,Mid,on_duty,16.5,88.4,2025-11-26T13:05:43Z
+WRK-0063,Operator 0063,Engineer,Assembly,Night,Mid,on_duty,16.8,95.0,2026-08-06T03:45:33Z
+WRK-0064,Operator 0064,Manager,Quality Assurance,Night,Senior,on_duty,11.7,98.0,2024-09-21T16:21:13Z
+WRK-0065,Operator 0065,Supervisor,Assembly,Afternoon,Junior,on_duty,17.9,94.0,2026-08-07T21:47:50Z
+WRK-0066,Operator 0066,Supervisor,Machining,Morning,Senior,off_shift,3.5,98.1,2026-01-23T03:16:10Z
+WRK-0067,Operator 0067,Operator,Quality Assurance,Afternoon,Junior,on_duty,17.3,94.6,2026-02-25T14:15:22Z
+WRK-0068,Operator 0068,Operator,Forming,Morning,Mid,on_duty,7.6,87.5,2025-05-29T19:47:21Z
+WRK-0069,Operator 0069,Technician,Forming,Afternoon,Mid,on_duty,2.2,91.2,2026-08-11T05:01:58Z
+WRK-0070,Operator 0070,Operator,Quality Assurance,Afternoon,Senior,on_duty,7.8,99.7,2026-03-06T21:25:46Z
+WRK-0071,Operator 0071,Supervisor,Quality Assurance,Night,Senior,on_duty,14.3,92.8,2024-04-06T15:46:34Z
+WRK-0072,Operator 0072,Technician,Reliability,Night,Lead,on_duty,10.7,87.9,2024-07-29T11:20:27Z
+WRK-0073,Operator 0073,Engineer,Quality Assurance,Morning,Lead,off_shift,17.7,87.2,2026-03-15T07:41:15Z
+WRK-0074,Operator 0074,Manager,Reliability,Morning,Lead,on_leave,10.4,94.7,2024-06-20T02:23:22Z
+WRK-0075,Operator 0075,Manager,Machining,Afternoon,Senior,off_shift,12.6,98.1,2026-09-24T08:02:24Z
+WRK-0076,Operator 0076,Admin,Reliability,Afternoon,Senior,on_duty,14.7,95.4,2024-05-09T22:10:50Z
+WRK-0077,Operator 0077,Manager,Assembly,Night,Mid,on_duty,12.2,98.7,2024-12-02T13:22:50Z
+WRK-0078,Operator 0078,Operator,Packaging,Night,Lead,on_duty,4.9,91.7,2026-01-22T14:26:59Z
+WRK-0079,Operator 0079,Manager,Machining,Morning,Senior,on_duty,10.6,88.6,2026-04-18T13:39:55Z
+WRK-0080,Operator 0080,Operator,Quality Assurance,Afternoon,Junior,off_shift,16.7,92.0,2025-09-10T22:06:34Z
+WRK-0081,Operator 0081,Operator,Quality Assurance,Night,Lead,on_duty,6.3,94.2,2025-12-24T23:11:18Z
+WRK-0082,Operator 0082,Technician,Reliability,Morning,Junior,on_leave,4.9,91.9,2024-04-19T15:41:53Z
+WRK-0083,Operator 0083,Technician,Assembly,Morning,Mid,on_duty,0.5,99.2,2025-06-23T04:50:36Z
+WRK-0084,Operator 0084,Technician,Reliability,Afternoon,Junior,on_leave,1.4,91.6,2025-10-05T18:47:44Z
+WRK-0085,Operator 0085,Engineer,Forming,Morning,Junior,on_duty,3.5,89.6,2024-11-04T10:01:03Z
+WRK-0086,Operator 0086,Engineer,Machining,Morning,Junior,off_shift,0.9,89.1,2025-12-18T15:11:08Z
+WRK-0087,Operator 0087,Admin,Quality Assurance,Afternoon,Senior,off_shift,9.1,97.8,2025-06-15T05:38:01Z
+WRK-0088,Operator 0088,Engineer,Quality Assurance,Night,Senior,on_duty,12.2,94.1,2024-10-18T09:28:33Z
+WRK-0089,Operator 0089,Technician,Quality Assurance,Morning,Senior,on_duty,7.0,94.3,2025-12-10T09:04:50Z
+WRK-0090,Operator 0090,Supervisor,Packaging,Afternoon,Lead,on_duty,12.8,90.8,2026-01-02T01:57:09Z
+WRK-0091,Operator 0091,Operator,Forming,Afternoon,Lead,on_duty,14.2,94.2,2024-12-17T05:12:53Z
+WRK-0092,Operator 0092,Operator,Reliability,Night,Mid,on_leave,2.7,90.0,2025-06-21T21:14:19Z
+WRK-0093,Operator 0093,Supervisor,Packaging,Night,Junior,on_duty,12.0,86.1,2025-12-08T05:59:31Z
+WRK-0094,Operator 0094,Operator,Forming,Morning,Lead,off_shift,1.8,97.3,2024-09-29T15:08:48Z
+WRK-0095,Operator 0095,Operator,Assembly,Morning,Senior,on_duty,7.0,95.3,2026-06-10T02:03:53Z
+WRK-0096,Operator 0096,Operator,Quality Assurance,Night,Lead,on_duty,13.9,92.1,2026-04-16T10:34:34Z
+WRK-0097,Operator 0097,Operator,Packaging,Night,Junior,on_duty,6.3,90.8,2025-11-20T15:12:18Z
+WRK-0098,Operator 0098,Engineer,Reliability,Afternoon,Junior,on_duty,6.0,92.6,2024-12-02T04:15:01Z
+WRK-0099,Operator 0099,Technician,Assembly,Afternoon,Mid,off_shift,6.7,99.2,2026-07-03T17:13:37Z
+WRK-0100,Operator 0100,Technician,Machining,Night,Junior,on_duty,16.8,88.8,2026-01-26T17:41:00Z
+WRK-0101,Operator 0101,Admin,Reliability,Morning,Lead,on_duty,11.9,96.4,2025-04-28T19:34:17Z
+WRK-0102,Operator 0102,Operator,Forming,Afternoon,Junior,on_leave,12.0,95.8,2026-11-02T08:51:21Z
+WRK-0103,Operator 0103,Manager,Assembly,Night,Mid,on_duty,14.4,96.2,2025-01-31T13:42:54Z
+WRK-0104,Operator 0104,Engineer,Assembly,Night,Lead,off_shift,13.2,91.3,2025-09-04T01:45:34Z
+WRK-0105,Operator 0105,Operator,Packaging,Afternoon,Mid,on_duty,12.6,87.2,2024-10-28T21:08:17Z
+WRK-0106,Operator 0106,Operator,Reliability,Night,Mid,on_duty,11.0,96.1,2024-08-17T04:04:41Z
+WRK-0107,Operator 0107,Operator,Assembly,Morning,Mid,off_shift,4.1,95.5,2024-07-05T19:38:58Z
+WRK-0108,Operator 0108,Operator,Reliability,Morning,Mid,off_shift,15.2,99.2,2024-12-27T15:13:52Z
+WRK-0109,Operator 0109,Technician,Forming,Night,Junior,on_duty,2.2,97.9,2025-11-20T15:21:31Z
+WRK-0110,Operator 0110,Technician,Assembly,Night,Junior,on_duty,14.3,95.7,2025-08-26T06:40:43Z
+WRK-0111,Operator 0111,Engineer,Packaging,Morning,Mid,on_duty,2.5,91.6,2024-03-15T15:05:24Z
+WRK-0112,Operator 0112,Manager,Reliability,Morning,Mid,on_duty,8.4,95.2,2025-07-06T04:22:49Z
+WRK-0113,Operator 0113,Engineer,Machining,Afternoon,Junior,on_duty,2.7,92.7,2024-09-04T04:40:55Z
+WRK-0114,Operator 0114,Engineer,Reliability,Morning,Mid,on_duty,13.7,92.8,2025-05-20T18:33:41Z
+WRK-0115,Operator 0115,Operator,Quality Assurance,Afternoon,Junior,on_duty,11.7,92.1,2025-01-14T11:24:07Z
+WRK-0116,Operator 0116,Admin,Forming,Afternoon,Junior,on_duty,16.3,94.8,2025-01-26T00:18:32Z
+WRK-0117,Operator 0117,Supervisor,Quality Assurance,Night,Lead,off_shift,5.3,91.5,2025-10-03T16:18:02Z
+WRK-0118,Operator 0118,Operator,Reliability,Afternoon,Mid,on_duty,10.3,87.2,2025-11-13T09:57:55Z
+WRK-0119,Operator 0119,Operator,Reliability,Morning,Senior,off_shift,4.3,92.5,2024-11-12T19:01:54Z
+WRK-0120,Operator 0120,Engineer,Machining,Afternoon,Senior,on_duty,7.9,89.9,2026-07-07T20:20:22Z
+WRK-0121,Operator 0121,Operator,Machining,Night,Mid,on_duty,10.1,91.9,2024-06-19T20:41:56Z
+WRK-0122,Operator 0122,Operator,Forming,Morning,Lead,on_duty,17.3,91.4,2026-08-31T12:25:25Z
+WRK-0123,Operator 0123,Engineer,Forming,Morning,Junior,off_shift,1.6,96.7,2025-05-13T14:51:38Z
+WRK-0124,Operator 0124,Engineer,Packaging,Night,Junior,off_shift,6.0,99.7,2025-01-17T04:18:17Z
+WRK-0125,Operator 0125,Technician,Quality Assurance,Night,Mid,off_shift,2.3,88.8,2026-02-02T11:53:43Z
+WRK-0126,Operator 0126,Operator,Machining,Morning,Mid,on_duty,6.1,89.7,2025-12-18T05:20:48Z
+WRK-0127,Operator 0127,Operator,Machining,Afternoon,Junior,on_leave,0.2,87.0,2025-04-22T16:31:57Z
+WRK-0128,Operator 0128,Supervisor,Assembly,Morning,Mid,on_leave,2.8,97.4,2025-11-26T08:37:45Z
+WRK-0129,Operator 0129,Manager,Quality Assurance,Morning,Lead,off_shift,17.7,91.7,2025-05-29T10:52:46Z
+WRK-0130,Operator 0130,Operator,Quality Assurance,Afternoon,Lead,on_duty,2.2,87.0,2026-05-03T19:45:21Z
+WRK-0131,Operator 0131,Engineer,Forming,Night,Junior,on_duty,0.5,98.4,2026-09-16T05:34:48Z
+WRK-0132,Operator 0132,Operator,Machining,Morning,Junior,on_leave,8.7,92.9,2025-08-27T01:58:00Z
+WRK-0133,Operator 0133,Operator,Reliability,Night,Senior,on_duty,16.1,98.9,2024-03-21T09:23:11Z
+WRK-0134,Operator 0134,Technician,Quality Assurance,Night,Mid,on_duty,8.0,88.8,2025-12-12T06:13:58Z
+WRK-0135,Operator 0135,Technician,Reliability,Night,Junior,off_shift,16.0,92.5,2026-03-18T02:05:16Z
+WRK-0136,Operator 0136,Engineer,Reliability,Afternoon,Senior,on_leave,9.5,89.1,2026-04-17T18:59:39Z
+WRK-0137,Operator 0137,Manager,Forming,Morning,Junior,off_shift,5.9,94.1,2026-03-27T15:09:08Z
+WRK-0138,Operator 0138,Engineer,Reliability,Morning,Junior,on_leave,14.5,99.2,2024-03-31T02:28:39Z
+WRK-0139,Operator 0139,Operator,Quality Assurance,Morning,Junior,on_duty,5.8,96.3,2024-09-25T06:34:45Z
+WRK-0140,Operator 0140,Engineer,Quality Assurance,Morning,Lead,on_duty,0.6,91.0,2025-12-22T20:33:08Z
+WRK-0141,Operator 0141,Technician,Assembly,Night,Junior,on_duty,7.1,93.7,2026-08-25T01:28:11Z
+WRK-0142,Operator 0142,Technician,Quality Assurance,Night,Mid,off_shift,4.0,88.4,2026-10-01T02:23:49Z
+WRK-0143,Operator 0143,Operator,Assembly,Afternoon,Lead,on_leave,1.6,92.5,2026-05-12T03:03:40Z
+WRK-0144,Operator 0144,Technician,Quality Assurance,Night,Senior,on_leave,3.8,93.9,2024-04-14T09:43:59Z
+WRK-0145,Operator 0145,Technician,Quality Assurance,Morning,Junior,off_shift,1.5,99.1,2026-10-10T21:52:21Z
+WRK-0146,Operator 0146,Operator,Machining,Morning,Mid,on_duty,4.7,96.7,2025-10-26T04:10:55Z
+WRK-0147,Operator 0147,Supervisor,Quality Assurance,Afternoon,Lead,off_shift,9.8,97.1,2026-07-25T07:06:55Z
+WRK-0148,Operator 0148,Technician,Packaging,Night,Junior,on_leave,11.8,92.8,2026-01-11T02:58:55Z
+WRK-0149,Operator 0149,Manager,Machining,Night,Lead,on_duty,16.3,92.1,2024-09-10T09:13:41Z
+WRK-0150,Operator 0150,Manager,Reliability,Night,Senior,on_duty,1.9,90.7,2025-12-22T08:30:55Z
+WRK-0151,Operator 0151,Operator,Quality Assurance,Night,Senior,on_duty,4.5,86.7,2026-02-17T23:29:14Z
+WRK-0152,Operator 0152,Supervisor,Reliability,Morning,Senior,on_duty,7.4,90.1,2025-03-16T11:05:00Z
+WRK-0153,Operator 0153,Technician,Assembly,Morning,Mid,on_duty,16.8,88.8,2024-12-31T14:31:42Z
+WRK-0154,Operator 0154,Engineer,Packaging,Night,Lead,on_duty,4.8,93.4,2026-03-18T12:23:04Z
+WRK-0155,Operator 0155,Supervisor,Packaging,Afternoon,Lead,on_duty,8.7,95.4,2026-04-21T22:26:50Z
+WRK-0156,Operator 0156,Operator,Packaging,Afternoon,Mid,on_leave,3.9,97.3,2025-04-11T15:02:43Z
+WRK-0157,Operator 0157,Operator,Assembly,Night,Junior,on_duty,17.5,92.7,2025-02-14T15:23:51Z
+WRK-0158,Operator 0158,Technician,Packaging,Morning,Senior,on_leave,11.8,99.3,2026-07-13T08:13:55Z
+WRK-0159,Operator 0159,Engineer,Forming,Afternoon,Lead,on_duty,9.0,92.3,2024-12-07T08:49:33Z
+WRK-0160,Operator 0160,Operator,Assembly,Afternoon,Lead,on_duty,7.3,95.9,2026-05-30T09:17:34Z
+WRK-0161,Operator 0161,Operator,Reliability,Afternoon,Junior,on_duty,16.0,87.3,2026-07-22T19:51:26Z
+WRK-0162,Operator 0162,Manager,Forming,Night,Senior,off_shift,17.9,89.0,2024-10-23T10:00:43Z
+WRK-0163,Operator 0163,Technician,Reliability,Afternoon,Lead,on_duty,13.1,93.9,2025-03-06T15:31:45Z
+WRK-0164,Operator 0164,Supervisor,Forming,Morning,Lead,on_leave,10.6,88.7,2026-01-03T22:35:41Z
+WRK-0165,Operator 0165,Manager,Forming,Morning,Senior,on_duty,17.1,96.9,2026-10-27T02:48:01Z
+WRK-0166,Operator 0166,Engineer,Assembly,Morning,Junior,on_duty,17.6,92.0,2026-01-13T15:44:24Z
+WRK-0167,Operator 0167,Technician,Quality Assurance,Night,Lead,on_duty,2.2,87.9,2024-12-11T22:54:34Z
+WRK-0168,Operator 0168,Technician,Forming,Afternoon,Senior,off_shift,15.7,96.8,2026-10-03T04:07:46Z
+WRK-0169,Operator 0169,Operator,Machining,Morning,Lead,on_leave,13.3,97.4,2024-03-15T08:09:15Z
+WRK-0170,Operator 0170,Technician,Forming,Morning,Junior,on_leave,14.2,87.0,2025-05-23T15:03:21Z
+WRK-0171,Operator 0171,Supervisor,Assembly,Morning,Lead,on_duty,10.0,89.9,2024-11-16T19:08:29Z
+WRK-0172,Operator 0172,Operator,Machining,Night,Senior,on_leave,17.3,96.0,2026-02-04T07:41:56Z
+WRK-0173,Operator 0173,Technician,Assembly,Morning,Senior,on_duty,11.6,97.2,2025-09-15T13:30:21Z
+WRK-0174,Operator 0174,Technician,Assembly,Morning,Junior,on_leave,10.0,88.0,2026-04-22T01:52:40Z
+WRK-0175,Operator 0175,Engineer,Forming,Afternoon,Lead,on_duty,14.7,99.2,2025-05-26T10:23:31Z
+WRK-0176,Operator 0176,Operator,Packaging,Morning,Mid,off_shift,1.0,98.9,2024-02-09T07:45:29Z
+WRK-0177,Operator 0177,Operator,Quality Assurance,Afternoon,Mid,on_leave,6.9,89.5,2026-03-26T00:05:06Z
+WRK-0178,Operator 0178,Technician,Packaging,Night,Senior,off_shift,13.7,95.7,2026-03-25T05:05:00Z
+WRK-0179,Operator 0179,Supervisor,Machining,Night,Mid,on_duty,0.9,97.0,2026-10-22T01:22:42Z
+WRK-0180,Operator 0180,Technician,Machining,Morning,Mid,off_shift,5.0,88.6,2025-02-15T15:49:42Z
+WRK-0181,Operator 0181,Operator,Reliability,Night,Junior,on_duty,8.9,96.1,2026-04-11T18:57:47Z
+WRK-0182,Operator 0182,Technician,Reliability,Night,Junior,on_leave,13.9,99.1,2026-05-29T08:02:45Z
+WRK-0183,Operator 0183,Operator,Reliability,Afternoon,Junior,on_duty,12.1,94.1,2026-02-07T09:12:44Z
+WRK-0184,Operator 0184,Supervisor,Quality Assurance,Afternoon,Mid,off_shift,14.4,96.1,2025-08-26T11:51:38Z
+WRK-0185,Operator 0185,Technician,Reliability,Afternoon,Mid,on_leave,17.7,90.2,2026-01-19T06:30:48Z
+WRK-0186,Operator 0186,Technician,Packaging,Afternoon,Lead,on_duty,11.1,96.3,2026-08-05T19:46:01Z
+WRK-0187,Operator 0187,Technician,Assembly,Afternoon,Lead,on_duty,11.7,86.2,2025-06-28T17:24:43Z
+WRK-0188,Operator 0188,Technician,Forming,Afternoon,Junior,off_shift,4.6,87.9,2024-06-18T01:10:32Z
+WRK-0189,Operator 0189,Technician,Reliability,Night,Senior,on_duty,15.5,89.0,2024-09-03T16:02:50Z
+WRK-0190,Operator 0190,Supervisor,Quality Assurance,Night,Senior,off_shift,0.1,92.4,2025-01-30T05:41:56Z
+WRK-0191,Operator 0191,Technician,Packaging,Afternoon,Senior,on_leave,12.1,95.3,2025-10-19T16:41:43Z
+WRK-0192,Operator 0192,Engineer,Quality Assurance,Night,Mid,on_duty,1.1,87.5,2024-07-20T00:40:58Z
+WRK-0193,Operator 0193,Operator,Quality Assurance,Morning,Lead,on_leave,10.5,92.7,2025-02-07T07:48:17Z
+WRK-0194,Operator 0194,Supervisor,Assembly,Afternoon,Junior,on_duty,14.7,94.9,2026-07-10T11:08:11Z
+WRK-0195,Operator 0195,Operator,Quality Assurance,Night,Junior,on_duty,17.2,92.5,2024-08-28T10:41:19Z
+WRK-0196,Operator 0196,Operator,Quality Assurance,Night,Senior,on_duty,5.8,94.8,2025-07-05T02:54:24Z
+WRK-0197,Operator 0197,Operator,Machining,Night,Mid,on_duty,13.5,97.2,2025-07-25T13:45:43Z
+WRK-0198,Operator 0198,Technician,Forming,Night,Junior,on_duty,1.0,87.9,2026-09-22T18:31:15Z
+WRK-0199,Operator 0199,Operator,Packaging,Morning,Lead,on_duty,15.2,98.3,2026-08-11T11:55:59Z
+WRK-0200,Operator 0200,Operator,Packaging,Night,Lead,on_duty,17.0,97.6,2024-06-11T04:51:40Z
+WRK-0201,Operator 0201,Technician,Packaging,Night,Senior,on_duty,16.0,88.9,2025-10-26T17:06:14Z
+WRK-0202,Operator 0202,Manager,Assembly,Afternoon,Junior,on_leave,12.3,92.8,2026-03-16T22:28:09Z
+WRK-0203,Operator 0203,Technician,Quality Assurance,Afternoon,Senior,on_duty,9.4,94.1,2025-06-27T19:38:52Z
+WRK-0204,Operator 0204,Supervisor,Assembly,Morning,Senior,on_duty,5.3,95.0,2024-11-05T11:00:11Z
+WRK-0205,Operator 0205,Operator,Packaging,Morning,Mid,on_duty,4.8,92.2,2026-04-04T08:44:34Z
+WRK-0206,Operator 0206,Supervisor,Assembly,Morning,Mid,on_duty,4.2,89.8,2026-04-06T21:37:51Z
+WRK-0207,Operator 0207,Technician,Packaging,Afternoon,Mid,on_duty,5.1,99.4,2024-06-29T16:00:17Z
+WRK-0208,Operator 0208,Engineer,Assembly,Afternoon,Senior,on_duty,8.5,90.2,2025-05-11T19:37:19Z
+WRK-0209,Operator 0209,Operator,Machining,Morning,Junior,on_duty,13.6,89.7,2025-12-03T09:24:57Z
+WRK-0210,Operator 0210,Operator,Forming,Morning,Junior,on_duty,13.2,93.1,2025-12-21T19:10:41Z
+WRK-0211,Operator 0211,Technician,Machining,Night,Senior,on_duty,14.4,94.9,2024-12-08T21:04:08Z
+WRK-0212,Operator 0212,Operator,Assembly,Afternoon,Lead,on_duty,12.2,96.7,2026-02-12T20:37:04Z
+WRK-0213,Operator 0213,Supervisor,Assembly,Night,Lead,on_duty,13.6,96.1,2026-01-13T00:34:45Z
+WRK-0214,Operator 0214,Admin,Quality Assurance,Morning,Junior,on_duty,10.7,91.4,2026-09-12T16:45:12Z
+WRK-0215,Operator 0215,Operator,Packaging,Night,Mid,on_duty,5.2,89.0,2025-08-23T19:49:57Z
+WRK-0216,Operator 0216,Engineer,Packaging,Afternoon,Senior,on_duty,12.7,88.0,2025-10-31T02:17:45Z
+WRK-0217,Operator 0217,Technician,Quality Assurance,Morning,Mid,on_duty,17.7,93.8,2026-05-28T08:47:14Z
+WRK-0218,Operator 0218,Operator,Packaging,Morning,Mid,on_duty,15.5,86.9,2024-12-04T19:37:53Z
+WRK-0219,Operator 0219,Engineer,Forming,Morning,Junior,on_duty,5.2,98.0,2026-07-18T13:41:51Z
+WRK-0220,Operator 0220,Technician,Assembly,Afternoon,Senior,on_duty,11.5,97.8,2026-02-10T10:13:19Z
+WRK-0221,Operator 0221,Technician,Packaging,Morning,Junior,on_duty,4.2,98.6,2026-05-03T06:59:50Z
+WRK-0222,Operator 0222,Technician,Reliability,Morning,Lead,on_leave,6.0,96.0,2024-11-21T06:30:17Z
+WRK-0223,Operator 0223,Technician,Assembly,Night,Senior,on_leave,10.1,92.5,2026-10-31T12:06:03Z
+WRK-0224,Operator 0224,Supervisor,Forming,Afternoon,Junior,on_leave,17.9,93.9,2024-10-01T17:46:01Z
+WRK-0225,Operator 0225,Technician,Machining,Morning,Mid,on_duty,17.1,89.0,2025-11-07T19:16:47Z
+WRK-0226,Operator 0226,Technician,Quality Assurance,Morning,Junior,on_duty,0.2,90.2,2025-07-11T01:50:08Z
+WRK-0227,Operator 0227,Operator,Quality Assurance,Morning,Senior,off_shift,15.8,90.7,2025-05-06T21:59:59Z
+WRK-0228,Operator 0228,Operator,Assembly,Night,Lead,on_leave,17.2,93.3,2025-12-11T10:44:58Z
+WRK-0229,Operator 0229,Supervisor,Machining,Afternoon,Senior,on_duty,14.5,97.4,2025-01-15T12:24:48Z
+WRK-0230,Operator 0230,Supervisor,Machining,Afternoon,Junior,on_leave,4.9,99.1,2025-04-02T08:01:24Z
+WRK-0231,Operator 0231,Technician,Quality Assurance,Afternoon,Junior,on_duty,10.8,96.7,2024-11-09T07:20:13Z
+WRK-0232,Operator 0232,Operator,Assembly,Morning,Senior,on_duty,11.2,96.7,2025-08-06T20:04:26Z
+WRK-0233,Operator 0233,Operator,Forming,Night,Lead,on_duty,10.5,98.6,2025-06-04T21:05:14Z
+WRK-0234,Operator 0234,Engineer,Packaging,Afternoon,Senior,on_duty,3.8,90.8,2024-03-25T20:54:03Z
+WRK-0235,Operator 0235,Operator,Machining,Afternoon,Senior,on_duty,6.2,93.4,2024-06-02T06:15:49Z
+WRK-0236,Operator 0236,Supervisor,Reliability,Morning,Senior,on_leave,14.7,98.9,2024-04-06T15:53:27Z
+WRK-0237,Operator 0237,Engineer,Reliability,Morning,Senior,on_duty,5.1,98.0,2025-08-11T20:38:56Z
+WRK-0238,Operator 0238,Technician,Reliability,Afternoon,Junior,on_duty,3.5,91.3,2024-10-17T00:30:12Z
+WRK-0239,Operator 0239,Supervisor,Machining,Morning,Lead,on_leave,3.6,97.4,2025-07-27T07:33:56Z
+WRK-0240,Operator 0240,Operator,Quality Assurance,Morning,Lead,on_duty,12.9,90.6,2026-05-14T19:31:40Z
+WRK-0241,Operator 0241,Operator,Reliability,Morning,Senior,on_duty,17.3,92.3,2026-04-26T02:33:27Z
+WRK-0242,Operator 0242,Operator,Reliability,Night,Lead,on_duty,3.7,99.8,2025-04-11T05:28:21Z
+WRK-0243,Operator 0243,Operator,Quality Assurance,Afternoon,Lead,off_shift,8.1,98.9,2026-07-16T02:54:54Z
+WRK-0244,Operator 0244,Operator,Packaging,Morning,Mid,on_leave,5.3,99.9,2026-03-17T08:06:02Z
+WRK-0245,Operator 0245,Engineer,Quality Assurance,Morning,Junior,on_duty,4.6,94.6,2026-08-07T00:41:42Z
+WRK-0246,Operator 0246,Technician,Machining,Afternoon,Junior,on_duty,0.1,88.8,2026-07-23T04:51:06Z
+WRK-0247,Operator 0247,Supervisor,Quality Assurance,Night,Lead,on_duty,16.0,91.8,2024-08-03T14:09:56Z
+WRK-0248,Operator 0248,Operator,Forming,Afternoon,Junior,on_duty,5.4,98.0,2025-01-28T14:57:45Z
+WRK-0249,Operator 0249,Technician,Assembly,Night,Senior,on_duty,12.8,89.2,2025-09-01T22:41:30Z
+WRK-0250,Operator 0250,Technician,Quality Assurance,Morning,Junior,on_duty,16.5,88.4,2026-03-23T08:55:14Z
+WRK-0251,Operator 0251,Operator,Machining,Morning,Lead,on_duty,8.1,95.5,2024-03-23T04:28:34Z
+WRK-0252,Operator 0252,Technician,Assembly,Night,Junior,on_duty,1.4,89.5,2026-10-27T23:13:41Z
+WRK-0253,Operator 0253,Operator,Assembly,Night,Junior,on_duty,17.1,86.4,2024-02-22T08:15:15Z
+WRK-0254,Operator 0254,Technician,Quality Assurance,Morning,Lead,off_shift,16.4,87.6,2025-04-08T19:14:47Z
+WRK-0255,Operator 0255,Supervisor,Reliability,Night,Mid,on_duty,2.0,99.5,2025-06-11T09:44:21Z
+WRK-0256,Operator 0256,Technician,Assembly,Night,Senior,on_duty,6.7,91.2,2025-06-17T12:41:32Z
+WRK-0257,Operator 0257,Supervisor,Machining,Night,Junior,on_duty,14.8,90.6,2025-04-05T00:39:44Z
+WRK-0258,Operator 0258,Technician,Forming,Afternoon,Mid,on_leave,2.8,94.3,2025-04-19T01:07:03Z
+WRK-0259,Operator 0259,Operator,Machining,Night,Lead,on_duty,9.0,94.6,2024-04-13T13:41:23Z
+WRK-0260,Operator 0260,Supervisor,Assembly,Night,Mid,on_duty,10.4,100.0,2025-04-01T06:28:08Z
+WRK-0261,Operator 0261,Technician,Packaging,Afternoon,Mid,on_duty,5.7,90.5,2025-06-18T22:54:06Z
+WRK-0262,Operator 0262,Manager,Forming,Morning,Junior,on_duty,15.0,94.4,2026-01-02T17:49:05Z
+WRK-0263,Operator 0263,Operator,Machining,Morning,Mid,on_duty,10.3,90.2,2026-02-04T01:40:33Z
+WRK-0264,Operator 0264,Operator,Machining,Night,Senior,off_shift,15.3,99.8,2026-05-04T09:30:04Z
+WRK-0265,Operator 0265,Operator,Packaging,Afternoon,Senior,on_duty,12.7,93.8,2026-01-15T07:17:12Z
+WRK-0266,Operator 0266,Operator,Assembly,Afternoon,Mid,on_leave,7.5,90.1,2024-07-19T01:46:04Z
+WRK-0267,Operator 0267,Supervisor,Reliability,Night,Senior,on_duty,2.9,99.9,2026-09-16T15:11:03Z
+WRK-0268,Operator 0268,Operator,Reliability,Morning,Mid,off_shift,11.7,95.7,2024-08-14T01:41:50Z
+WRK-0269,Operator 0269,Manager,Forming,Night,Lead,on_leave,6.5,95.0,2026-02-18T18:29:04Z
+WRK-0270,Operator 0270,Operator,Reliability,Night,Mid,on_duty,8.6,93.8,2026-02-08T20:01:57Z
+WRK-0271,Operator 0271,Operator,Packaging,Morning,Senior,on_duty,2.3,97.5,2025-11-21T08:18:59Z
+WRK-0272,Operator 0272,Operator,Quality Assurance,Night,Senior,off_shift,14.1,99.4,2024-10-05T07:33:55Z
+WRK-0273,Operator 0273,Supervisor,Machining,Night,Junior,off_shift,14.9,95.0,2024-07-20T12:10:35Z
+WRK-0274,Operator 0274,Manager,Quality Assurance,Night,Mid,on_duty,17.6,99.9,2025-01-30T18:22:53Z
+WRK-0275,Operator 0275,Operator,Quality Assurance,Morning,Senior,on_duty,10.9,99.4,2024-06-15T07:51:43Z
+WRK-0276,Operator 0276,Engineer,Packaging,Morning,Mid,on_duty,4.0,88.4,2024-12-20T18:16:01Z
+WRK-0277,Operator 0277,Operator,Assembly,Morning,Lead,on_duty,16.3,96.7,2024-05-11T00:08:09Z
+WRK-0278,Operator 0278,Supervisor,Quality Assurance,Afternoon,Mid,on_duty,0.2,98.7,2024-04-26T08:43:30Z
+WRK-0279,Operator 0279,Engineer,Assembly,Morning,Lead,off_shift,7.5,87.6,2024-04-17T21:14:47Z
+WRK-0280,Operator 0280,Supervisor,Assembly,Afternoon,Junior,on_leave,6.9,88.7,2025-05-09T02:24:37Z
+WRK-0281,Operator 0281,Manager,Forming,Night,Senior,on_duty,10.0,88.4,2026-02-09T04:00:55Z
+WRK-0282,Operator 0282,Technician,Reliability,Afternoon,Lead,on_duty,6.2,93.4,2025-05-28T11:20:01Z
+WRK-0283,Operator 0283,Engineer,Packaging,Afternoon,Mid,on_duty,8.2,87.1,2024-04-24T11:36:00Z
+WRK-0284,Operator 0284,Engineer,Quality Assurance,Morning,Senior,on_duty,12.1,88.6,2026-03-24T14:37:15Z
+WRK-0285,Operator 0285,Admin,Reliability,Morning,Lead,off_shift,9.7,89.7,2025-02-11T15:06:51Z
+WRK-0286,Operator 0286,Operator,Quality Assurance,Morning,Lead,off_shift,0.2,96.5,2025-08-16T11:26:57Z
+WRK-0287,Operator 0287,Operator,Quality Assurance,Night,Junior,on_duty,2.8,89.0,2026-02-10T15:26:18Z
+WRK-0288,Operator 0288,Technician,Assembly,Night,Junior,on_duty,0.5,99.0,2026-03-24T14:33:14Z
+WRK-0289,Operator 0289,Technician,Packaging,Morning,Mid,off_shift,17.2,87.5,2024-08-24T16:16:17Z
+WRK-0290,Operator 0290,Operator,Assembly,Morning,Senior,on_duty,5.3,94.9,2025-01-17T13:54:10Z
+WRK-0291,Operator 0291,Operator,Forming,Morning,Mid,on_duty,15.6,92.8,2026-01-24T03:21:15Z
+WRK-0292,Operator 0292,Operator,Reliability,Morning,Junior,on_duty,9.7,88.0,2024-11-08T12:27:07Z
+WRK-0293,Operator 0293,Technician,Assembly,Afternoon,Mid,on_duty,10.1,90.6,2024-05-19T12:36:15Z
+WRK-0294,Operator 0294,Operator,Reliability,Morning,Junior,on_leave,3.4,95.7,2026-02-16T00:42:22Z
+WRK-0295,Operator 0295,Technician,Reliability,Afternoon,Lead,on_duty,1.5,94.1,2024-11-09T01:37:39Z
+WRK-0296,Operator 0296,Supervisor,Reliability,Afternoon,Junior,on_duty,9.2,89.6,2024-06-08T12:22:43Z
+WRK-0297,Operator 0297,Operator,Quality Assurance,Morning,Senior,on_leave,4.1,92.9,2025-12-02T08:42:07Z
+WRK-0298,Operator 0298,Technician,Packaging,Morning,Mid,off_shift,17.5,88.0,2026-09-01T10:38:59Z
+WRK-0299,Operator 0299,Operator,Forming,Night,Mid,on_leave,13.5,88.2,2025-05-04T23:19:00Z
+WRK-0300,Operator 0300,Technician,Machining,Morning,Lead,on_duty,1.8,90.4,2025-10-11T19:54:24Z
+WRK-0301,Operator 0301,Technician,Quality Assurance,Night,Lead,on_duty,6.0,89.6,2024-04-09T12:43:54Z
+WRK-0302,Operator 0302,Admin,Packaging,Morning,Senior,on_duty,12.7,90.8,2026-09-28T08:50:47Z
+WRK-0303,Operator 0303,Technician,Quality Assurance,Night,Junior,on_leave,12.4,96.5,2026-02-22T03:03:41Z
+WRK-0304,Operator 0304,Engineer,Forming,Afternoon,Mid,off_shift,11.1,86.3,2026-03-02T08:51:33Z
+WRK-0305,Operator 0305,Operator,Reliability,Night,Mid,on_duty,17.1,95.1,2026-05-01T06:57:36Z
+WRK-0306,Operator 0306,Operator,Reliability,Night,Senior,on_leave,1.0,87.5,2024-04-08T22:58:09Z
+WRK-0307,Operator 0307,Operator,Quality Assurance,Afternoon,Lead,on_duty,15.9,99.8,2024-11-15T20:44:39Z
+WRK-0308,Operator 0308,Manager,Reliability,Night,Lead,on_duty,10.5,87.4,2024-11-05T02:14:47Z
+WRK-0309,Operator 0309,Technician,Machining,Morning,Lead,on_duty,14.7,94.1,2025-07-07T22:08:42Z
+WRK-0310,Operator 0310,Technician,Packaging,Morning,Junior,off_shift,1.4,96.6,2024-08-14T01:04:54Z
+WRK-0311,Operator 0311,Engineer,Packaging,Morning,Senior,on_duty,2.1,87.0,2025-04-22T09:07:48Z
+WRK-0312,Operator 0312,Technician,Packaging,Afternoon,Mid,on_duty,14.6,90.7,2025-08-10T11:41:58Z
+WRK-0313,Operator 0313,Technician,Machining,Morning,Senior,on_duty,12.8,93.6,2024-03-29T03:42:48Z
+WRK-0314,Operator 0314,Engineer,Machining,Night,Lead,on_duty,5.3,97.7,2026-04-07T03:21:20Z
+WRK-0315,Operator 0315,Supervisor,Packaging,Night,Lead,on_duty,7.4,92.1,2024-07-16T17:04:01Z
+WRK-0316,Operator 0316,Operator,Forming,Morning,Mid,on_duty,13.9,89.3,2025-06-07T15:04:33Z
+WRK-0317,Operator 0317,Engineer,Machining,Afternoon,Lead,on_duty,13.5,95.9,2026-10-08T16:41:11Z
+WRK-0318,Operator 0318,Operator,Reliability,Night,Mid,on_duty,13.2,86.4,2026-07-05T09:13:47Z
+WRK-0319,Operator 0319,Technician,Quality Assurance,Afternoon,Lead,on_duty,17.3,96.1,2026-05-18T19:40:01Z
+WRK-0320,Operator 0320,Operator,Quality Assurance,Night,Junior,on_duty,15.6,88.2,2025-10-18T05:36:09Z
+WRK-0321,Operator 0321,Technician,Forming,Morning,Mid,off_shift,10.7,92.7,2025-02-01T04:29:23Z
+WRK-0322,Operator 0322,Operator,Quality Assurance,Morning,Senior,on_leave,14.8,91.4,2026-03-29T09:12:15Z
+WRK-0323,Operator 0323,Operator,Reliability,Morning,Senior,off_shift,13.6,90.6,2026-01-07T20:05:56Z
+WRK-0324,Operator 0324,Engineer,Machining,Night,Senior,off_shift,10.4,94.1,2025-12-26T18:32:33Z
+WRK-0325,Operator 0325,Operator,Quality Assurance,Morning,Lead,on_duty,3.2,92.7,2024-09-03T05:31:31Z
+WRK-0326,Operator 0326,Engineer,Forming,Afternoon,Junior,on_leave,11.5,98.1,2025-06-14T15:15:03Z
+WRK-0327,Operator 0327,Operator,Reliability,Afternoon,Junior,off_shift,11.2,95.4,2026-01-08T08:11:21Z
+WRK-0328,Operator 0328,Technician,Quality Assurance,Morning,Junior,on_duty,3.3,92.2,2025-01-09T07:50:25Z
+WRK-0329,Operator 0329,Operator,Quality Assurance,Afternoon,Lead,on_duty,14.2,86.9,2025-08-11T10:03:25Z
+WRK-0330,Operator 0330,Technician,Quality Assurance,Morning,Lead,on_duty,14.2,86.3,2024-06-10T02:34:21Z
+WRK-0331,Operator 0331,Operator,Assembly,Morning,Mid,on_duty,14.9,87.5,2024-06-19T07:13:19Z
+WRK-0332,Operator 0332,Supervisor,Assembly,Night,Lead,on_duty,10.7,97.8,2024-08-04T12:55:38Z
+WRK-0333,Operator 0333,Supervisor,Machining,Night,Lead,on_duty,17.2,89.8,2025-09-19T15:08:48Z
+WRK-0334,Operator 0334,Operator,Forming,Afternoon,Junior,on_duty,3.3,93.6,2024-08-23T00:13:49Z
+WRK-0335,Operator 0335,Engineer,Packaging,Morning,Mid,on_duty,16.6,93.2,2025-08-07T21:20:03Z
+WRK-0336,Operator 0336,Engineer,Packaging,Morning,Lead,on_leave,3.8,91.3,2024-05-09T10:38:22Z
+WRK-0337,Operator 0337,Technician,Reliability,Night,Lead,on_duty,6.6,93.8,2024-07-31T19:59:12Z
+WRK-0338,Operator 0338,Operator,Machining,Night,Mid,off_shift,1.6,97.5,2024-09-26T11:50:43Z
+WRK-0339,Operator 0339,Technician,Reliability,Afternoon,Lead,off_shift,5.5,94.8,2025-02-21T21:53:49Z
+WRK-0340,Operator 0340,Engineer,Assembly,Afternoon,Mid,on_duty,0.8,95.3,2026-10-12T03:30:42Z
+WRK-0341,Operator 0341,Operator,Reliability,Night,Mid,on_duty,9.8,99.3,2026-06-22T19:53:10Z
+WRK-0342,Operator 0342,Supervisor,Packaging,Night,Senior,on_leave,8.1,94.2,2024-03-23T23:19:48Z
+WRK-0343,Operator 0343,Engineer,Packaging,Night,Junior,off_shift,10.7,90.3,2024-06-14T00:54:32Z
+WRK-0344,Operator 0344,Operator,Forming,Afternoon,Lead,on_duty,13.8,86.2,2026-05-09T10:24:16Z
+WRK-0345,Operator 0345,Operator,Assembly,Morning,Senior,on_duty,3.1,89.8,2024-10-19T20:16:19Z
+WRK-0346,Operator 0346,Manager,Machining,Morning,Senior,on_duty,16.4,93.8,2025-02-05T07:27:28Z
+WRK-0347,Operator 0347,Operator,Quality Assurance,Night,Junior,on_duty,4.6,98.4,2025-07-24T03:57:50Z
+WRK-0348,Operator 0348,Supervisor,Packaging,Morning,Senior,off_shift,10.0,87.2,2026-10-16T15:22:21Z
+WRK-0349,Operator 0349,Supervisor,Reliability,Night,Mid,on_duty,17.3,88.1,2026-04-26T23:09:42Z
+WRK-0350,Operator 0350,Technician,Forming,Night,Senior,on_duty,4.9,91.6,2024-03-16T02:07:37Z
+WRK-0351,Operator 0351,Technician,Machining,Afternoon,Junior,off_shift,15.4,90.3,2024-09-23T22:06:12Z
+WRK-0352,Operator 0352,Operator,Assembly,Night,Mid,on_duty,17.4,91.0,2026-08-18T12:51:48Z
+WRK-0353,Operator 0353,Operator,Forming,Afternoon,Lead,on_duty,14.1,92.1,2025-12-13T04:24:20Z
+WRK-0354,Operator 0354,Engineer,Machining,Morning,Lead,on_leave,16.7,95.4,2025-11-14T15:45:38Z
+WRK-0355,Operator 0355,Engineer,Reliability,Night,Senior,on_leave,17.7,88.9,2024-12-09T08:22:55Z
+WRK-0356,Operator 0356,Operator,Packaging,Morning,Junior,off_shift,3.7,96.3,2025-05-14T13:34:51Z
+WRK-0357,Operator 0357,Operator,Quality Assurance,Afternoon,Lead,on_duty,14.9,93.6,2024-08-29T04:55:07Z
+WRK-0358,Operator 0358,Engineer,Forming,Afternoon,Lead,on_duty,1.1,86.8,2024-07-20T18:11:24Z
+WRK-0359,Operator 0359,Supervisor,Reliability,Morning,Junior,on_duty,4.4,98.5,2024-05-15T13:32:36Z
+WRK-0360,Operator 0360,Technician,Forming,Morning,Mid,on_leave,1.6,91.3,2026-05-26T23:00:05Z
+WRK-0361,Operator 0361,Operator,Assembly,Afternoon,Junior,on_duty,14.4,96.5,2024-02-07T00:58:34Z
+WRK-0362,Operator 0362,Operator,Reliability,Afternoon,Lead,on_duty,4.3,95.3,2024-03-08T11:59:18Z
+WRK-0363,Operator 0363,Operator,Machining,Morning,Lead,on_duty,6.9,89.9,2026-01-12T07:11:11Z
+WRK-0364,Operator 0364,Technician,Machining,Afternoon,Lead,off_shift,0.1,95.7,2025-07-12T19:47:47Z
+WRK-0365,Operator 0365,Operator,Quality Assurance,Morning,Senior,on_duty,11.6,86.9,2025-12-20T02:08:41Z
+WRK-0366,Operator 0366,Operator,Reliability,Afternoon,Senior,on_duty,10.7,89.0,2025-07-02T00:00:41Z
+WRK-0367,Operator 0367,Supervisor,Assembly,Afternoon,Junior,on_duty,12.6,98.6,2025-11-16T12:10:33Z
+WRK-0368,Operator 0368,Operator,Assembly,Morning,Junior,on_duty,13.0,87.4,2025-01-04T18:13:58Z
+WRK-0369,Operator 0369,Supervisor,Packaging,Night,Junior,on_duty,1.2,95.9,2026-09-24T13:57:30Z
+WRK-0370,Operator 0370,Supervisor,Packaging,Afternoon,Lead,off_shift,9.6,97.9,2025-08-28T23:12:10Z
+WRK-0371,Operator 0371,Engineer,Packaging,Morning,Senior,off_shift,14.2,92.4,2025-05-24T06:56:25Z
+WRK-0372,Operator 0372,Manager,Reliability,Night,Senior,on_leave,14.1,86.7,2025-04-24T06:34:52Z
+WRK-0373,Operator 0373,Technician,Machining,Night,Junior,on_duty,12.7,98.0,2026-04-07T10:38:32Z
+WRK-0374,Operator 0374,Operator,Assembly,Afternoon,Junior,on_leave,17.3,96.1,2024-06-09T09:01:33Z
+WRK-0375,Operator 0375,Operator,Packaging,Night,Mid,on_duty,11.6,93.7,2026-10-22T09:22:18Z
+WRK-0376,Operator 0376,Operator,Packaging,Night,Junior,on_leave,14.5,88.3,2024-07-03T12:18:55Z
+WRK-0377,Operator 0377,Manager,Forming,Night,Mid,on_duty,8.2,96.4,2026-10-22T10:08:03Z
+WRK-0378,Operator 0378,Operator,Machining,Night,Lead,on_leave,9.4,96.8,2024-03-28T16:42:26Z
+WRK-0379,Operator 0379,Operator,Forming,Afternoon,Junior,off_shift,0.6,89.2,2024-03-17T16:24:41Z
+WRK-0380,Operator 0380,Operator,Reliability,Night,Lead,on_duty,8.4,87.2,2025-03-17T23:35:41Z
+WRK-0381,Operator 0381,Engineer,Machining,Morning,Senior,on_duty,2.1,97.0,2024-04-19T12:41:47Z
+WRK-0382,Operator 0382,Supervisor,Machining,Morning,Junior,off_shift,9.0,98.6,2026-08-06T14:40:31Z
+WRK-0383,Operator 0383,Engineer,Assembly,Morning,Senior,off_shift,3.9,93.1,2024-09-16T07:56:01Z
+WRK-0384,Operator 0384,Engineer,Reliability,Night,Lead,on_duty,0.2,88.0,2025-06-24T11:12:12Z
+WRK-0385,Operator 0385,Technician,Forming,Night,Senior,on_duty,9.6,95.0,2025-11-12T19:58:45Z
+WRK-0386,Operator 0386,Technician,Assembly,Afternoon,Junior,on_duty,10.7,92.7,2025-07-22T17:41:39Z
+WRK-0387,Operator 0387,Operator,Packaging,Night,Mid,off_shift,18.0,93.1,2026-02-19T02:07:41Z
+WRK-0388,Operator 0388,Operator,Quality Assurance,Night,Lead,on_duty,17.3,91.7,2025-01-18T18:47:49Z
+WRK-0389,Operator 0389,Supervisor,Machining,Afternoon,Senior,on_duty,10.6,86.9,2025-01-01T09:24:07Z
+WRK-0390,Operator 0390,Engineer,Quality Assurance,Night,Mid,off_shift,11.8,91.4,2026-06-09T19:11:22Z
+WRK-0391,Operator 0391,Technician,Quality Assurance,Afternoon,Senior,off_shift,14.8,90.3,2025-03-02T01:44:34Z
+WRK-0392,Operator 0392,Operator,Quality Assurance,Night,Lead,on_duty,12.0,96.9,2024-08-12T14:22:56Z
+WRK-0393,Operator 0393,Operator,Assembly,Morning,Mid,on_duty,0.1,99.0,2025-03-07T06:25:53Z
+WRK-0394,Operator 0394,Engineer,Quality Assurance,Afternoon,Junior,on_duty,8.7,91.2,2026-09-25T23:26:27Z
+WRK-0395,Operator 0395,Engineer,Reliability,Afternoon,Junior,on_duty,12.5,96.0,2025-07-25T05:40:19Z
+WRK-0396,Operator 0396,Technician,Forming,Morning,Lead,on_duty,8.7,89.4,2024-11-19T06:41:27Z
+WRK-0397,Operator 0397,Operator,Quality Assurance,Afternoon,Senior,on_duty,10.5,87.8,2026-05-25T10:52:51Z
+WRK-0398,Operator 0398,Operator,Packaging,Afternoon,Senior,on_duty,17.8,86.5,2025-08-06T05:58:38Z
+WRK-0399,Operator 0399,Engineer,Packaging,Afternoon,Junior,on_duty,6.2,93.3,2024-03-23T12:52:12Z
+WRK-0400,Operator 0400,Supervisor,Forming,Night,Mid,on_leave,2.0,98.0,2025-08-18T00:00:32Z
+WRK-0401,Operator 0401,Engineer,Quality Assurance,Morning,Senior,off_shift,6.3,90.3,2024-08-27T17:21:37Z
+WRK-0402,Operator 0402,Operator,Machining,Morning,Senior,on_leave,2.2,97.0,2024-08-06T23:34:38Z
+WRK-0403,Operator 0403,Admin,Reliability,Night,Junior,on_duty,2.8,95.8,2025-11-28T22:29:53Z
+WRK-0404,Operator 0404,Supervisor,Forming,Morning,Lead,on_leave,13.8,94.7,2024-10-25T00:50:58Z
+WRK-0405,Operator 0405,Operator,Forming,Afternoon,Junior,off_shift,12.6,94.5,2026-06-16T16:38:51Z
+WRK-0406,Operator 0406,Technician,Forming,Morning,Mid,off_shift,6.2,89.3,2026-02-02T11:55:44Z
+WRK-0407,Operator 0407,Engineer,Quality Assurance,Morning,Lead,on_duty,13.2,98.3,2025-01-28T17:31:03Z
+WRK-0408,Operator 0408,Manager,Reliability,Afternoon,Lead,on_duty,17.8,94.7,2026-05-29T08:18:54Z
+WRK-0409,Operator 0409,Operator,Quality Assurance,Morning,Junior,on_duty,17.3,100.0,2024-03-09T01:34:25Z
+WRK-0410,Operator 0410,Technician,Forming,Night,Senior,off_shift,10.0,95.1,2024-04-02T05:21:06Z
+WRK-0411,Operator 0411,Operator,Machining,Afternoon,Senior,on_duty,8.1,88.1,2026-03-29T18:26:52Z
+WRK-0412,Operator 0412,Operator,Machining,Morning,Junior,on_duty,10.3,95.0,2025-05-30T18:07:00Z
+WRK-0413,Operator 0413,Engineer,Reliability,Morning,Mid,on_duty,9.8,88.3,2025-04-11T12:28:23Z
+WRK-0414,Operator 0414,Supervisor,Reliability,Night,Senior,on_duty,4.8,92.0,2024-08-28T23:15:06Z
+WRK-0415,Operator 0415,Technician,Quality Assurance,Night,Mid,on_leave,13.9,92.2,2026-02-21T20:34:07Z
+WRK-0416,Operator 0416,Supervisor,Assembly,Afternoon,Senior,on_duty,14.3,88.5,2024-03-27T13:29:31Z
+WRK-0417,Operator 0417,Supervisor,Reliability,Afternoon,Junior,on_duty,10.6,97.8,2026-07-02T09:33:01Z
+WRK-0418,Operator 0418,Operator,Machining,Afternoon,Senior,on_duty,10.3,87.9,2024-09-02T04:55:49Z
+WRK-0419,Operator 0419,Technician,Packaging,Morning,Mid,on_leave,15.4,96.5,2026-02-09T13:34:25Z
+WRK-0420,Operator 0420,Operator,Forming,Night,Lead,off_shift,2.2,93.3,2024-05-29T11:59:18Z
+WRK-0421,Operator 0421,Supervisor,Packaging,Night,Mid,on_duty,2.9,96.0,2026-05-15T08:44:38Z
+WRK-0422,Operator 0422,Operator,Reliability,Night,Mid,on_duty,8.5,92.8,2025-07-22T01:08:24Z
+WRK-0423,Operator 0423,Supervisor,Machining,Morning,Lead,on_duty,12.0,88.1,2026-06-19T00:51:28Z
+WRK-0424,Operator 0424,Technician,Forming,Night,Senior,on_duty,16.8,94.6,2024-12-16T05:20:13Z
+WRK-0425,Operator 0425,Operator,Assembly,Morning,Junior,off_shift,12.4,94.3,2025-09-25T17:08:25Z
+WRK-0426,Operator 0426,Engineer,Assembly,Night,Lead,off_shift,7.2,91.3,2024-06-14T22:57:09Z
+WRK-0427,Operator 0427,Technician,Quality Assurance,Night,Junior,on_leave,2.0,89.3,2024-03-13T12:17:06Z
+WRK-0428,Operator 0428,Operator,Reliability,Morning,Junior,off_shift,4.2,89.4,2024-07-01T09:48:43Z
+WRK-0429,Operator 0429,Operator,Quality Assurance,Morning,Mid,on_duty,5.7,87.0,2026-01-21T07:49:13Z
+WRK-0430,Operator 0430,Engineer,Reliability,Night,Junior,on_duty,17.4,91.7,2024-09-12T12:25:43Z
+WRK-0431,Operator 0431,Engineer,Assembly,Afternoon,Junior,on_leave,16.7,98.5,2025-06-17T03:21:51Z
+WRK-0432,Operator 0432,Admin,Reliability,Night,Senior,on_duty,12.1,94.6,2025-10-06T20:19:53Z
+WRK-0433,Operator 0433,Operator,Machining,Night,Junior,off_shift,15.8,86.7,2025-10-18T22:15:40Z
+WRK-0434,Operator 0434,Engineer,Machining,Night,Lead,on_duty,17.1,93.5,2025-11-19T12:02:24Z
+WRK-0435,Operator 0435,Manager,Forming,Morning,Senior,on_duty,14.3,99.9,2026-04-15T07:28:16Z
+WRK-0436,Operator 0436,Engineer,Machining,Morning,Junior,on_duty,10.0,94.6,2025-12-29T07:54:05Z
+WRK-0437,Operator 0437,Admin,Reliability,Afternoon,Senior,on_duty,16.1,90.0,2024-08-29T10:42:14Z
+WRK-0438,Operator 0438,Engineer,Reliability,Night,Lead,on_duty,9.6,87.9,2026-10-22T03:58:07Z
+WRK-0439,Operator 0439,Manager,Forming,Afternoon,Senior,on_duty,0.5,95.3,2024-07-05T13:21:41Z
+WRK-0440,Operator 0440,Supervisor,Quality Assurance,Night,Senior,off_shift,9.0,87.6,2024-06-22T10:30:08Z
+WRK-0441,Operator 0441,Operator,Reliability,Night,Junior,on_leave,14.0,87.7,2024-05-03T11:27:08Z
+WRK-0442,Operator 0442,Operator,Forming,Morning,Senior,on_leave,10.5,90.2,2026-10-30T19:03:02Z
+WRK-0443,Operator 0443,Technician,Assembly,Morning,Senior,off_shift,12.8,90.0,2024-02-16T12:20:34Z
+WRK-0444,Operator 0444,Engineer,Forming,Afternoon,Lead,on_duty,16.0,99.5,2025-07-14T00:57:23Z
+WRK-0445,Operator 0445,Operator,Assembly,Night,Lead,on_duty,1.4,95.3,2024-06-27T20:14:24Z
+WRK-0446,Operator 0446,Technician,Machining,Morning,Lead,on_duty,1.2,91.1,2025-01-21T11:39:06Z
+WRK-0447,Operator 0447,Manager,Quality Assurance,Night,Lead,on_duty,10.2,99.1,2026-04-22T08:00:21Z
+WRK-0448,Operator 0448,Technician,Packaging,Morning,Junior,on_duty,7.5,97.8,2026-08-27T09:42:00Z
+WRK-0449,Operator 0449,Operator,Reliability,Afternoon,Senior,on_duty,6.9,99.6,2025-04-11T15:40:08Z
+WRK-0450,Operator 0450,Operator,Assembly,Morning,Lead,on_duty,4.6,96.5,2026-10-14T15:37:40Z
+WRK-0451,Operator 0451,Supervisor,Packaging,Afternoon,Mid,on_duty,15.9,87.4,2024-06-01T05:23:19Z
+WRK-0452,Operator 0452,Engineer,Reliability,Afternoon,Senior,on_duty,17.3,93.6,2025-04-14T18:12:20Z
+WRK-0453,Operator 0453,Operator,Forming,Night,Mid,off_shift,7.9,91.6,2024-05-27T01:01:12Z
+WRK-0454,Operator 0454,Technician,Assembly,Afternoon,Lead,on_duty,8.8,96.6,2024-09-30T09:47:10Z
+WRK-0455,Operator 0455,Operator,Forming,Morning,Senior,on_leave,6.8,86.2,2024-06-02T18:41:50Z
+WRK-0456,Operator 0456,Operator,Packaging,Afternoon,Junior,off_shift,2.2,96.2,2024-12-28T01:25:58Z
+WRK-0457,Operator 0457,Operator,Quality Assurance,Morning,Lead,on_duty,10.7,98.5,2024-06-27T19:16:43Z
+WRK-0458,Operator 0458,Operator,Assembly,Afternoon,Lead,on_duty,7.5,98.8,2026-05-14T03:09:10Z
+WRK-0459,Operator 0459,Operator,Reliability,Morning,Mid,on_duty,15.7,90.8,2025-05-22T23:54:08Z
+WRK-0460,Operator 0460,Operator,Assembly,Afternoon,Junior,on_duty,1.5,89.1,2026-05-23T23:56:44Z
+WRK-0461,Operator 0461,Engineer,Assembly,Night,Junior,off_shift,11.8,97.2,2026-09-08T22:47:47Z
+WRK-0462,Operator 0462,Operator,Assembly,Morning,Junior,on_leave,1.2,96.9,2026-08-25T06:26:25Z
+WRK-0463,Operator 0463,Manager,Assembly,Afternoon,Mid,on_duty,11.0,92.6,2025-10-25T06:33:19Z
+WRK-0464,Operator 0464,Operator,Packaging,Afternoon,Lead,on_duty,11.9,96.5,2024-12-18T02:49:13Z
+WRK-0465,Operator 0465,Technician,Assembly,Morning,Senior,on_duty,4.9,95.9,2025-09-24T21:06:41Z
+WRK-0466,Operator 0466,Technician,Reliability,Night,Junior,on_duty,2.8,86.8,2025-12-04T11:00:23Z
+WRK-0467,Operator 0467,Engineer,Packaging,Morning,Junior,on_leave,5.6,98.5,2024-05-13T21:58:58Z
+WRK-0468,Operator 0468,Supervisor,Reliability,Afternoon,Senior,on_duty,6.4,90.6,2024-12-10T07:29:19Z
+WRK-0469,Operator 0469,Engineer,Assembly,Night,Mid,on_leave,15.4,86.3,2026-07-18T03:26:25Z
+WRK-0470,Operator 0470,Operator,Assembly,Night,Lead,on_duty,4.2,96.0,2025-09-05T02:28:47Z
+WRK-0471,Operator 0471,Technician,Machining,Morning,Senior,off_shift,8.9,98.2,2025-03-02T09:13:04Z
+WRK-0472,Operator 0472,Manager,Packaging,Night,Mid,on_duty,17.2,96.3,2024-09-25T16:50:41Z
+WRK-0473,Operator 0473,Supervisor,Quality Assurance,Afternoon,Senior,on_duty,11.8,99.8,2025-10-23T00:06:35Z
+WRK-0474,Operator 0474,Manager,Quality Assurance,Night,Mid,on_duty,14.1,96.5,2025-03-24T16:33:25Z
+WRK-0475,Operator 0475,Operator,Forming,Afternoon,Lead,off_shift,0.1,91.5,2025-03-15T00:29:58Z
+WRK-0476,Operator 0476,Operator,Machining,Afternoon,Mid,on_duty,7.4,93.3,2024-08-08T05:05:22Z
+WRK-0477,Operator 0477,Admin,Forming,Night,Senior,on_duty,0.9,86.7,2026-06-01T07:27:09Z
+WRK-0478,Operator 0478,Supervisor,Packaging,Night,Senior,on_duty,12.4,97.5,2026-04-10T15:45:13Z
+WRK-0479,Operator 0479,Manager,Reliability,Afternoon,Junior,on_leave,17.5,91.8,2026-09-30T23:04:27Z
+WRK-0480,Operator 0480,Technician,Reliability,Afternoon,Senior,on_duty,1.0,92.0,2025-04-29T13:43:51Z
+WRK-0481,Operator 0481,Supervisor,Machining,Night,Senior,off_shift,11.9,95.0,2026-02-23T06:04:27Z
+WRK-0482,Operator 0482,Engineer,Packaging,Afternoon,Junior,on_duty,11.1,91.2,2025-02-18T15:20:10Z
+WRK-0483,Operator 0483,Engineer,Quality Assurance,Afternoon,Senior,on_duty,3.2,94.3,2024-05-12T03:28:08Z
+WRK-0484,Operator 0484,Operator,Packaging,Morning,Mid,on_leave,16.6,98.2,2026-03-02T09:08:48Z
+WRK-0485,Operator 0485,Operator,Forming,Afternoon,Mid,on_duty,16.8,90.1,2024-03-19T05:41:44Z
+WRK-0486,Operator 0486,Engineer,Packaging,Night,Mid,off_shift,3.4,94.4,2025-02-23T07:00:36Z
+WRK-0487,Operator 0487,Operator,Packaging,Morning,Senior,on_duty,7.5,89.4,2024-10-21T14:14:02Z
+WRK-0488,Operator 0488,Technician,Assembly,Morning,Lead,on_duty,10.7,94.6,2026-02-10T04:16:31Z
+WRK-0489,Operator 0489,Technician,Forming,Morning,Senior,on_duty,16.1,98.9,2024-09-10T21:54:26Z
+WRK-0490,Operator 0490,Operator,Forming,Night,Lead,on_leave,10.8,91.5,2026-10-27T05:01:07Z
+WRK-0491,Operator 0491,Engineer,Quality Assurance,Afternoon,Senior,on_duty,0.9,86.4,2024-05-21T05:02:09Z
+WRK-0492,Operator 0492,Manager,Packaging,Night,Lead,on_leave,0.1,89.2,2024-09-20T12:09:49Z
+WRK-0493,Operator 0493,Engineer,Quality Assurance,Night,Lead,off_shift,16.9,93.5,2026-02-20T03:43:00Z
+WRK-0494,Operator 0494,Operator,Packaging,Night,Mid,off_shift,17.8,91.0,2024-09-27T05:10:27Z
+WRK-0495,Operator 0495,Engineer,Reliability,Afternoon,Lead,off_shift,14.3,93.5,2024-02-06T18:22:47Z
+WRK-0496,Operator 0496,Operator,Quality Assurance,Morning,Lead,on_leave,10.8,95.0,2024-10-21T12:40:05Z
+WRK-0497,Operator 0497,Technician,Machining,Morning,Lead,on_duty,6.3,88.0,2026-09-17T05:05:35Z
+WRK-0498,Operator 0498,Technician,Machining,Night,Mid,on_duty,0.3,89.4,2025-07-15T18:20:16Z
+WRK-0499,Operator 0499,Manager,Forming,Night,Senior,on_duty,7.3,93.6,2024-02-13T06:55:30Z
+WRK-0500,Operator 0500,Operator,Quality Assurance,Afternoon,Lead,on_duty,11.9,88.0,2024-08-10T22:37:09Z
+WRK-0501,Operator 0501,Technician,Reliability,Night,Mid,off_shift,5.1,96.1,2024-09-17T16:14:55Z
+WRK-0502,Operator 0502,Operator,Forming,Afternoon,Mid,on_duty,10.4,93.2,2026-06-17T00:41:36Z
+WRK-0503,Operator 0503,Supervisor,Reliability,Night,Mid,on_duty,0.3,95.1,2025-06-04T19:15:58Z
+WRK-0504,Operator 0504,Technician,Machining,Night,Mid,off_shift,0.9,88.2,2026-07-15T08:15:22Z
+WRK-0505,Operator 0505,Admin,Quality Assurance,Morning,Senior,on_leave,1.1,99.1,2024-08-02T06:18:05Z
+WRK-0506,Operator 0506,Technician,Packaging,Morning,Junior,on_duty,11.9,99.7,2025-08-14T01:36:23Z
+WRK-0507,Operator 0507,Supervisor,Forming,Afternoon,Senior,on_leave,9.6,95.2,2024-06-15T05:09:57Z
+WRK-0508,Operator 0508,Operator,Packaging,Afternoon,Junior,off_shift,2.9,91.2,2026-01-14T20:38:11Z
+WRK-0509,Operator 0509,Operator,Machining,Morning,Mid,on_leave,15.2,96.0,2026-04-09T18:40:23Z
+WRK-0510,Operator 0510,Operator,Assembly,Afternoon,Senior,on_duty,12.7,90.6,2024-07-23T02:41:13Z
+WRK-0511,Operator 0511,Supervisor,Forming,Night,Mid,on_leave,3.6,95.2,2026-08-26T01:50:32Z
+WRK-0512,Operator 0512,Engineer,Machining,Morning,Senior,on_duty,4.7,91.9,2026-01-22T08:51:58Z
+WRK-0513,Operator 0513,Technician,Forming,Afternoon,Junior,on_duty,14.9,95.0,2025-06-21T20:18:20Z
+WRK-0514,Operator 0514,Technician,Assembly,Night,Mid,off_shift,2.9,98.7,2026-10-30T13:23:26Z
+WRK-0515,Operator 0515,Engineer,Quality Assurance,Morning,Lead,on_leave,0.6,89.6,2024-11-09T21:44:40Z
+WRK-0516,Operator 0516,Technician,Reliability,Afternoon,Lead,off_shift,5.5,93.4,2025-01-29T16:46:00Z
+WRK-0517,Operator 0517,Manager,Assembly,Afternoon,Junior,on_duty,2.2,90.4,2024-03-28T23:09:53Z
+WRK-0518,Operator 0518,Operator,Machining,Morning,Lead,on_duty,11.6,98.6,2026-09-17T10:10:40Z
+WRK-0519,Operator 0519,Manager,Forming,Morning,Mid,on_leave,5.7,99.3,2025-04-29T04:07:34Z
+WRK-0520,Operator 0520,Operator,Forming,Morning,Senior,on_duty,10.8,90.6,2024-06-19T01:13:40Z
+WRK-0521,Operator 0521,Technician,Machining,Morning,Mid,on_duty,13.8,96.2,2025-03-27T12:34:58Z
+WRK-0522,Operator 0522,Technician,Forming,Night,Junior,on_duty,5.8,89.4,2025-04-17T18:40:17Z
+WRK-0523,Operator 0523,Technician,Forming,Morning,Lead,on_duty,16.6,93.0,2025-08-30T00:04:45Z
+WRK-0524,Operator 0524,Engineer,Machining,Morning,Senior,off_shift,17.7,95.3,2025-03-25T14:49:48Z
+WRK-0525,Operator 0525,Technician,Packaging,Afternoon,Senior,on_leave,10.5,96.1,2026-03-29T02:00:59Z
+WRK-0526,Operator 0526,Technician,Quality Assurance,Afternoon,Mid,on_duty,9.0,99.1,2024-08-15T16:36:09Z
+WRK-0527,Operator 0527,Engineer,Machining,Afternoon,Senior,on_duty,1.4,93.0,2024-08-24T07:04:32Z
+WRK-0528,Operator 0528,Operator,Packaging,Morning,Lead,off_shift,11.8,92.2,2024-05-24T18:41:31Z
+WRK-0529,Operator 0529,Operator,Packaging,Afternoon,Junior,on_duty,18.0,95.1,2024-05-04T23:35:58Z
+WRK-0530,Operator 0530,Supervisor,Packaging,Morning,Junior,on_duty,9.9,92.0,2026-03-10T04:57:58Z
+WRK-0531,Operator 0531,Operator,Machining,Morning,Junior,on_duty,4.5,99.0,2024-12-13T05:55:03Z
+WRK-0532,Operator 0532,Engineer,Assembly,Night,Mid,on_duty,2.8,97.3,2026-03-19T10:01:08Z
+WRK-0533,Operator 0533,Supervisor,Machining,Afternoon,Mid,on_leave,10.5,92.5,2025-10-07T09:58:45Z
+WRK-0534,Operator 0534,Operator,Packaging,Night,Senior,on_leave,0.1,94.3,2024-11-23T15:14:48Z
+WRK-0535,Operator 0535,Supervisor,Machining,Morning,Lead,on_duty,2.9,88.5,2025-11-30T10:14:25Z
+WRK-0536,Operator 0536,Technician,Packaging,Afternoon,Senior,on_duty,2.7,94.6,2025-03-16T17:19:49Z
+WRK-0537,Operator 0537,Engineer,Assembly,Afternoon,Lead,on_duty,16.5,99.0,2025-02-25T10:47:11Z
+WRK-0538,Operator 0538,Operator,Machining,Night,Senior,off_shift,12.9,96.8,2026-02-24T01:15:29Z
+WRK-0539,Operator 0539,Technician,Machining,Afternoon,Mid,on_duty,14.0,94.0,2026-01-01T21:06:18Z
+WRK-0540,Operator 0540,Engineer,Packaging,Night,Junior,on_duty,9.0,99.2,2025-12-23T22:14:49Z
+WRK-0541,Operator 0541,Technician,Packaging,Afternoon,Junior,on_duty,12.8,94.8,2026-03-30T04:05:08Z
+WRK-0542,Operator 0542,Operator,Reliability,Morning,Senior,on_duty,9.0,97.2,2025-04-07T20:07:25Z
+WRK-0543,Operator 0543,Engineer,Quality Assurance,Morning,Senior,on_duty,7.2,99.0,2026-04-13T16:11:19Z
+WRK-0544,Operator 0544,Engineer,Forming,Afternoon,Mid,on_leave,2.6,88.9,2024-03-16T06:06:33Z
+WRK-0545,Operator 0545,Manager,Forming,Morning,Mid,on_duty,11.0,96.6,2025-09-11T02:31:03Z
+WRK-0546,Operator 0546,Engineer,Forming,Night,Lead,on_duty,8.5,94.5,2025-07-22T00:52:31Z
+WRK-0547,Operator 0547,Operator,Reliability,Afternoon,Lead,on_duty,8.8,98.5,2024-07-01T19:15:03Z
+WRK-0548,Operator 0548,Operator,Machining,Afternoon,Senior,on_leave,16.3,98.3,2025-08-11T05:48:09Z
+WRK-0549,Operator 0549,Engineer,Reliability,Morning,Senior,off_shift,16.5,98.5,2026-05-05T21:02:15Z
+WRK-0550,Operator 0550,Operator,Machining,Night,Lead,off_shift,7.3,86.0,2026-06-13T05:09:45Z
+WRK-0551,Operator 0551,Technician,Reliability,Afternoon,Mid,on_duty,6.7,88.3,2025-01-24T08:11:58Z
+WRK-0552,Operator 0552,Operator,Forming,Night,Mid,on_duty,8.6,96.6,2025-09-16T12:31:53Z
+WRK-0553,Operator 0553,Operator,Quality Assurance,Morning,Lead,off_shift,6.6,87.2,2024-07-12T01:36:48Z
+WRK-0554,Operator 0554,Supervisor,Assembly,Afternoon,Junior,on_duty,7.9,97.6,2026-09-30T02:47:56Z
+WRK-0555,Operator 0555,Technician,Assembly,Afternoon,Senior,on_duty,2.1,86.2,2026-04-21T19:18:09Z
+WRK-0556,Operator 0556,Engineer,Assembly,Morning,Senior,on_duty,0.3,92.8,2024-07-24T23:05:16Z
+WRK-0557,Operator 0557,Operator,Forming,Afternoon,Mid,off_shift,12.0,97.3,2025-03-02T14:52:11Z
+WRK-0558,Operator 0558,Operator,Machining,Night,Junior,on_leave,8.9,98.3,2024-11-01T11:08:21Z
+WRK-0559,Operator 0559,Engineer,Forming,Afternoon,Junior,on_duty,8.0,91.5,2025-11-22T14:36:13Z
+WRK-0560,Operator 0560,Operator,Quality Assurance,Afternoon,Mid,on_leave,11.2,99.8,2026-04-11T12:31:58Z
+WRK-0561,Operator 0561,Supervisor,Reliability,Morning,Junior,on_leave,2.6,94.4,2025-06-29T09:04:41Z
+WRK-0562,Operator 0562,Operator,Assembly,Morning,Lead,on_duty,15.8,99.0,2026-10-24T07:51:04Z
+WRK-0563,Operator 0563,Technician,Quality Assurance,Morning,Senior,on_duty,1.3,91.2,2024-02-23T14:26:46Z
+WRK-0564,Operator 0564,Engineer,Packaging,Afternoon,Junior,on_duty,11.2,91.6,2026-07-07T21:08:50Z
+WRK-0565,Operator 0565,Technician,Assembly,Night,Junior,on_duty,2.6,90.2,2024-06-02T15:49:53Z
+WRK-0566,Operator 0566,Operator,Assembly,Night,Senior,on_duty,15.8,95.7,2026-06-11T18:23:27Z
+WRK-0567,Operator 0567,Operator,Assembly,Night,Senior,on_duty,17.5,87.3,2026-03-13T13:34:22Z
+WRK-0568,Operator 0568,Operator,Assembly,Afternoon,Junior,on_duty,6.6,91.9,2025-08-26T01:25:59Z
+WRK-0569,Operator 0569,Operator,Packaging,Night,Junior,on_duty,4.8,97.8,2025-10-19T13:42:54Z
+WRK-0570,Operator 0570,Engineer,Machining,Afternoon,Senior,on_duty,16.4,89.9,2024-03-21T21:50:29Z
+WRK-0571,Operator 0571,Supervisor,Forming,Night,Senior,on_leave,17.7,91.8,2025-06-12T03:41:09Z
+WRK-0572,Operator 0572,Operator,Assembly,Morning,Junior,off_shift,14.2,91.7,2026-04-19T04:06:04Z
+WRK-0573,Operator 0573,Operator,Quality Assurance,Morning,Senior,off_shift,6.2,87.7,2024-05-02T09:52:44Z
+WRK-0574,Operator 0574,Supervisor,Assembly,Night,Lead,on_duty,3.8,89.4,2024-10-06T08:45:57Z
+WRK-0575,Operator 0575,Supervisor,Forming,Night,Mid,on_duty,13.2,99.7,2024-12-27T03:06:25Z
+WRK-0576,Operator 0576,Engineer,Forming,Morning,Senior,on_duty,13.6,91.1,2026-09-18T02:51:18Z
+WRK-0577,Operator 0577,Operator,Forming,Morning,Junior,on_leave,1.7,88.4,2026-06-08T01:53:15Z
+WRK-0578,Operator 0578,Engineer,Packaging,Morning,Senior,on_duty,10.0,88.4,2024-05-28T12:48:56Z
+WRK-0579,Operator 0579,Technician,Reliability,Morning,Senior,on_leave,8.4,94.9,2026-10-11T19:30:44Z
+WRK-0580,Operator 0580,Operator,Machining,Night,Senior,on_duty,9.1,92.0,2026-01-11T13:35:12Z
+WRK-0581,Operator 0581,Technician,Machining,Afternoon,Lead,off_shift,10.1,86.5,2026-01-04T06:38:27Z
+WRK-0582,Operator 0582,Supervisor,Quality Assurance,Night,Lead,off_shift,10.0,95.4,2024-03-10T01:39:29Z
+WRK-0583,Operator 0583,Engineer,Machining,Night,Junior,on_duty,10.0,94.8,2026-05-02T17:11:46Z
+WRK-0584,Operator 0584,Operator,Machining,Morning,Junior,on_duty,10.6,98.9,2025-12-27T02:50:10Z
+WRK-0585,Operator 0585,Operator,Forming,Afternoon,Lead,on_duty,2.1,90.6,2024-12-03T10:06:05Z
+WRK-0586,Operator 0586,Supervisor,Assembly,Night,Senior,on_duty,8.4,95.6,2026-03-09T21:59:13Z
+WRK-0587,Operator 0587,Technician,Packaging,Night,Mid,on_duty,12.4,86.7,2026-02-19T00:10:51Z
+WRK-0588,Operator 0588,Technician,Forming,Night,Junior,on_leave,11.6,93.7,2024-03-02T20:45:48Z
+WRK-0589,Operator 0589,Engineer,Quality Assurance,Afternoon,Mid,on_duty,14.9,97.8,2024-11-15T08:39:25Z
+WRK-0590,Operator 0590,Engineer,Assembly,Afternoon,Junior,on_duty,7.3,87.8,2026-07-17T01:32:47Z
+WRK-0591,Operator 0591,Engineer,Assembly,Afternoon,Mid,on_duty,9.9,99.6,2024-10-08T03:15:50Z
+WRK-0592,Operator 0592,Operator,Machining,Morning,Senior,on_duty,1.1,93.1,2026-08-28T15:26:02Z
+WRK-0593,Operator 0593,Operator,Forming,Morning,Lead,on_duty,6.5,87.8,2026-07-31T22:10:38Z
+WRK-0594,Operator 0594,Technician,Quality Assurance,Morning,Junior,on_duty,11.3,93.8,2025-01-10T23:52:03Z
+WRK-0595,Operator 0595,Manager,Forming,Morning,Junior,on_duty,14.8,89.2,2025-09-17T21:48:05Z
+WRK-0596,Operator 0596,Operator,Machining,Afternoon,Junior,on_duty,7.1,95.7,2024-03-02T12:56:07Z
+WRK-0597,Operator 0597,Technician,Machining,Morning,Senior,on_duty,8.9,89.3,2025-01-04T01:27:58Z
+WRK-0598,Operator 0598,Technician,Quality Assurance,Afternoon,Lead,on_duty,2.0,99.5,2026-06-01T13:30:12Z
+WRK-0599,Operator 0599,Operator,Forming,Night,Mid,on_duty,1.1,96.8,2025-09-01T22:27:16Z
+WRK-0600,Operator 0600,Technician,Assembly,Morning,Mid,off_shift,1.3,98.0,2025-02-03T01:26:59Z
+WRK-0601,Operator 0601,Engineer,Assembly,Night,Senior,on_duty,4.0,93.8,2025-03-31T14:04:56Z
+WRK-0602,Operator 0602,Supervisor,Machining,Afternoon,Mid,on_duty,1.5,98.8,2024-06-12T17:37:52Z
+WRK-0603,Operator 0603,Supervisor,Assembly,Afternoon,Mid,on_duty,7.6,87.8,2024-07-04T13:00:01Z
+WRK-0604,Operator 0604,Operator,Machining,Morning,Lead,on_leave,4.2,89.1,2025-01-20T09:18:11Z
+WRK-0605,Operator 0605,Engineer,Assembly,Afternoon,Senior,off_shift,1.9,89.9,2025-08-19T13:54:12Z
+WRK-0606,Operator 0606,Technician,Assembly,Night,Lead,on_duty,5.3,95.6,2025-11-08T19:08:14Z
+WRK-0607,Operator 0607,Admin,Reliability,Morning,Senior,on_duty,9.3,89.2,2025-10-13T12:32:50Z
+WRK-0608,Operator 0608,Supervisor,Quality Assurance,Night,Junior,on_duty,7.5,91.6,2024-04-28T09:50:16Z
+WRK-0609,Operator 0609,Supervisor,Packaging,Morning,Lead,on_duty,15.0,94.9,2026-05-29T08:43:08Z
+WRK-0610,Operator 0610,Technician,Assembly,Night,Senior,on_leave,3.6,87.3,2025-03-14T00:55:48Z
+WRK-0611,Operator 0611,Operator,Reliability,Afternoon,Mid,on_duty,0.5,90.4,2025-09-30T07:56:17Z
+WRK-0612,Operator 0612,Admin,Forming,Morning,Senior,on_duty,11.4,94.2,2024-12-05T22:01:34Z
+WRK-0613,Operator 0613,Technician,Assembly,Morning,Lead,on_leave,15.9,95.6,2026-06-14T14:53:50Z
+WRK-0614,Operator 0614,Operator,Quality Assurance,Morning,Lead,on_duty,5.3,87.9,2024-03-14T12:53:16Z
+WRK-0615,Operator 0615,Operator,Machining,Afternoon,Junior,on_leave,5.7,95.7,2024-05-12T07:16:57Z
+WRK-0616,Operator 0616,Supervisor,Forming,Afternoon,Lead,on_leave,10.5,92.8,2025-11-21T08:00:17Z
+WRK-0617,Operator 0617,Operator,Assembly,Afternoon,Junior,on_duty,1.2,97.1,2026-04-02T14:36:11Z
+WRK-0618,Operator 0618,Operator,Reliability,Afternoon,Mid,on_duty,10.3,94.9,2026-04-18T06:03:48Z
+WRK-0619,Operator 0619,Supervisor,Quality Assurance,Afternoon,Mid,on_duty,16.8,96.3,2024-07-21T06:25:13Z
+WRK-0620,Operator 0620,Engineer,Machining,Afternoon,Lead,on_duty,12.0,86.9,2026-06-06T20:57:47Z
+WRK-0621,Operator 0621,Technician,Machining,Afternoon,Mid,on_leave,6.3,95.0,2026-01-26T14:36:30Z
+WRK-0622,Operator 0622,Operator,Quality Assurance,Afternoon,Mid,off_shift,3.4,88.6,2025-04-19T07:01:20Z
+WRK-0623,Operator 0623,Supervisor,Assembly,Afternoon,Mid,on_duty,8.5,96.7,2024-08-31T02:24:24Z
+WRK-0624,Operator 0624,Operator,Packaging,Afternoon,Mid,on_duty,11.3,87.5,2024-08-16T23:52:42Z
+WRK-0625,Operator 0625,Technician,Quality Assurance,Night,Senior,off_shift,0.1,95.6,2024-10-22T19:05:06Z
+WRK-0626,Operator 0626,Supervisor,Forming,Morning,Mid,off_shift,12.3,99.8,2025-03-03T03:26:08Z
+WRK-0627,Operator 0627,Technician,Packaging,Morning,Mid,on_duty,5.5,87.7,2025-10-25T22:14:53Z
+WRK-0628,Operator 0628,Technician,Quality Assurance,Morning,Junior,on_duty,1.7,86.2,2025-05-21T13:23:47Z
+WRK-0629,Operator 0629,Engineer,Packaging,Afternoon,Lead,on_leave,15.5,96.3,2025-01-25T04:00:49Z
+WRK-0630,Operator 0630,Operator,Packaging,Afternoon,Mid,on_leave,5.6,88.2,2026-05-22T18:27:33Z
+WRK-0631,Operator 0631,Engineer,Machining,Afternoon,Lead,on_duty,9.3,90.9,2024-07-29T18:18:34Z
+WRK-0632,Operator 0632,Technician,Quality Assurance,Morning,Senior,on_duty,6.9,90.2,2025-02-27T02:55:23Z
+WRK-0633,Operator 0633,Operator,Packaging,Afternoon,Lead,off_shift,17.7,86.0,2026-06-28T18:53:16Z
+WRK-0634,Operator 0634,Manager,Assembly,Night,Junior,off_shift,13.4,97.6,2024-08-05T22:44:37Z
+WRK-0635,Operator 0635,Engineer,Packaging,Morning,Mid,on_leave,3.4,97.4,2025-04-29T19:13:55Z
+WRK-0636,Operator 0636,Operator,Packaging,Morning,Lead,off_shift,1.1,95.0,2025-04-01T03:06:18Z
+WRK-0637,Operator 0637,Engineer,Machining,Morning,Lead,on_duty,10.3,89.8,2026-10-16T14:56:49Z
+WRK-0638,Operator 0638,Technician,Packaging,Afternoon,Junior,on_duty,11.4,98.2,2025-08-31T19:28:43Z
+WRK-0639,Operator 0639,Operator,Forming,Morning,Lead,on_duty,13.4,91.9,2025-11-03T07:39:38Z
+WRK-0640,Operator 0640,Engineer,Machining,Afternoon,Junior,on_duty,10.7,91.6,2026-09-13T08:05:49Z
+WRK-0641,Operator 0641,Manager,Forming,Morning,Mid,on_duty,11.3,97.3,2026-07-13T14:01:11Z
+WRK-0642,Operator 0642,Engineer,Machining,Morning,Junior,on_duty,14.0,90.2,2024-05-02T21:34:14Z
+WRK-0643,Operator 0643,Engineer,Reliability,Morning,Mid,off_shift,1.9,92.7,2025-09-06T15:12:10Z
+WRK-0644,Operator 0644,Admin,Machining,Morning,Lead,on_duty,0.9,99.2,2025-10-31T16:42:36Z
+WRK-0645,Operator 0645,Technician,Machining,Night,Junior,on_leave,17.1,88.7,2024-12-29T04:17:20Z
+WRK-0646,Operator 0646,Technician,Quality Assurance,Night,Lead,on_duty,13.6,86.0,2024-09-03T09:10:15Z
+WRK-0647,Operator 0647,Operator,Forming,Afternoon,Mid,on_duty,2.2,97.3,2025-09-10T06:53:19Z
+WRK-0648,Operator 0648,Operator,Reliability,Afternoon,Junior,on_duty,12.9,87.4,2024-03-17T15:46:39Z
+WRK-0649,Operator 0649,Admin,Quality Assurance,Night,Junior,on_leave,3.2,88.5,2026-06-24T06:45:02Z
+WRK-0650,Operator 0650,Supervisor,Forming,Afternoon,Mid,on_duty,0.4,90.1,2025-08-14T19:11:36Z
+WRK-0651,Operator 0651,Engineer,Reliability,Morning,Mid,on_duty,8.4,86.9,2024-05-30T14:23:35Z
+WRK-0652,Operator 0652,Supervisor,Quality Assurance,Night,Senior,on_duty,5.1,93.8,2025-04-10T06:16:58Z
+WRK-0653,Operator 0653,Supervisor,Assembly,Night,Senior,on_duty,17.1,98.2,2024-11-22T21:34:50Z
+WRK-0654,Operator 0654,Technician,Forming,Afternoon,Lead,on_duty,0.4,89.4,2026-09-16T03:22:55Z
+WRK-0655,Operator 0655,Engineer,Machining,Afternoon,Mid,on_duty,7.0,92.3,2024-05-10T22:19:51Z
+WRK-0656,Operator 0656,Operator,Packaging,Morning,Junior,on_duty,1.5,99.9,2026-10-15T04:34:11Z
+WRK-0657,Operator 0657,Technician,Reliability,Morning,Lead,on_leave,4.2,99.7,2024-09-14T13:48:18Z
+WRK-0658,Operator 0658,Engineer,Quality Assurance,Afternoon,Senior,off_shift,0.7,87.5,2026-02-27T13:42:58Z
+WRK-0659,Operator 0659,Supervisor,Forming,Afternoon,Senior,on_duty,2.0,96.0,2025-12-18T00:45:38Z
+WRK-0660,Operator 0660,Operator,Packaging,Night,Senior,off_shift,16.3,98.6,2026-01-19T15:16:14Z
+WRK-0661,Operator 0661,Supervisor,Packaging,Night,Lead,off_shift,5.2,94.5,2026-09-22T13:01:15Z
+WRK-0662,Operator 0662,Technician,Quality Assurance,Afternoon,Mid,on_duty,16.2,99.0,2024-09-23T12:21:52Z
+WRK-0663,Operator 0663,Operator,Packaging,Morning,Junior,on_duty,5.5,99.7,2026-07-01T05:21:19Z
+WRK-0664,Operator 0664,Engineer,Machining,Morning,Senior,on_leave,9.1,98.5,2025-06-13T19:43:11Z
+WRK-0665,Operator 0665,Operator,Machining,Afternoon,Mid,on_leave,5.3,98.7,2024-03-28T21:24:31Z
+WRK-0666,Operator 0666,Operator,Assembly,Night,Lead,on_duty,16.5,96.4,2025-04-09T18:59:24Z
+WRK-0667,Operator 0667,Engineer,Reliability,Night,Mid,on_leave,17.7,91.3,2025-09-15T03:16:18Z
+WRK-0668,Operator 0668,Supervisor,Reliability,Afternoon,Senior,on_duty,1.8,87.1,2025-11-13T00:40:34Z
+WRK-0669,Operator 0669,Technician,Forming,Afternoon,Junior,on_leave,16.0,93.6,2026-06-26T06:11:46Z
+WRK-0670,Operator 0670,Operator,Forming,Morning,Senior,on_duty,7.3,93.1,2025-06-09T03:58:52Z
+WRK-0671,Operator 0671,Engineer,Reliability,Morning,Junior,on_duty,4.4,89.1,2025-03-27T21:17:36Z
+WRK-0672,Operator 0672,Supervisor,Reliability,Afternoon,Junior,on_duty,9.6,96.4,2026-10-10T06:07:16Z
+WRK-0673,Operator 0673,Operator,Packaging,Morning,Mid,on_duty,4.3,98.9,2026-03-31T07:29:28Z
+WRK-0674,Operator 0674,Operator,Forming,Night,Junior,on_duty,2.0,92.8,2026-01-17T13:52:23Z
+WRK-0675,Operator 0675,Operator,Forming,Afternoon,Lead,on_duty,2.0,98.3,2024-11-02T17:22:28Z
+WRK-0676,Operator 0676,Supervisor,Packaging,Night,Senior,on_duty,2.2,95.0,2025-11-19T09:43:18Z
+WRK-0677,Operator 0677,Supervisor,Assembly,Night,Lead,on_leave,2.8,100.0,2025-08-14T16:07:04Z
+WRK-0678,Operator 0678,Operator,Packaging,Afternoon,Senior,on_duty,12.6,94.5,2025-11-30T04:25:26Z
+WRK-0679,Operator 0679,Technician,Packaging,Morning,Lead,on_leave,0.7,97.6,2024-12-14T10:31:23Z
+WRK-0680,Operator 0680,Operator,Assembly,Night,Lead,on_duty,12.2,90.8,2026-01-27T16:38:50Z
+WRK-0681,Operator 0681,Operator,Machining,Night,Mid,on_duty,1.6,87.9,2024-05-12T03:08:18Z
+WRK-0682,Operator 0682,Supervisor,Packaging,Afternoon,Senior,on_duty,5.5,91.4,2026-10-08T07:37:49Z
+WRK-0683,Operator 0683,Engineer,Machining,Morning,Lead,on_duty,7.5,95.5,2025-03-10T23:47:37Z
+WRK-0684,Operator 0684,Supervisor,Machining,Night,Mid,on_duty,16.3,92.2,2024-06-24T04:17:02Z
+WRK-0685,Operator 0685,Operator,Machining,Morning,Mid,on_leave,4.0,95.1,2025-03-21T00:28:59Z
+WRK-0686,Operator 0686,Operator,Forming,Night,Lead,on_leave,16.7,93.1,2024-02-26T00:59:21Z
+WRK-0687,Operator 0687,Technician,Forming,Afternoon,Mid,on_leave,15.2,99.9,2024-10-14T23:12:51Z
+WRK-0688,Operator 0688,Operator,Quality Assurance,Night,Mid,on_duty,8.4,88.0,2025-04-10T05:05:35Z
+WRK-0689,Operator 0689,Engineer,Packaging,Afternoon,Junior,on_leave,8.8,87.9,2026-10-25T15:20:40Z
+WRK-0690,Operator 0690,Operator,Forming,Night,Mid,off_shift,5.4,87.1,2025-11-06T22:18:53Z
+WRK-0691,Operator 0691,Engineer,Assembly,Night,Lead,on_leave,4.7,91.5,2026-08-14T05:41:13Z
+WRK-0692,Operator 0692,Supervisor,Assembly,Night,Junior,on_duty,1.4,96.3,2024-05-09T13:33:06Z
+WRK-0693,Operator 0693,Operator,Packaging,Morning,Mid,on_duty,0.6,97.0,2024-06-23T19:36:51Z
+WRK-0694,Operator 0694,Operator,Packaging,Morning,Mid,on_leave,6.5,93.1,2026-01-02T03:00:41Z
+WRK-0695,Operator 0695,Engineer,Quality Assurance,Morning,Junior,on_duty,15.2,88.6,2025-06-06T20:17:34Z
+WRK-0696,Operator 0696,Technician,Reliability,Morning,Junior,on_duty,3.7,86.8,2026-06-30T03:48:05Z
+WRK-0697,Operator 0697,Technician,Reliability,Morning,Junior,on_duty,13.6,91.0,2025-08-27T19:24:15Z
+WRK-0698,Operator 0698,Operator,Packaging,Afternoon,Lead,on_leave,0.8,93.6,2024-08-04T02:57:27Z
+WRK-0699,Operator 0699,Technician,Reliability,Night,Senior,on_duty,10.0,88.6,2024-08-14T04:37:23Z
+WRK-0700,Operator 0700,Engineer,Assembly,Night,Mid,off_shift,10.8,92.1,2026-10-11T02:29:21Z
+WRK-0701,Operator 0701,Engineer,Machining,Afternoon,Senior,on_duty,11.7,91.9,2026-07-29T18:45:33Z
+WRK-0702,Operator 0702,Technician,Reliability,Afternoon,Mid,on_duty,6.7,94.5,2025-09-17T19:09:28Z
+WRK-0703,Operator 0703,Manager,Machining,Morning,Junior,on_duty,11.2,95.3,2025-09-20T15:49:14Z
+WRK-0704,Operator 0704,Operator,Forming,Night,Senior,off_shift,4.6,92.4,2025-12-01T07:22:51Z
+WRK-0705,Operator 0705,Technician,Machining,Night,Mid,on_duty,12.9,90.0,2025-12-16T14:15:31Z
+WRK-0706,Operator 0706,Technician,Reliability,Morning,Junior,off_shift,10.2,91.9,2025-06-27T21:13:03Z
+WRK-0707,Operator 0707,Engineer,Forming,Morning,Senior,on_duty,7.7,94.0,2024-07-20T22:56:30Z
+WRK-0708,Operator 0708,Operator,Forming,Afternoon,Mid,off_shift,8.9,91.6,2025-10-18T11:48:15Z
+WRK-0709,Operator 0709,Operator,Quality Assurance,Morning,Junior,on_duty,16.5,95.7,2026-03-18T04:20:28Z
+WRK-0710,Operator 0710,Engineer,Assembly,Morning,Lead,on_duty,5.9,92.0,2024-06-23T18:56:16Z
+WRK-0711,Operator 0711,Operator,Assembly,Morning,Lead,on_duty,6.1,89.3,2024-06-03T03:56:04Z
+WRK-0712,Operator 0712,Supervisor,Packaging,Afternoon,Senior,on_duty,5.9,94.5,2024-02-12T15:47:15Z
+WRK-0713,Operator 0713,Engineer,Quality Assurance,Afternoon,Senior,on_duty,0.7,91.7,2026-05-15T15:46:17Z
+WRK-0714,Operator 0714,Engineer,Quality Assurance,Night,Mid,on_duty,1.1,99.6,2025-03-07T01:23:43Z
+WRK-0715,Operator 0715,Operator,Packaging,Night,Lead,off_shift,0.5,86.6,2026-05-23T23:24:01Z
+WRK-0716,Operator 0716,Engineer,Quality Assurance,Morning,Junior,on_duty,11.4,86.1,2024-05-11T20:03:21Z
+WRK-0717,Operator 0717,Operator,Forming,Night,Senior,off_shift,5.1,94.2,2025-07-19T18:09:58Z
+WRK-0718,Operator 0718,Operator,Machining,Afternoon,Junior,on_duty,7.9,93.0,2024-03-27T00:38:35Z
+WRK-0719,Operator 0719,Admin,Assembly,Night,Senior,on_duty,15.7,90.5,2025-05-22T20:27:54Z
+WRK-0720,Operator 0720,Operator,Machining,Night,Junior,on_duty,7.3,90.7,2025-03-29T07:46:37Z
+WRK-0721,Operator 0721,Operator,Reliability,Morning,Lead,off_shift,14.5,87.3,2024-07-14T16:43:10Z
+WRK-0722,Operator 0722,Supervisor,Packaging,Night,Mid,on_duty,8.4,91.6,2026-09-15T21:54:17Z
+WRK-0723,Operator 0723,Operator,Reliability,Night,Lead,on_duty,7.5,92.1,2026-10-13T07:33:30Z
+WRK-0724,Operator 0724,Technician,Machining,Morning,Mid,on_duty,5.1,95.7,2025-01-27T11:48:18Z
+WRK-0725,Operator 0725,Technician,Machining,Morning,Junior,on_duty,14.8,100.0,2025-04-08T21:59:08Z
+WRK-0726,Operator 0726,Engineer,Machining,Afternoon,Senior,on_duty,6.8,87.2,2025-03-25T12:07:30Z
+WRK-0727,Operator 0727,Technician,Packaging,Afternoon,Junior,on_duty,12.9,90.0,2026-04-04T17:29:38Z
+WRK-0728,Operator 0728,Engineer,Assembly,Night,Lead,on_duty,1.6,86.8,2024-05-14T12:41:47Z
+WRK-0729,Operator 0729,Operator,Assembly,Afternoon,Senior,on_leave,3.6,92.1,2025-04-02T17:19:15Z
+WRK-0730,Operator 0730,Engineer,Quality Assurance,Morning,Mid,on_duty,16.8,99.9,2025-09-25T16:06:42Z
+WRK-0731,Operator 0731,Technician,Machining,Afternoon,Senior,on_leave,18.0,88.2,2024-08-01T15:44:22Z
+WRK-0732,Operator 0732,Operator,Forming,Morning,Mid,on_duty,8.0,98.1,2025-08-22T20:44:32Z
+WRK-0733,Operator 0733,Operator,Packaging,Afternoon,Mid,on_duty,16.5,93.8,2025-08-14T20:10:56Z
+WRK-0734,Operator 0734,Technician,Assembly,Night,Junior,on_duty,10.6,88.2,2025-04-28T00:58:03Z
+WRK-0735,Operator 0735,Supervisor,Packaging,Night,Junior,on_duty,16.4,91.0,2026-02-07T09:56:22Z
+WRK-0736,Operator 0736,Technician,Packaging,Night,Lead,off_shift,14.9,87.7,2024-06-26T15:52:55Z
+WRK-0737,Operator 0737,Operator,Packaging,Morning,Senior,on_duty,17.6,93.1,2025-11-20T11:29:03Z
+WRK-0738,Operator 0738,Operator,Reliability,Morning,Mid,off_shift,9.7,91.3,2025-07-01T16:00:01Z
+WRK-0739,Operator 0739,Technician,Quality Assurance,Night,Junior,on_duty,17.0,98.4,2024-04-03T22:08:35Z
+WRK-0740,Operator 0740,Operator,Reliability,Morning,Junior,on_leave,5.8,93.7,2025-01-20T03:10:00Z
+WRK-0741,Operator 0741,Engineer,Reliability,Night,Lead,on_leave,15.3,90.5,2025-07-24T09:06:05Z
+WRK-0742,Operator 0742,Manager,Packaging,Morning,Junior,on_duty,10.4,88.0,2026-08-02T20:05:22Z
+WRK-0743,Operator 0743,Operator,Packaging,Night,Junior,on_leave,15.4,87.9,2025-11-16T20:21:52Z
+WRK-0744,Operator 0744,Operator,Quality Assurance,Night,Senior,on_leave,12.1,91.8,2024-04-04T19:34:12Z
+WRK-0745,Operator 0745,Technician,Assembly,Night,Lead,on_duty,5.4,90.3,2025-03-22T22:44:25Z
+WRK-0746,Operator 0746,Manager,Forming,Afternoon,Senior,on_leave,13.2,97.0,2026-05-24T14:57:38Z
+WRK-0747,Operator 0747,Technician,Reliability,Morning,Junior,off_shift,8.0,97.3,2026-08-23T06:45:02Z
+WRK-0748,Operator 0748,Technician,Forming,Morning,Mid,on_leave,0.0,89.5,2025-02-06T16:08:54Z
+WRK-0749,Operator 0749,Engineer,Reliability,Night,Mid,on_duty,17.3,97.8,2026-07-03T18:59:04Z
+WRK-0750,Operator 0750,Engineer,Packaging,Morning,Senior,on_leave,17.4,86.7,2024-05-04T14:48:27Z
+WRK-0751,Operator 0751,Engineer,Reliability,Night,Senior,on_leave,0.7,87.5,2024-10-10T09:12:54Z
+WRK-0752,Operator 0752,Operator,Machining,Morning,Junior,on_duty,0.7,91.1,2024-07-26T01:23:47Z
+WRK-0753,Operator 0753,Manager,Forming,Afternoon,Lead,off_shift,2.5,87.4,2024-07-06T08:47:54Z
+WRK-0754,Operator 0754,Manager,Assembly,Night,Lead,on_leave,11.7,96.6,2025-02-06T05:06:40Z
+WRK-0755,Operator 0755,Engineer,Forming,Morning,Senior,off_shift,6.3,97.3,2025-02-11T10:31:13Z
+WRK-0756,Operator 0756,Technician,Reliability,Night,Junior,on_duty,8.3,99.7,2024-11-17T18:43:19Z
+WRK-0757,Operator 0757,Supervisor,Machining,Morning,Mid,on_duty,2.1,95.6,2026-02-20T18:52:08Z
+WRK-0758,Operator 0758,Supervisor,Assembly,Afternoon,Mid,on_duty,5.4,88.1,2024-03-15T22:36:00Z
+WRK-0759,Operator 0759,Technician,Forming,Night,Junior,on_duty,17.6,99.0,2026-02-18T16:17:15Z
+WRK-0760,Operator 0760,Supervisor,Machining,Night,Lead,on_leave,7.9,96.0,2025-02-26T08:05:56Z
+WRK-0761,Operator 0761,Technician,Forming,Afternoon,Lead,on_leave,13.7,95.5,2026-05-25T14:42:43Z
+WRK-0762,Operator 0762,Technician,Quality Assurance,Night,Junior,on_duty,11.0,90.2,2025-08-25T12:55:53Z
+WRK-0763,Operator 0763,Supervisor,Forming,Night,Lead,on_duty,17.0,90.3,2026-04-11T09:34:35Z
+WRK-0764,Operator 0764,Engineer,Assembly,Afternoon,Lead,off_shift,1.8,94.3,2024-10-03T05:46:05Z
+WRK-0765,Operator 0765,Engineer,Forming,Afternoon,Lead,on_duty,1.2,97.4,2025-09-04T01:09:25Z
+WRK-0766,Operator 0766,Engineer,Packaging,Afternoon,Lead,on_leave,14.3,92.4,2025-10-09T07:55:43Z
+WRK-0767,Operator 0767,Operator,Reliability,Night,Lead,off_shift,3.3,89.6,2026-01-13T22:14:58Z
+WRK-0768,Operator 0768,Operator,Quality Assurance,Morning,Mid,on_duty,2.6,90.9,2025-07-15T19:51:45Z
+WRK-0769,Operator 0769,Engineer,Assembly,Night,Lead,off_shift,8.6,89.6,2025-04-02T06:35:17Z
+WRK-0770,Operator 0770,Operator,Forming,Morning,Mid,on_duty,9.1,98.2,2024-08-04T23:48:26Z
+WRK-0771,Operator 0771,Supervisor,Forming,Morning,Senior,on_duty,5.2,99.5,2024-02-15T05:42:34Z
+WRK-0772,Operator 0772,Engineer,Machining,Morning,Junior,on_duty,11.9,92.4,2026-09-23T09:10:24Z
+WRK-0773,Operator 0773,Manager,Forming,Morning,Junior,on_duty,14.3,93.5,2025-02-07T09:14:03Z
+WRK-0774,Operator 0774,Engineer,Quality Assurance,Afternoon,Mid,off_shift,0.9,89.0,2026-04-09T00:12:26Z
+WRK-0775,Operator 0775,Engineer,Quality Assurance,Morning,Junior,off_shift,14.7,93.9,2026-09-19T17:48:25Z
+WRK-0776,Operator 0776,Engineer,Assembly,Night,Mid,on_duty,15.0,93.9,2025-11-15T11:42:04Z
+WRK-0777,Operator 0777,Operator,Machining,Morning,Senior,off_shift,12.4,87.5,2024-09-09T04:59:58Z
+WRK-0778,Operator 0778,Operator,Packaging,Afternoon,Mid,on_duty,12.5,98.8,2024-09-30T02:00:50Z
+WRK-0779,Operator 0779,Operator,Reliability,Morning,Lead,off_shift,3.3,87.4,2026-04-07T11:20:54Z
+WRK-0780,Operator 0780,Operator,Reliability,Afternoon,Junior,on_duty,17.4,91.5,2026-07-20T01:33:33Z
+WRK-0781,Operator 0781,Technician,Assembly,Morning,Senior,on_duty,17.5,86.8,2024-06-02T10:26:56Z
+WRK-0782,Operator 0782,Engineer,Machining,Night,Lead,on_duty,7.4,88.0,2025-08-24T12:26:18Z
+WRK-0783,Operator 0783,Supervisor,Reliability,Night,Senior,off_shift,9.8,92.8,2025-10-24T13:30:51Z
+WRK-0784,Operator 0784,Technician,Quality Assurance,Night,Senior,on_duty,14.3,86.4,2026-11-01T06:20:39Z
+WRK-0785,Operator 0785,Technician,Quality Assurance,Night,Senior,on_duty,14.1,99.4,2026-10-09T14:42:52Z
+WRK-0786,Operator 0786,Technician,Quality Assurance,Night,Junior,on_duty,12.3,96.3,2025-08-02T12:17:46Z
+WRK-0787,Operator 0787,Supervisor,Machining,Afternoon,Mid,on_duty,4.6,86.4,2025-12-09T06:20:20Z
+WRK-0788,Operator 0788,Engineer,Quality Assurance,Afternoon,Senior,off_shift,0.3,96.7,2024-11-15T21:24:00Z
+WRK-0789,Operator 0789,Technician,Quality Assurance,Morning,Junior,on_leave,16.2,98.1,2025-08-21T03:50:29Z
+WRK-0790,Operator 0790,Operator,Forming,Afternoon,Junior,on_leave,5.0,87.6,2025-09-19T22:42:03Z
+WRK-0791,Operator 0791,Operator,Forming,Afternoon,Mid,on_duty,4.1,96.3,2025-06-27T04:20:33Z
+WRK-0792,Operator 0792,Operator,Forming,Morning,Junior,off_shift,8.6,93.7,2026-07-26T05:00:05Z
+WRK-0793,Operator 0793,Technician,Forming,Night,Junior,on_leave,8.5,96.4,2026-07-28T19:28:25Z
+WRK-0794,Operator 0794,Technician,Assembly,Night,Senior,on_duty,13.9,90.8,2025-11-11T14:31:45Z
+WRK-0795,Operator 0795,Engineer,Assembly,Morning,Senior,on_leave,3.5,96.5,2026-10-15T08:53:33Z
+WRK-0796,Operator 0796,Technician,Reliability,Night,Senior,on_duty,14.6,90.3,2026-10-19T16:31:45Z
+WRK-0797,Operator 0797,Manager,Reliability,Morning,Mid,on_leave,14.5,96.1,2024-12-07T14:56:09Z
+WRK-0798,Operator 0798,Supervisor,Machining,Morning,Mid,on_duty,4.6,95.1,2026-05-26T10:37:50Z
+WRK-0799,Operator 0799,Manager,Packaging,Morning,Junior,on_leave,9.2,91.8,2026-01-14T13:20:46Z
+WRK-0800,Operator 0800,Operator,Forming,Morning,Senior,on_leave,16.1,90.7,2025-01-25T07:37:31Z
+WRK-0801,Operator 0801,Operator,Assembly,Night,Junior,on_duty,8.5,93.8,2024-10-17T13:09:58Z
+WRK-0802,Operator 0802,Engineer,Machining,Afternoon,Lead,on_duty,5.7,100.0,2024-11-13T08:31:31Z
+WRK-0803,Operator 0803,Operator,Machining,Afternoon,Lead,on_duty,8.8,88.2,2024-02-09T01:55:08Z
+WRK-0804,Operator 0804,Supervisor,Forming,Night,Senior,off_shift,15.2,90.1,2024-04-10T23:51:39Z
+WRK-0805,Operator 0805,Supervisor,Quality Assurance,Night,Senior,off_shift,3.5,88.4,2026-06-08T20:34:12Z
+WRK-0806,Operator 0806,Technician,Forming,Night,Lead,on_leave,10.7,92.7,2024-05-11T07:50:33Z
+WRK-0807,Operator 0807,Engineer,Quality Assurance,Morning,Lead,on_duty,14.2,88.9,2024-10-17T10:55:29Z
+WRK-0808,Operator 0808,Manager,Packaging,Night,Junior,on_duty,12.8,89.0,2026-01-19T11:55:18Z
+WRK-0809,Operator 0809,Technician,Reliability,Afternoon,Junior,on_duty,0.3,99.8,2025-03-02T10:30:08Z
+WRK-0810,Operator 0810,Operator,Assembly,Morning,Senior,on_duty,3.4,87.2,2024-06-17T00:10:30Z
+WRK-0811,Operator 0811,Engineer,Forming,Morning,Senior,on_leave,10.0,95.2,2025-08-25T14:27:22Z
+WRK-0812,Operator 0812,Technician,Assembly,Afternoon,Mid,on_duty,9.8,92.7,2025-10-25T12:55:51Z
+WRK-0813,Operator 0813,Manager,Machining,Night,Lead,on_duty,0.1,99.2,2024-04-24T19:32:06Z
+WRK-0814,Operator 0814,Operator,Forming,Morning,Mid,on_duty,9.3,96.9,2026-05-02T20:05:49Z
+WRK-0815,Operator 0815,Engineer,Quality Assurance,Morning,Lead,on_duty,5.9,89.1,2025-04-15T04:59:41Z
+WRK-0816,Operator 0816,Operator,Forming,Night,Senior,on_leave,4.9,99.5,2025-06-27T06:28:37Z
+WRK-0817,Operator 0817,Supervisor,Forming,Night,Senior,on_duty,0.2,90.7,2024-04-28T22:17:15Z
+WRK-0818,Operator 0818,Manager,Assembly,Afternoon,Lead,on_duty,10.8,86.2,2026-08-14T13:52:27Z
+WRK-0819,Operator 0819,Operator,Forming,Afternoon,Junior,off_shift,1.5,95.1,2024-03-29T22:44:08Z
+WRK-0820,Operator 0820,Engineer,Forming,Morning,Mid,off_shift,13.4,98.0,2025-12-03T13:30:00Z
+WRK-0821,Operator 0821,Manager,Assembly,Afternoon,Mid,on_duty,1.8,99.9,2025-10-30T16:47:10Z
+WRK-0822,Operator 0822,Supervisor,Forming,Night,Junior,on_duty,2.0,86.6,2024-03-09T15:03:27Z
+WRK-0823,Operator 0823,Engineer,Assembly,Night,Senior,on_duty,16.4,98.7,2024-10-09T11:37:23Z
+WRK-0824,Operator 0824,Operator,Packaging,Afternoon,Lead,on_leave,11.7,88.6,2024-12-18T16:25:53Z
+WRK-0825,Operator 0825,Operator,Machining,Night,Lead,on_duty,9.1,96.8,2025-01-09T11:02:29Z
+WRK-0826,Operator 0826,Engineer,Packaging,Night,Junior,on_duty,10.1,94.4,2026-09-15T02:11:48Z
+WRK-0827,Operator 0827,Operator,Forming,Night,Mid,on_duty,5.6,93.0,2025-08-06T21:48:57Z
+WRK-0828,Operator 0828,Technician,Quality Assurance,Night,Mid,on_duty,6.8,88.1,2026-09-27T16:51:02Z
+WRK-0829,Operator 0829,Engineer,Packaging,Afternoon,Junior,on_duty,13.0,90.4,2024-03-22T17:36:27Z
+WRK-0830,Operator 0830,Supervisor,Packaging,Morning,Mid,on_duty,6.3,88.0,2024-11-09T04:58:41Z
+WRK-0831,Operator 0831,Technician,Machining,Afternoon,Mid,off_shift,10.5,99.7,2025-07-22T14:35:40Z
+WRK-0832,Operator 0832,Engineer,Packaging,Afternoon,Junior,on_duty,12.4,88.0,2026-09-27T07:11:28Z
+WRK-0833,Operator 0833,Engineer,Assembly,Morning,Lead,off_shift,6.1,92.0,2025-09-11T03:35:33Z
+WRK-0834,Operator 0834,Technician,Quality Assurance,Morning,Junior,off_shift,11.4,86.5,2026-10-20T03:51:43Z
+WRK-0835,Operator 0835,Operator,Machining,Night,Mid,on_duty,6.4,94.2,2026-06-02T23:32:32Z
+WRK-0836,Operator 0836,Supervisor,Machining,Morning,Junior,on_duty,0.2,98.1,2026-10-21T23:14:41Z
+WRK-0837,Operator 0837,Manager,Quality Assurance,Afternoon,Junior,on_leave,3.2,96.3,2026-07-24T01:19:17Z
+WRK-0838,Operator 0838,Technician,Machining,Morning,Junior,off_shift,16.3,87.8,2026-05-01T12:27:18Z
+WRK-0839,Operator 0839,Operator,Reliability,Afternoon,Senior,on_duty,6.2,89.8,2024-12-23T04:36:39Z
+WRK-0840,Operator 0840,Operator,Packaging,Night,Junior,on_leave,9.4,97.6,2026-06-30T17:13:45Z
+WRK-0841,Operator 0841,Operator,Assembly,Night,Lead,on_duty,14.6,98.3,2026-01-07T02:49:25Z
+WRK-0842,Operator 0842,Engineer,Machining,Night,Senior,on_duty,14.3,93.6,2025-06-11T06:44:51Z
+WRK-0843,Operator 0843,Technician,Packaging,Night,Lead,off_shift,14.0,86.2,2024-11-10T20:39:39Z
+WRK-0844,Operator 0844,Technician,Machining,Night,Mid,on_duty,5.4,96.6,2025-11-09T05:41:54Z
+WRK-0845,Operator 0845,Engineer,Assembly,Afternoon,Mid,on_leave,11.2,86.5,2024-10-17T08:49:31Z
+WRK-0846,Operator 0846,Manager,Forming,Night,Junior,on_duty,13.5,87.0,2024-07-16T07:06:40Z
+WRK-0847,Operator 0847,Technician,Assembly,Night,Lead,off_shift,10.9,95.7,2024-06-06T09:51:08Z
+WRK-0848,Operator 0848,Manager,Quality Assurance,Afternoon,Lead,off_shift,6.8,93.7,2024-10-17T09:39:28Z
+WRK-0849,Operator 0849,Operator,Quality Assurance,Afternoon,Lead,on_duty,12.1,88.9,2025-09-06T20:34:22Z
+WRK-0850,Operator 0850,Technician,Forming,Morning,Lead,on_leave,5.3,90.7,2024-03-26T07:37:42Z
+WRK-0851,Operator 0851,Engineer,Quality Assurance,Morning,Mid,on_leave,10.5,95.6,2026-06-01T01:27:15Z
+WRK-0852,Operator 0852,Supervisor,Machining,Afternoon,Lead,on_leave,12.9,98.5,2024-07-28T06:02:33Z
+WRK-0853,Operator 0853,Technician,Machining,Afternoon,Senior,on_duty,9.5,94.3,2024-04-08T08:02:15Z
+WRK-0854,Operator 0854,Engineer,Packaging,Afternoon,Mid,on_duty,14.2,90.2,2025-07-30T10:07:26Z
+WRK-0855,Operator 0855,Engineer,Machining,Night,Senior,off_shift,6.9,92.8,2025-09-25T23:59:23Z
+WRK-0856,Operator 0856,Supervisor,Forming,Night,Mid,on_leave,10.3,98.9,2024-11-16T08:03:20Z
+WRK-0857,Operator 0857,Engineer,Reliability,Night,Junior,on_duty,7.6,99.7,2026-03-01T19:15:53Z
+WRK-0858,Operator 0858,Admin,Forming,Afternoon,Senior,on_duty,17.3,96.1,2024-07-16T08:20:03Z
+WRK-0859,Operator 0859,Operator,Forming,Morning,Lead,on_duty,3.5,97.4,2026-07-20T20:58:47Z
+WRK-0860,Operator 0860,Technician,Quality Assurance,Morning,Senior,on_duty,7.0,91.6,2026-07-04T17:26:45Z
+WRK-0861,Operator 0861,Operator,Reliability,Night,Junior,on_duty,12.6,91.9,2025-08-12T19:09:19Z
+WRK-0862,Operator 0862,Technician,Assembly,Afternoon,Senior,on_duty,14.9,97.4,2024-05-23T15:36:55Z
+WRK-0863,Operator 0863,Engineer,Reliability,Afternoon,Lead,off_shift,14.8,89.7,2026-08-20T08:25:26Z
+WRK-0864,Operator 0864,Technician,Machining,Morning,Mid,on_duty,4.3,90.9,2024-02-14T05:17:22Z
+WRK-0865,Operator 0865,Technician,Packaging,Night,Mid,on_duty,12.5,93.3,2026-09-26T11:42:25Z
+WRK-0866,Operator 0866,Engineer,Assembly,Morning,Lead,on_duty,0.6,91.4,2024-05-09T01:06:30Z
+WRK-0867,Operator 0867,Supervisor,Reliability,Morning,Mid,off_shift,12.6,98.6,2025-10-23T02:06:19Z
+WRK-0868,Operator 0868,Supervisor,Assembly,Morning,Senior,on_duty,8.5,99.3,2025-04-03T06:53:06Z
+WRK-0869,Operator 0869,Operator,Machining,Morning,Mid,on_leave,13.7,95.5,2025-04-05T14:28:47Z
+WRK-0870,Operator 0870,Operator,Quality Assurance,Night,Senior,on_duty,2.3,99.6,2025-07-03T01:35:13Z
+WRK-0871,Operator 0871,Engineer,Assembly,Morning,Mid,off_shift,6.7,92.9,2025-01-28T19:50:55Z
+WRK-0872,Operator 0872,Manager,Machining,Morning,Mid,on_duty,13.8,95.7,2024-03-12T04:45:51Z
+WRK-0873,Operator 0873,Technician,Assembly,Morning,Senior,on_leave,1.4,97.9,2024-07-09T01:20:00Z
+WRK-0874,Operator 0874,Admin,Packaging,Night,Junior,on_duty,14.3,99.6,2024-05-23T22:46:58Z
+WRK-0875,Operator 0875,Operator,Forming,Afternoon,Senior,off_shift,4.5,97.7,2026-09-30T09:43:49Z
+WRK-0876,Operator 0876,Operator,Machining,Night,Senior,on_leave,17.9,94.6,2025-02-10T20:31:50Z
+WRK-0877,Operator 0877,Technician,Reliability,Morning,Junior,on_leave,14.4,99.3,2024-06-06T21:38:57Z
+WRK-0878,Operator 0878,Engineer,Reliability,Night,Junior,on_duty,13.7,99.6,2025-03-10T16:30:45Z
+WRK-0879,Operator 0879,Technician,Quality Assurance,Night,Lead,on_duty,1.1,93.4,2025-03-06T14:37:20Z
+WRK-0880,Operator 0880,Operator,Forming,Night,Mid,on_leave,6.1,90.4,2025-11-20T08:21:11Z
+WRK-0881,Operator 0881,Technician,Quality Assurance,Night,Lead,on_duty,12.8,95.3,2026-06-03T09:14:44Z
+WRK-0882,Operator 0882,Operator,Quality Assurance,Afternoon,Junior,off_shift,3.1,90.6,2025-12-26T21:59:00Z
+WRK-0883,Operator 0883,Operator,Quality Assurance,Night,Senior,on_duty,15.9,88.6,2025-09-12T06:03:14Z
+WRK-0884,Operator 0884,Engineer,Quality Assurance,Night,Junior,on_duty,17.2,95.7,2025-12-22T01:15:07Z
+WRK-0885,Operator 0885,Technician,Packaging,Night,Junior,on_duty,1.2,91.9,2024-02-17T00:33:11Z
+WRK-0886,Operator 0886,Supervisor,Reliability,Night,Lead,on_leave,12.1,98.8,2024-10-28T21:43:04Z
+WRK-0887,Operator 0887,Operator,Forming,Afternoon,Junior,on_duty,16.7,99.8,2025-02-04T08:45:37Z
+WRK-0888,Operator 0888,Operator,Assembly,Night,Lead,on_duty,3.2,88.8,2024-08-30T12:47:20Z
+WRK-0889,Operator 0889,Engineer,Forming,Morning,Lead,on_duty,5.8,90.6,2025-10-11T23:49:00Z
+WRK-0890,Operator 0890,Supervisor,Assembly,Morning,Junior,on_leave,11.6,91.1,2025-07-06T14:00:23Z
+WRK-0891,Operator 0891,Supervisor,Reliability,Night,Mid,on_duty,12.7,91.3,2024-10-23T10:01:17Z
+WRK-0892,Operator 0892,Operator,Reliability,Afternoon,Junior,on_duty,13.5,93.5,2026-04-07T12:26:21Z
+WRK-0893,Operator 0893,Operator,Assembly,Night,Senior,on_duty,7.5,99.8,2025-06-23T02:35:47Z
+WRK-0894,Operator 0894,Operator,Forming,Night,Mid,on_duty,5.3,91.9,2025-02-18T05:51:01Z
+WRK-0895,Operator 0895,Engineer,Packaging,Morning,Lead,on_duty,17.5,89.0,2024-05-07T17:40:54Z
+WRK-0896,Operator 0896,Technician,Machining,Afternoon,Junior,on_duty,2.1,89.4,2025-04-05T03:07:23Z
+WRK-0897,Operator 0897,Operator,Machining,Morning,Lead,on_duty,9.3,95.9,2026-02-03T14:14:53Z
+WRK-0898,Operator 0898,Engineer,Packaging,Morning,Mid,on_duty,10.5,86.9,2026-01-13T19:34:28Z
+WRK-0899,Operator 0899,Operator,Reliability,Morning,Lead,on_duty,12.0,97.3,2025-10-18T03:31:00Z
+WRK-0900,Operator 0900,Engineer,Forming,Afternoon,Junior,on_duty,17.8,96.2,2024-11-03T19:11:59Z
+WRK-0901,Operator 0901,Operator,Packaging,Morning,Mid,on_duty,12.1,88.7,2026-02-04T13:51:23Z
+WRK-0902,Operator 0902,Operator,Assembly,Morning,Mid,on_duty,15.8,91.1,2024-09-08T08:05:05Z
+WRK-0903,Operator 0903,Operator,Machining,Afternoon,Lead,on_leave,11.6,89.6,2026-02-08T14:35:10Z
+WRK-0904,Operator 0904,Operator,Packaging,Afternoon,Junior,on_duty,4.6,96.9,2025-06-17T22:32:41Z
+WRK-0905,Operator 0905,Technician,Forming,Night,Mid,on_leave,4.0,93.8,2024-12-28T11:05:36Z
+WRK-0906,Operator 0906,Technician,Assembly,Morning,Lead,off_shift,17.5,99.5,2026-06-06T15:21:10Z
+WRK-0907,Operator 0907,Engineer,Quality Assurance,Night,Junior,on_duty,11.8,94.8,2025-12-29T14:08:27Z
+WRK-0908,Operator 0908,Manager,Quality Assurance,Afternoon,Junior,on_duty,3.8,87.9,2025-10-10T15:29:07Z
+WRK-0909,Operator 0909,Supervisor,Reliability,Night,Senior,on_leave,7.2,88.9,2024-11-28T05:50:40Z
+WRK-0910,Operator 0910,Supervisor,Reliability,Morning,Mid,on_duty,14.3,90.3,2025-07-26T11:59:29Z
+WRK-0911,Operator 0911,Supervisor,Reliability,Night,Lead,on_duty,10.4,94.0,2025-08-13T20:13:42Z
+WRK-0912,Operator 0912,Supervisor,Reliability,Afternoon,Senior,on_duty,4.8,98.6,2025-06-17T09:44:33Z
+WRK-0913,Operator 0913,Supervisor,Packaging,Night,Lead,on_leave,14.2,95.2,2025-04-04T20:26:42Z
+WRK-0914,Operator 0914,Engineer,Assembly,Night,Senior,on_duty,4.2,98.8,2026-07-31T16:22:47Z
+WRK-0915,Operator 0915,Technician,Forming,Night,Mid,on_duty,7.0,88.7,2024-03-12T23:08:34Z
+WRK-0916,Operator 0916,Engineer,Quality Assurance,Morning,Senior,on_duty,2.8,90.0,2026-02-21T10:25:38Z
+WRK-0917,Operator 0917,Technician,Reliability,Morning,Senior,on_duty,5.8,94.5,2026-10-02T17:50:26Z
+WRK-0918,Operator 0918,Operator,Forming,Morning,Mid,on_duty,14.3,87.8,2025-02-21T20:47:26Z
+WRK-0919,Operator 0919,Engineer,Assembly,Afternoon,Senior,on_duty,13.3,95.0,2026-10-19T11:22:50Z
+WRK-0920,Operator 0920,Operator,Packaging,Morning,Mid,on_duty,15.1,98.4,2025-10-06T11:40:47Z
+WRK-0921,Operator 0921,Operator,Reliability,Night,Senior,off_shift,2.1,97.6,2026-04-14T03:05:15Z
+WRK-0922,Operator 0922,Technician,Forming,Night,Junior,on_duty,8.4,95.7,2026-07-25T15:39:23Z
+WRK-0923,Operator 0923,Technician,Machining,Afternoon,Senior,on_duty,3.3,95.9,2025-07-25T21:40:08Z
+WRK-0924,Operator 0924,Supervisor,Reliability,Morning,Senior,on_leave,3.4,92.4,2025-10-15T02:54:49Z
+WRK-0925,Operator 0925,Admin,Packaging,Morning,Senior,on_duty,7.1,86.5,2025-08-26T01:57:26Z
+WRK-0926,Operator 0926,Technician,Forming,Night,Senior,on_duty,2.0,97.3,2024-04-30T03:46:58Z
+WRK-0927,Operator 0927,Admin,Machining,Afternoon,Junior,on_duty,1.7,92.3,2024-04-28T08:06:17Z
+WRK-0928,Operator 0928,Operator,Assembly,Morning,Junior,on_leave,10.0,92.7,2025-03-17T15:53:24Z
+WRK-0929,Operator 0929,Engineer,Quality Assurance,Afternoon,Mid,on_duty,7.3,92.2,2025-05-22T03:13:06Z
+WRK-0930,Operator 0930,Operator,Reliability,Afternoon,Lead,on_duty,12.9,93.1,2025-05-01T19:43:23Z
+WRK-0931,Operator 0931,Admin,Packaging,Morning,Lead,on_duty,8.0,95.1,2025-07-03T16:18:57Z
+WRK-0932,Operator 0932,Operator,Packaging,Night,Lead,on_duty,8.0,92.9,2026-03-03T20:19:04Z
+WRK-0933,Operator 0933,Admin,Assembly,Night,Mid,on_duty,11.1,92.2,2026-06-30T23:00:50Z
+WRK-0934,Operator 0934,Supervisor,Quality Assurance,Morning,Junior,on_duty,16.0,93.4,2025-08-11T17:10:43Z
+WRK-0935,Operator 0935,Manager,Forming,Night,Senior,on_duty,12.5,91.3,2025-01-05T21:57:27Z
+WRK-0936,Operator 0936,Technician,Reliability,Morning,Mid,off_shift,17.8,97.1,2026-07-09T20:46:50Z
+WRK-0937,Operator 0937,Operator,Reliability,Afternoon,Lead,on_leave,13.7,97.5,2026-09-03T17:32:12Z
+WRK-0938,Operator 0938,Engineer,Machining,Night,Lead,off_shift,10.3,87.5,2026-04-01T04:02:39Z
+WRK-0939,Operator 0939,Engineer,Forming,Afternoon,Lead,on_duty,6.8,94.6,2026-08-09T01:27:13Z
+WRK-0940,Operator 0940,Technician,Packaging,Morning,Mid,on_duty,5.5,88.5,2026-08-31T13:13:59Z
+WRK-0941,Operator 0941,Operator,Quality Assurance,Afternoon,Mid,on_duty,5.5,88.2,2025-06-14T06:47:44Z
+WRK-0942,Operator 0942,Technician,Reliability,Morning,Lead,on_leave,2.9,90.2,2024-06-02T21:09:01Z
+WRK-0943,Operator 0943,Operator,Forming,Morning,Lead,on_duty,10.5,91.7,2024-02-24T23:50:18Z
+WRK-0944,Operator 0944,Operator,Machining,Night,Junior,on_duty,0.9,86.4,2026-07-08T06:05:09Z
+WRK-0945,Operator 0945,Operator,Assembly,Night,Mid,on_duty,8.1,89.3,2025-07-27T11:05:55Z
+WRK-0946,Operator 0946,Technician,Packaging,Morning,Mid,on_duty,2.7,87.2,2026-01-21T20:33:51Z
+WRK-0947,Operator 0947,Technician,Machining,Night,Senior,on_leave,2.7,88.1,2025-12-14T22:02:49Z
+WRK-0948,Operator 0948,Technician,Forming,Afternoon,Senior,on_duty,2.2,90.7,2024-02-27T16:43:01Z
+WRK-0949,Operator 0949,Technician,Reliability,Afternoon,Mid,on_duty,14.8,93.6,2025-05-08T02:10:48Z
+WRK-0950,Operator 0950,Supervisor,Assembly,Morning,Mid,on_duty,3.7,98.3,2025-03-07T06:14:23Z
+WRK-0951,Operator 0951,Supervisor,Quality Assurance,Night,Lead,on_duty,15.4,98.2,2025-07-22T16:59:16Z
+WRK-0952,Operator 0952,Admin,Assembly,Afternoon,Mid,on_duty,16.0,99.8,2024-09-27T18:32:38Z
+WRK-0953,Operator 0953,Operator,Packaging,Night,Mid,on_duty,5.5,97.7,2026-01-20T09:31:52Z
+WRK-0954,Operator 0954,Technician,Forming,Night,Junior,on_duty,7.6,86.5,2025-12-31T15:51:49Z
+WRK-0955,Operator 0955,Manager,Quality Assurance,Night,Mid,on_leave,10.0,99.0,2026-04-12T08:58:05Z
+WRK-0956,Operator 0956,Operator,Forming,Morning,Junior,on_duty,4.2,91.6,2025-10-21T19:35:28Z
+WRK-0957,Operator 0957,Technician,Machining,Afternoon,Junior,on_leave,9.8,98.3,2025-05-11T17:36:31Z
+WRK-0958,Operator 0958,Operator,Packaging,Afternoon,Senior,on_duty,16.1,98.3,2024-11-30T17:47:09Z
+WRK-0959,Operator 0959,Engineer,Machining,Night,Lead,off_shift,7.2,86.3,2026-07-12T02:26:41Z
+WRK-0960,Operator 0960,Supervisor,Forming,Morning,Mid,on_duty,16.7,93.1,2025-03-26T14:31:22Z
+WRK-0961,Operator 0961,Engineer,Machining,Night,Lead,on_leave,5.5,98.6,2026-08-23T06:08:43Z
+WRK-0962,Operator 0962,Supervisor,Forming,Afternoon,Junior,off_shift,17.6,95.4,2026-04-20T05:57:55Z
+WRK-0963,Operator 0963,Engineer,Forming,Night,Mid,off_shift,13.6,93.0,2026-10-27T03:36:44Z
+WRK-0964,Operator 0964,Engineer,Machining,Afternoon,Lead,on_duty,16.5,86.8,2026-02-20T13:14:55Z
+WRK-0965,Operator 0965,Technician,Forming,Afternoon,Mid,on_duty,0.7,96.2,2025-07-01T20:01:19Z
+WRK-0966,Operator 0966,Manager,Forming,Night,Junior,on_duty,8.5,89.4,2025-08-30T07:56:26Z
+WRK-0967,Operator 0967,Supervisor,Packaging,Morning,Senior,on_duty,9.7,98.6,2024-12-10T17:48:11Z
+WRK-0968,Operator 0968,Supervisor,Quality Assurance,Night,Lead,on_duty,16.0,92.1,2026-06-09T00:34:28Z
+WRK-0969,Operator 0969,Operator,Forming,Morning,Lead,on_duty,14.5,89.8,2025-01-02T11:48:13Z
+WRK-0970,Operator 0970,Technician,Reliability,Night,Mid,on_duty,10.9,99.5,2026-09-20T21:45:36Z
+WRK-0971,Operator 0971,Engineer,Machining,Afternoon,Mid,on_duty,15.9,95.7,2026-03-27T08:32:56Z
+WRK-0972,Operator 0972,Engineer,Quality Assurance,Night,Lead,on_duty,14.0,88.1,2024-09-06T14:00:52Z
+WRK-0973,Operator 0973,Operator,Machining,Night,Senior,on_duty,2.9,89.9,2025-01-23T17:10:00Z
+WRK-0974,Operator 0974,Operator,Quality Assurance,Morning,Lead,on_duty,14.7,90.1,2024-05-17T01:59:42Z
+WRK-0975,Operator 0975,Technician,Assembly,Morning,Lead,on_duty,2.9,87.3,2025-10-21T01:54:59Z
+WRK-0976,Operator 0976,Technician,Machining,Night,Junior,on_leave,6.8,91.3,2025-01-06T10:06:09Z
+WRK-0977,Operator 0977,Technician,Packaging,Morning,Junior,on_duty,12.1,88.7,2025-03-14T06:45:44Z
+WRK-0978,Operator 0978,Operator,Quality Assurance,Afternoon,Lead,on_duty,13.0,96.8,2025-11-28T02:18:41Z
+WRK-0979,Operator 0979,Operator,Quality Assurance,Morning,Lead,on_leave,14.5,89.3,2024-07-05T11:35:12Z
+WRK-0980,Operator 0980,Operator,Reliability,Night,Mid,on_duty,14.2,99.8,2024-11-24T07:31:39Z
+WRK-0981,Operator 0981,Technician,Reliability,Afternoon,Junior,on_duty,16.4,91.9,2024-08-24T00:42:33Z
+WRK-0982,Operator 0982,Engineer,Reliability,Morning,Junior,on_duty,9.0,90.5,2025-12-02T07:42:48Z
+WRK-0983,Operator 0983,Technician,Assembly,Night,Mid,on_duty,12.2,99.2,2024-08-19T15:49:55Z
+WRK-0984,Operator 0984,Operator,Machining,Night,Junior,on_leave,17.5,97.7,2026-04-28T16:58:08Z
+WRK-0985,Operator 0985,Supervisor,Packaging,Afternoon,Junior,on_leave,5.9,93.2,2025-02-15T19:53:41Z
+WRK-0986,Operator 0986,Technician,Machining,Morning,Mid,on_leave,4.5,90.5,2026-09-04T03:45:25Z
+WRK-0987,Operator 0987,Manager,Assembly,Morning,Junior,off_shift,4.9,99.4,2024-07-19T14:09:46Z
+WRK-0988,Operator 0988,Supervisor,Assembly,Night,Senior,on_leave,12.8,92.2,2025-01-28T21:33:50Z
+WRK-0989,Operator 0989,Manager,Reliability,Afternoon,Mid,off_shift,3.4,94.8,2026-03-03T22:43:26Z
+WRK-0990,Operator 0990,Technician,Machining,Night,Mid,on_duty,13.6,88.5,2024-07-08T13:07:02Z
+WRK-0991,Operator 0991,Engineer,Forming,Night,Junior,off_shift,7.2,97.8,2024-10-25T08:40:54Z
+WRK-0992,Operator 0992,Engineer,Reliability,Afternoon,Mid,on_duty,17.4,91.2,2026-09-27T22:24:14Z
+WRK-0993,Operator 0993,Operator,Packaging,Night,Lead,on_duty,8.1,97.7,2026-05-19T02:31:22Z
+WRK-0994,Operator 0994,Operator,Machining,Night,Junior,on_duty,1.1,89.4,2025-09-28T09:53:39Z
+WRK-0995,Operator 0995,Operator,Reliability,Night,Senior,off_shift,4.0,88.2,2026-06-09T09:53:34Z
+WRK-0996,Operator 0996,Technician,Assembly,Morning,Lead,on_duty,12.8,89.2,2025-03-24T11:34:14Z
+WRK-0997,Operator 0997,Supervisor,Forming,Night,Junior,on_duty,4.1,98.9,2026-01-10T15:11:05Z
+WRK-0998,Operator 0998,Admin,Reliability,Afternoon,Mid,on_duty,5.9,94.4,2025-03-05T09:10:35Z
+WRK-0999,Operator 0999,Engineer,Forming,Morning,Senior,on_duty,3.7,93.5,2024-08-12T08:37:22Z
+WRK-1000,Operator 1000,Operator,Reliability,Afternoon,Mid,off_shift,15.1,88.8,2025-02-18T17:43:21Z

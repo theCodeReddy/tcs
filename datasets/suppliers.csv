@@ -1,0 +1,1001 @@
+supplier_id,supplier_name,category,region,contact_email,lead_time_days,reliability_score,on_time_rate,status,created_at
+SUP-0001,Industrial Partner 0001 Corp,Electronics,Europe,supply0001@industrial-partner.com,11,78.4,82.9,probation,2026-07-23T15:39:41Z
+SUP-0002,Industrial Partner 0002 Corp,Raw Metals,LatAm,supply0002@industrial-partner.com,17,88.3,80.1,active,2026-10-15T00:45:31Z
+SUP-0003,Industrial Partner 0003 Corp,Raw Metals,Asia-Pacific,supply0003@industrial-partner.com,6,85.0,79.8,active,2026-07-07T17:52:43Z
+SUP-0004,Industrial Partner 0004 Corp,Consumables,Europe,supply0004@industrial-partner.com,3,95.0,80.8,probation,2026-12-02T11:09:55Z
+SUP-0005,Industrial Partner 0005 Corp,Spare Parts,Asia-Pacific,supply0005@industrial-partner.com,14,94.6,88.4,probation,2026-08-05T04:55:22Z
+SUP-0006,Industrial Partner 0006 Corp,Polymers,LatAm,supply0006@industrial-partner.com,15,73.8,88.8,active,2026-07-02T17:47:15Z
+SUP-0007,Industrial Partner 0007 Corp,Raw Metals,LatAm,supply0007@industrial-partner.com,4,94.2,92.1,active,2026-09-23T14:51:01Z
+SUP-0008,Industrial Partner 0008 Corp,Spare Parts,Europe,supply0008@industrial-partner.com,12,76.2,84.8,active,2026-09-05T08:15:30Z
+SUP-0009,Industrial Partner 0009 Corp,Consumables,Europe,supply0009@industrial-partner.com,11,90.3,78.3,active,2026-08-30T13:36:31Z
+SUP-0010,Industrial Partner 0010 Corp,Spare Parts,North America,supply0010@industrial-partner.com,15,73.8,90.2,active,2026-11-02T02:37:49Z
+SUP-0011,Industrial Partner 0011 Corp,Electronics,LatAm,supply0011@industrial-partner.com,3,74.2,77.7,active,2026-08-09T16:01:25Z
+SUP-0012,Industrial Partner 0012 Corp,Consumables,Europe,supply0012@industrial-partner.com,4,98.1,98.1,active,2026-07-29T14:53:57Z
+SUP-0013,Industrial Partner 0013 Corp,Consumables,Europe,supply0013@industrial-partner.com,3,95.9,93.6,active,2026-07-17T02:23:59Z
+SUP-0014,Industrial Partner 0014 Corp,Electronics,Europe,supply0014@industrial-partner.com,20,84.7,89.0,active,2026-08-18T22:19:57Z
+SUP-0015,Industrial Partner 0015 Corp,Consumables,North America,supply0015@industrial-partner.com,15,77.8,77.7,active,2026-11-13T12:02:15Z
+SUP-0016,Industrial Partner 0016 Corp,Raw Metals,North America,supply0016@industrial-partner.com,4,78.2,86.5,active,2026-11-19T03:55:18Z
+SUP-0017,Industrial Partner 0017 Corp,Electronics,Asia-Pacific,supply0017@industrial-partner.com,2,80.1,78.8,active,2026-10-06T16:59:35Z
+SUP-0018,Industrial Partner 0018 Corp,Consumables,Europe,supply0018@industrial-partner.com,17,81.8,99.0,active,2026-08-23T23:02:48Z
+SUP-0019,Industrial Partner 0019 Corp,Raw Metals,Europe,supply0019@industrial-partner.com,11,73.9,85.2,active,2026-10-30T04:52:54Z
+SUP-0020,Industrial Partner 0020 Corp,Spare Parts,LatAm,supply0020@industrial-partner.com,2,81.0,91.1,active,2026-08-20T14:13:08Z
+SUP-0021,Industrial Partner 0021 Corp,Raw Metals,North America,supply0021@industrial-partner.com,14,73.4,77.8,probation,2026-09-11T05:41:33Z
+SUP-0022,Industrial Partner 0022 Corp,Electronics,Europe,supply0022@industrial-partner.com,15,73.5,85.5,active,2026-09-05T04:31:57Z
+SUP-0023,Industrial Partner 0023 Corp,Consumables,Europe,supply0023@industrial-partner.com,9,96.1,79.0,probation,2026-08-31T10:29:57Z
+SUP-0024,Industrial Partner 0024 Corp,Electronics,Europe,supply0024@industrial-partner.com,7,90.9,89.1,active,2026-07-23T21:13:35Z
+SUP-0025,Industrial Partner 0025 Corp,Spare Parts,North America,supply0025@industrial-partner.com,4,93.2,99.1,active,2026-06-30T20:18:57Z
+SUP-0026,Industrial Partner 0026 Corp,Consumables,LatAm,supply0026@industrial-partner.com,9,90.9,85.7,probation,2026-11-23T01:48:56Z
+SUP-0027,Industrial Partner 0027 Corp,Consumables,Europe,supply0027@industrial-partner.com,16,80.8,92.4,active,2026-07-20T00:21:22Z
+SUP-0028,Industrial Partner 0028 Corp,Consumables,North America,supply0028@industrial-partner.com,18,90.5,77.2,active,2026-07-03T22:51:39Z
+SUP-0029,Industrial Partner 0029 Corp,Raw Metals,Asia-Pacific,supply0029@industrial-partner.com,6,96.5,81.1,active,2026-10-26T00:20:12Z
+SUP-0030,Industrial Partner 0030 Corp,Polymers,Asia-Pacific,supply0030@industrial-partner.com,9,97.8,78.1,active,2026-11-24T03:19:05Z
+SUP-0031,Industrial Partner 0031 Corp,Consumables,Asia-Pacific,supply0031@industrial-partner.com,10,83.4,79.4,active,2026-11-03T19:33:07Z
+SUP-0032,Industrial Partner 0032 Corp,Electronics,LatAm,supply0032@industrial-partner.com,12,96.5,79.0,active,2026-10-08T00:23:15Z
+SUP-0033,Industrial Partner 0033 Corp,Consumables,Asia-Pacific,supply0033@industrial-partner.com,9,92.7,90.8,active,2026-08-28T18:25:17Z
+SUP-0034,Industrial Partner 0034 Corp,Polymers,Europe,supply0034@industrial-partner.com,13,78.0,86.3,probation,2026-09-12T23:08:48Z
+SUP-0035,Industrial Partner 0035 Corp,Polymers,Europe,supply0035@industrial-partner.com,14,87.7,89.2,active,2026-11-03T09:46:20Z
+SUP-0036,Industrial Partner 0036 Corp,Spare Parts,Asia-Pacific,supply0036@industrial-partner.com,2,79.8,90.0,active,2026-11-23T09:56:23Z
+SUP-0037,Industrial Partner 0037 Corp,Raw Metals,LatAm,supply0037@industrial-partner.com,2,77.8,83.2,active,2026-12-02T03:04:51Z
+SUP-0038,Industrial Partner 0038 Corp,Spare Parts,Asia-Pacific,supply0038@industrial-partner.com,15,85.8,95.9,active,2026-08-16T03:47:11Z
+SUP-0039,Industrial Partner 0039 Corp,Raw Metals,Asia-Pacific,supply0039@industrial-partner.com,17,89.4,87.7,active,2026-09-17T10:18:58Z
+SUP-0040,Industrial Partner 0040 Corp,Spare Parts,North America,supply0040@industrial-partner.com,20,72.7,96.4,active,2026-10-22T04:28:25Z
+SUP-0041,Industrial Partner 0041 Corp,Electronics,Europe,supply0041@industrial-partner.com,12,80.6,94.4,active,2026-09-16T15:06:47Z
+SUP-0042,Industrial Partner 0042 Corp,Polymers,Asia-Pacific,supply0042@industrial-partner.com,9,82.7,92.2,active,2026-11-05T08:51:32Z
+SUP-0043,Industrial Partner 0043 Corp,Raw Metals,LatAm,supply0043@industrial-partner.com,5,78.3,87.4,active,2026-08-21T00:25:25Z
+SUP-0044,Industrial Partner 0044 Corp,Polymers,LatAm,supply0044@industrial-partner.com,18,91.9,95.4,active,2026-10-09T08:06:08Z
+SUP-0045,Industrial Partner 0045 Corp,Spare Parts,Asia-Pacific,supply0045@industrial-partner.com,4,78.3,91.7,active,2026-09-11T07:23:18Z
+SUP-0046,Industrial Partner 0046 Corp,Consumables,LatAm,supply0046@industrial-partner.com,6,88.4,93.3,probation,2026-10-15T21:45:07Z
+SUP-0047,Industrial Partner 0047 Corp,Electronics,North America,supply0047@industrial-partner.com,11,95.0,76.5,probation,2026-08-08T20:14:33Z
+SUP-0048,Industrial Partner 0048 Corp,Raw Metals,Asia-Pacific,supply0048@industrial-partner.com,12,97.8,84.7,active,2026-07-14T14:13:48Z
+SUP-0049,Industrial Partner 0049 Corp,Polymers,Europe,supply0049@industrial-partner.com,12,76.9,91.1,active,2026-10-01T11:44:48Z
+SUP-0050,Industrial Partner 0050 Corp,Polymers,Europe,supply0050@industrial-partner.com,6,78.3,76.7,active,2026-08-12T13:03:42Z
+SUP-0051,Industrial Partner 0051 Corp,Electronics,LatAm,supply0051@industrial-partner.com,6,79.6,87.4,probation,2026-10-14T06:15:31Z
+SUP-0052,Industrial Partner 0052 Corp,Spare Parts,Asia-Pacific,supply0052@industrial-partner.com,5,81.5,88.2,active,2026-11-02T09:00:27Z
+SUP-0053,Industrial Partner 0053 Corp,Raw Metals,Europe,supply0053@industrial-partner.com,7,79.8,81.4,active,2026-11-17T16:19:05Z
+SUP-0054,Industrial Partner 0054 Corp,Raw Metals,LatAm,supply0054@industrial-partner.com,14,91.6,82.2,active,2026-08-21T21:22:46Z
+SUP-0055,Industrial Partner 0055 Corp,Polymers,Europe,supply0055@industrial-partner.com,6,85.1,92.8,probation,2026-07-17T09:32:51Z
+SUP-0056,Industrial Partner 0056 Corp,Polymers,LatAm,supply0056@industrial-partner.com,2,73.4,77.0,active,2026-10-17T15:47:51Z
+SUP-0057,Industrial Partner 0057 Corp,Spare Parts,Europe,supply0057@industrial-partner.com,14,77.6,75.3,active,2026-09-26T04:25:16Z
+SUP-0058,Industrial Partner 0058 Corp,Polymers,Europe,supply0058@industrial-partner.com,20,78.9,97.8,probation,2026-09-19T23:28:13Z
+SUP-0059,Industrial Partner 0059 Corp,Consumables,Asia-Pacific,supply0059@industrial-partner.com,16,93.5,92.4,active,2026-10-29T03:25:50Z
+SUP-0060,Industrial Partner 0060 Corp,Spare Parts,LatAm,supply0060@industrial-partner.com,15,75.6,88.6,active,2026-07-20T17:36:29Z
+SUP-0061,Industrial Partner 0061 Corp,Electronics,North America,supply0061@industrial-partner.com,9,74.6,93.9,active,2026-08-30T02:26:38Z
+SUP-0062,Industrial Partner 0062 Corp,Spare Parts,Asia-Pacific,supply0062@industrial-partner.com,7,89.7,81.5,probation,2026-08-07T03:50:58Z
+SUP-0063,Industrial Partner 0063 Corp,Electronics,Europe,supply0063@industrial-partner.com,14,74.4,91.8,active,2026-09-06T08:54:30Z
+SUP-0064,Industrial Partner 0064 Corp,Electronics,LatAm,supply0064@industrial-partner.com,13,91.5,89.6,active,2026-09-03T08:25:35Z
+SUP-0065,Industrial Partner 0065 Corp,Electronics,LatAm,supply0065@industrial-partner.com,16,77.0,82.3,probation,2026-08-16T10:04:10Z
+SUP-0066,Industrial Partner 0066 Corp,Consumables,North America,supply0066@industrial-partner.com,3,89.6,82.1,active,2026-07-06T10:39:06Z
+SUP-0067,Industrial Partner 0067 Corp,Polymers,Asia-Pacific,supply0067@industrial-partner.com,6,81.7,86.9,active,2026-08-01T00:32:25Z
+SUP-0068,Industrial Partner 0068 Corp,Consumables,LatAm,supply0068@industrial-partner.com,14,74.1,77.2,active,2026-08-22T04:55:42Z
+SUP-0069,Industrial Partner 0069 Corp,Spare Parts,North America,supply0069@industrial-partner.com,19,91.4,92.6,probation,2026-08-02T16:20:30Z
+SUP-0070,Industrial Partner 0070 Corp,Spare Parts,LatAm,supply0070@industrial-partner.com,18,72.1,97.4,active,2026-09-25T00:21:54Z
+SUP-0071,Industrial Partner 0071 Corp,Polymers,North America,supply0071@industrial-partner.com,16,92.9,97.2,active,2026-07-12T18:07:17Z
+SUP-0072,Industrial Partner 0072 Corp,Electronics,North America,supply0072@industrial-partner.com,17,97.1,89.4,active,2026-11-03T10:55:45Z
+SUP-0073,Industrial Partner 0073 Corp,Consumables,Europe,supply0073@industrial-partner.com,19,77.8,80.2,active,2026-09-07T05:25:49Z
+SUP-0074,Industrial Partner 0074 Corp,Polymers,Asia-Pacific,supply0074@industrial-partner.com,4,85.4,75.2,active,2026-07-14T09:00:11Z
+SUP-0075,Industrial Partner 0075 Corp,Polymers,LatAm,supply0075@industrial-partner.com,16,92.0,88.3,active,2026-11-18T18:03:41Z
+SUP-0076,Industrial Partner 0076 Corp,Polymers,North America,supply0076@industrial-partner.com,4,80.4,81.1,active,2026-11-02T11:59:40Z
+SUP-0077,Industrial Partner 0077 Corp,Polymers,North America,supply0077@industrial-partner.com,10,88.6,82.1,active,2026-09-26T02:17:58Z
+SUP-0078,Industrial Partner 0078 Corp,Electronics,Asia-Pacific,supply0078@industrial-partner.com,14,72.8,91.3,active,2026-07-15T06:47:11Z
+SUP-0079,Industrial Partner 0079 Corp,Raw Metals,Europe,supply0079@industrial-partner.com,8,80.9,78.0,probation,2026-10-06T09:36:16Z
+SUP-0080,Industrial Partner 0080 Corp,Spare Parts,Asia-Pacific,supply0080@industrial-partner.com,7,80.2,89.7,active,2026-09-26T14:26:21Z
+SUP-0081,Industrial Partner 0081 Corp,Polymers,Europe,supply0081@industrial-partner.com,6,90.6,93.3,active,2026-11-19T23:43:12Z
+SUP-0082,Industrial Partner 0082 Corp,Consumables,Asia-Pacific,supply0082@industrial-partner.com,19,89.4,75.8,active,2026-07-04T11:49:22Z
+SUP-0083,Industrial Partner 0083 Corp,Polymers,Europe,supply0083@industrial-partner.com,2,91.0,88.7,active,2026-08-05T20:16:22Z
+SUP-0084,Industrial Partner 0084 Corp,Spare Parts,LatAm,supply0084@industrial-partner.com,12,96.4,92.7,probation,2026-08-30T00:17:56Z
+SUP-0085,Industrial Partner 0085 Corp,Raw Metals,North America,supply0085@industrial-partner.com,4,98.0,85.6,active,2026-08-23T07:18:48Z
+SUP-0086,Industrial Partner 0086 Corp,Spare Parts,LatAm,supply0086@industrial-partner.com,12,74.9,82.4,probation,2026-08-27T00:37:05Z
+SUP-0087,Industrial Partner 0087 Corp,Raw Metals,Europe,supply0087@industrial-partner.com,16,89.7,78.8,active,2026-07-28T15:56:30Z
+SUP-0088,Industrial Partner 0088 Corp,Consumables,North America,supply0088@industrial-partner.com,16,81.5,98.4,active,2026-09-26T04:48:15Z
+SUP-0089,Industrial Partner 0089 Corp,Polymers,LatAm,supply0089@industrial-partner.com,5,80.8,85.0,active,2026-07-13T03:50:00Z
+SUP-0090,Industrial Partner 0090 Corp,Spare Parts,LatAm,supply0090@industrial-partner.com,18,95.0,79.8,probation,2026-10-27T19:06:07Z
+SUP-0091,Industrial Partner 0091 Corp,Polymers,North America,supply0091@industrial-partner.com,8,86.7,76.2,active,2026-11-03T16:30:19Z
+SUP-0092,Industrial Partner 0092 Corp,Polymers,Asia-Pacific,supply0092@industrial-partner.com,10,84.3,80.7,active,2026-07-24T09:06:56Z
+SUP-0093,Industrial Partner 0093 Corp,Polymers,North America,supply0093@industrial-partner.com,19,77.3,95.3,active,2026-10-08T10:05:25Z
+SUP-0094,Industrial Partner 0094 Corp,Polymers,North America,supply0094@industrial-partner.com,12,92.6,79.5,active,2026-10-19T19:50:39Z
+SUP-0095,Industrial Partner 0095 Corp,Consumables,Europe,supply0095@industrial-partner.com,18,96.1,91.4,active,2026-11-13T22:18:27Z
+SUP-0096,Industrial Partner 0096 Corp,Raw Metals,Europe,supply0096@industrial-partner.com,3,90.5,97.5,active,2026-07-28T04:11:04Z
+SUP-0097,Industrial Partner 0097 Corp,Raw Metals,LatAm,supply0097@industrial-partner.com,18,92.0,84.4,active,2026-07-25T07:26:31Z
+SUP-0098,Industrial Partner 0098 Corp,Consumables,Asia-Pacific,supply0098@industrial-partner.com,19,75.0,88.0,probation,2026-08-20T02:17:39Z
+SUP-0099,Industrial Partner 0099 Corp,Electronics,Europe,supply0099@industrial-partner.com,4,80.8,78.8,probation,2026-07-29T23:31:22Z
+SUP-0100,Industrial Partner 0100 Corp,Polymers,LatAm,supply0100@industrial-partner.com,18,85.0,80.6,active,2026-07-23T12:58:40Z
+SUP-0101,Industrial Partner 0101 Corp,Polymers,North America,supply0101@industrial-partner.com,12,93.7,84.5,probation,2026-11-29T19:46:31Z
+SUP-0102,Industrial Partner 0102 Corp,Consumables,LatAm,supply0102@industrial-partner.com,3,74.7,91.7,active,2026-09-09T11:27:28Z
+SUP-0103,Industrial Partner 0103 Corp,Raw Metals,North America,supply0103@industrial-partner.com,15,77.8,86.9,active,2026-08-02T04:47:12Z
+SUP-0104,Industrial Partner 0104 Corp,Spare Parts,North America,supply0104@industrial-partner.com,8,98.5,95.8,active,2026-07-23T15:59:43Z
+SUP-0105,Industrial Partner 0105 Corp,Spare Parts,North America,supply0105@industrial-partner.com,6,76.0,93.3,probation,2026-08-24T01:33:50Z
+SUP-0106,Industrial Partner 0106 Corp,Polymers,Europe,supply0106@industrial-partner.com,18,92.4,88.9,active,2026-10-05T08:41:14Z
+SUP-0107,Industrial Partner 0107 Corp,Consumables,LatAm,supply0107@industrial-partner.com,7,83.4,85.6,probation,2026-08-13T22:06:14Z
+SUP-0108,Industrial Partner 0108 Corp,Polymers,LatAm,supply0108@industrial-partner.com,13,96.4,88.7,active,2026-08-15T12:21:12Z
+SUP-0109,Industrial Partner 0109 Corp,Electronics,North America,supply0109@industrial-partner.com,7,73.9,85.6,probation,2026-11-08T17:28:41Z
+SUP-0110,Industrial Partner 0110 Corp,Polymers,Asia-Pacific,supply0110@industrial-partner.com,8,92.5,86.5,probation,2026-10-27T00:46:50Z
+SUP-0111,Industrial Partner 0111 Corp,Raw Metals,LatAm,supply0111@industrial-partner.com,12,98.4,82.5,active,2026-09-25T12:38:02Z
+SUP-0112,Industrial Partner 0112 Corp,Consumables,LatAm,supply0112@industrial-partner.com,8,91.5,79.2,probation,2026-07-16T20:51:41Z
+SUP-0113,Industrial Partner 0113 Corp,Consumables,Europe,supply0113@industrial-partner.com,11,82.1,98.6,active,2026-10-11T15:31:05Z
+SUP-0114,Industrial Partner 0114 Corp,Polymers,Asia-Pacific,supply0114@industrial-partner.com,14,98.9,76.2,active,2026-09-24T21:48:53Z
+SUP-0115,Industrial Partner 0115 Corp,Electronics,Europe,supply0115@industrial-partner.com,11,94.3,76.2,active,2026-08-27T07:05:08Z
+SUP-0116,Industrial Partner 0116 Corp,Polymers,North America,supply0116@industrial-partner.com,15,90.9,77.7,probation,2026-08-19T04:21:41Z
+SUP-0117,Industrial Partner 0117 Corp,Consumables,LatAm,supply0117@industrial-partner.com,17,79.4,84.8,active,2026-10-21T06:22:55Z
+SUP-0118,Industrial Partner 0118 Corp,Raw Metals,Asia-Pacific,supply0118@industrial-partner.com,4,92.9,87.5,active,2026-11-24T07:56:13Z
+SUP-0119,Industrial Partner 0119 Corp,Raw Metals,Europe,supply0119@industrial-partner.com,4,97.2,82.5,active,2026-07-21T03:54:28Z
+SUP-0120,Industrial Partner 0120 Corp,Consumables,Asia-Pacific,supply0120@industrial-partner.com,10,89.8,93.2,probation,2026-11-26T10:29:44Z
+SUP-0121,Industrial Partner 0121 Corp,Electronics,North America,supply0121@industrial-partner.com,15,82.7,83.8,active,2026-07-08T18:35:01Z
+SUP-0122,Industrial Partner 0122 Corp,Polymers,LatAm,supply0122@industrial-partner.com,17,99.3,78.0,active,2026-10-18T01:03:58Z
+SUP-0123,Industrial Partner 0123 Corp,Consumables,Asia-Pacific,supply0123@industrial-partner.com,10,73.6,85.5,probation,2026-10-20T06:45:31Z
+SUP-0124,Industrial Partner 0124 Corp,Spare Parts,Europe,supply0124@industrial-partner.com,17,80.9,85.9,active,2026-10-10T15:35:12Z
+SUP-0125,Industrial Partner 0125 Corp,Consumables,Asia-Pacific,supply0125@industrial-partner.com,5,98.7,87.5,active,2026-11-26T02:59:38Z
+SUP-0126,Industrial Partner 0126 Corp,Polymers,North America,supply0126@industrial-partner.com,15,89.2,82.3,active,2026-08-13T04:17:14Z
+SUP-0127,Industrial Partner 0127 Corp,Spare Parts,Europe,supply0127@industrial-partner.com,14,74.7,85.1,active,2026-08-24T04:40:22Z
+SUP-0128,Industrial Partner 0128 Corp,Raw Metals,Asia-Pacific,supply0128@industrial-partner.com,17,87.6,83.5,active,2026-11-10T05:55:15Z
+SUP-0129,Industrial Partner 0129 Corp,Raw Metals,LatAm,supply0129@industrial-partner.com,2,99.8,79.4,active,2026-11-11T17:46:25Z
+SUP-0130,Industrial Partner 0130 Corp,Electronics,Europe,supply0130@industrial-partner.com,15,97.8,83.7,active,2026-08-18T21:06:47Z
+SUP-0131,Industrial Partner 0131 Corp,Polymers,Asia-Pacific,supply0131@industrial-partner.com,12,80.6,90.8,active,2026-07-11T11:24:49Z
+SUP-0132,Industrial Partner 0132 Corp,Electronics,Europe,supply0132@industrial-partner.com,17,78.9,98.9,active,2026-10-13T08:08:47Z
+SUP-0133,Industrial Partner 0133 Corp,Spare Parts,North America,supply0133@industrial-partner.com,17,79.5,87.1,active,2026-08-01T16:11:44Z
+SUP-0134,Industrial Partner 0134 Corp,Raw Metals,LatAm,supply0134@industrial-partner.com,8,78.1,86.9,active,2026-09-13T00:00:26Z
+SUP-0135,Industrial Partner 0135 Corp,Spare Parts,LatAm,supply0135@industrial-partner.com,12,77.4,81.8,active,2026-11-22T02:47:14Z
+SUP-0136,Industrial Partner 0136 Corp,Spare Parts,Asia-Pacific,supply0136@industrial-partner.com,3,80.4,84.8,active,2026-12-02T23:24:57Z
+SUP-0137,Industrial Partner 0137 Corp,Consumables,North America,supply0137@industrial-partner.com,3,93.8,97.0,active,2026-08-04T19:54:42Z
+SUP-0138,Industrial Partner 0138 Corp,Consumables,Asia-Pacific,supply0138@industrial-partner.com,3,86.7,79.9,active,2026-07-25T19:54:16Z
+SUP-0139,Industrial Partner 0139 Corp,Consumables,North America,supply0139@industrial-partner.com,14,78.2,86.4,probation,2026-09-13T18:53:14Z
+SUP-0140,Industrial Partner 0140 Corp,Spare Parts,LatAm,supply0140@industrial-partner.com,13,95.2,98.1,active,2026-09-06T00:30:46Z
+SUP-0141,Industrial Partner 0141 Corp,Spare Parts,North America,supply0141@industrial-partner.com,19,84.1,92.3,probation,2026-09-21T21:40:49Z
+SUP-0142,Industrial Partner 0142 Corp,Polymers,Asia-Pacific,supply0142@industrial-partner.com,2,76.3,89.9,active,2026-11-01T23:30:47Z
+SUP-0143,Industrial Partner 0143 Corp,Consumables,Europe,supply0143@industrial-partner.com,17,89.4,88.4,active,2026-08-27T09:21:55Z
+SUP-0144,Industrial Partner 0144 Corp,Polymers,LatAm,supply0144@industrial-partner.com,17,73.5,75.4,probation,2026-10-06T19:58:15Z
+SUP-0145,Industrial Partner 0145 Corp,Raw Metals,LatAm,supply0145@industrial-partner.com,4,72.6,88.7,probation,2026-11-07T22:59:26Z
+SUP-0146,Industrial Partner 0146 Corp,Consumables,Asia-Pacific,supply0146@industrial-partner.com,5,93.7,83.6,active,2026-10-07T05:38:14Z
+SUP-0147,Industrial Partner 0147 Corp,Polymers,Asia-Pacific,supply0147@industrial-partner.com,17,80.6,78.7,active,2026-09-01T18:25:49Z
+SUP-0148,Industrial Partner 0148 Corp,Electronics,Asia-Pacific,supply0148@industrial-partner.com,17,89.2,85.0,probation,2026-11-30T23:18:52Z
+SUP-0149,Industrial Partner 0149 Corp,Electronics,Asia-Pacific,supply0149@industrial-partner.com,17,84.4,86.9,active,2026-07-06T16:54:50Z
+SUP-0150,Industrial Partner 0150 Corp,Electronics,Europe,supply0150@industrial-partner.com,8,99.6,92.6,active,2026-09-29T14:40:23Z
+SUP-0151,Industrial Partner 0151 Corp,Electronics,Asia-Pacific,supply0151@industrial-partner.com,17,74.4,89.7,probation,2026-09-19T18:59:15Z
+SUP-0152,Industrial Partner 0152 Corp,Consumables,North America,supply0152@industrial-partner.com,4,99.4,81.0,active,2026-09-19T20:07:53Z
+SUP-0153,Industrial Partner 0153 Corp,Spare Parts,Europe,supply0153@industrial-partner.com,20,91.3,89.7,active,2026-11-01T15:45:22Z
+SUP-0154,Industrial Partner 0154 Corp,Raw Metals,Asia-Pacific,supply0154@industrial-partner.com,9,99.7,87.0,active,2026-09-20T17:02:31Z
+SUP-0155,Industrial Partner 0155 Corp,Raw Metals,Asia-Pacific,supply0155@industrial-partner.com,5,77.2,85.1,active,2026-10-05T20:10:54Z
+SUP-0156,Industrial Partner 0156 Corp,Electronics,North America,supply0156@industrial-partner.com,2,80.2,90.1,active,2026-10-15T06:52:34Z
+SUP-0157,Industrial Partner 0157 Corp,Spare Parts,LatAm,supply0157@industrial-partner.com,16,75.3,86.0,active,2026-08-29T05:21:19Z
+SUP-0158,Industrial Partner 0158 Corp,Raw Metals,North America,supply0158@industrial-partner.com,5,99.5,91.1,active,2026-08-28T05:29:47Z
+SUP-0159,Industrial Partner 0159 Corp,Raw Metals,Asia-Pacific,supply0159@industrial-partner.com,2,80.1,97.7,active,2026-09-22T21:56:20Z
+SUP-0160,Industrial Partner 0160 Corp,Spare Parts,Asia-Pacific,supply0160@industrial-partner.com,4,78.9,88.6,active,2026-07-22T20:27:17Z
+SUP-0161,Industrial Partner 0161 Corp,Electronics,Europe,supply0161@industrial-partner.com,10,87.1,90.6,active,2026-09-13T09:36:42Z
+SUP-0162,Industrial Partner 0162 Corp,Spare Parts,Asia-Pacific,supply0162@industrial-partner.com,20,96.6,81.9,probation,2026-08-01T13:50:38Z
+SUP-0163,Industrial Partner 0163 Corp,Raw Metals,Asia-Pacific,supply0163@industrial-partner.com,13,87.2,83.2,active,2026-09-12T19:55:15Z
+SUP-0164,Industrial Partner 0164 Corp,Consumables,North America,supply0164@industrial-partner.com,10,72.4,78.0,probation,2026-09-25T08:20:20Z
+SUP-0165,Industrial Partner 0165 Corp,Raw Metals,LatAm,supply0165@industrial-partner.com,12,81.0,90.0,active,2026-08-03T10:04:53Z
+SUP-0166,Industrial Partner 0166 Corp,Polymers,North America,supply0166@industrial-partner.com,12,89.5,82.3,active,2026-09-10T15:00:17Z
+SUP-0167,Industrial Partner 0167 Corp,Raw Metals,North America,supply0167@industrial-partner.com,5,85.3,80.5,active,2026-07-11T01:13:44Z
+SUP-0168,Industrial Partner 0168 Corp,Raw Metals,Asia-Pacific,supply0168@industrial-partner.com,3,77.9,98.3,active,2026-08-12T11:49:43Z
+SUP-0169,Industrial Partner 0169 Corp,Spare Parts,North America,supply0169@industrial-partner.com,4,81.7,83.5,active,2026-07-20T18:38:27Z
+SUP-0170,Industrial Partner 0170 Corp,Raw Metals,Europe,supply0170@industrial-partner.com,3,83.9,81.3,active,2026-08-20T18:41:14Z
+SUP-0171,Industrial Partner 0171 Corp,Electronics,North America,supply0171@industrial-partner.com,15,72.3,81.8,active,2026-08-20T22:23:47Z
+SUP-0172,Industrial Partner 0172 Corp,Consumables,Asia-Pacific,supply0172@industrial-partner.com,13,89.3,90.7,active,2026-10-05T04:37:50Z
+SUP-0173,Industrial Partner 0173 Corp,Electronics,LatAm,supply0173@industrial-partner.com,16,95.7,87.6,active,2026-07-30T21:33:36Z
+SUP-0174,Industrial Partner 0174 Corp,Polymers,North America,supply0174@industrial-partner.com,8,76.6,89.0,probation,2026-07-17T09:20:50Z
+SUP-0175,Industrial Partner 0175 Corp,Polymers,Asia-Pacific,supply0175@industrial-partner.com,11,94.1,82.8,active,2026-10-15T03:42:00Z
+SUP-0176,Industrial Partner 0176 Corp,Consumables,LatAm,supply0176@industrial-partner.com,7,83.0,98.3,active,2026-11-17T23:01:42Z
+SUP-0177,Industrial Partner 0177 Corp,Polymers,North America,supply0177@industrial-partner.com,13,79.3,82.9,active,2026-12-02T12:59:14Z
+SUP-0178,Industrial Partner 0178 Corp,Polymers,Europe,supply0178@industrial-partner.com,5,88.0,76.9,active,2026-11-09T23:15:49Z
+SUP-0179,Industrial Partner 0179 Corp,Polymers,Europe,supply0179@industrial-partner.com,3,77.0,89.7,active,2026-10-09T13:06:00Z
+SUP-0180,Industrial Partner 0180 Corp,Electronics,Europe,supply0180@industrial-partner.com,16,80.5,97.5,active,2026-11-14T03:52:35Z
+SUP-0181,Industrial Partner 0181 Corp,Spare Parts,North America,supply0181@industrial-partner.com,5,94.6,79.6,probation,2026-10-21T10:22:43Z
+SUP-0182,Industrial Partner 0182 Corp,Electronics,Europe,supply0182@industrial-partner.com,19,84.1,78.8,active,2026-08-28T22:26:07Z
+SUP-0183,Industrial Partner 0183 Corp,Raw Metals,LatAm,supply0183@industrial-partner.com,7,98.8,75.4,active,2026-11-16T19:46:19Z
+SUP-0184,Industrial Partner 0184 Corp,Raw Metals,Asia-Pacific,supply0184@industrial-partner.com,9,79.6,96.9,probation,2026-09-13T12:20:40Z
+SUP-0185,Industrial Partner 0185 Corp,Spare Parts,Europe,supply0185@industrial-partner.com,16,78.6,88.1,active,2026-07-21T02:03:59Z
+SUP-0186,Industrial Partner 0186 Corp,Electronics,LatAm,supply0186@industrial-partner.com,9,86.9,93.5,active,2026-11-09T23:36:25Z
+SUP-0187,Industrial Partner 0187 Corp,Spare Parts,North America,supply0187@industrial-partner.com,5,94.5,99.3,active,2026-12-04T07:59:19Z
+SUP-0188,Industrial Partner 0188 Corp,Consumables,North America,supply0188@industrial-partner.com,7,94.1,94.3,active,2026-08-20T18:26:14Z
+SUP-0189,Industrial Partner 0189 Corp,Polymers,LatAm,supply0189@industrial-partner.com,16,78.6,90.6,active,2026-11-30T12:50:23Z
+SUP-0190,Industrial Partner 0190 Corp,Consumables,North America,supply0190@industrial-partner.com,5,77.5,82.0,active,2026-08-16T11:28:19Z
+SUP-0191,Industrial Partner 0191 Corp,Raw Metals,LatAm,supply0191@industrial-partner.com,10,81.2,77.0,active,2026-08-28T00:23:29Z
+SUP-0192,Industrial Partner 0192 Corp,Consumables,North America,supply0192@industrial-partner.com,7,83.2,82.7,active,2026-11-26T07:13:00Z
+SUP-0193,Industrial Partner 0193 Corp,Raw Metals,North America,supply0193@industrial-partner.com,9,77.2,75.9,probation,2026-08-16T08:27:21Z
+SUP-0194,Industrial Partner 0194 Corp,Polymers,LatAm,supply0194@industrial-partner.com,17,76.9,95.8,active,2026-08-12T15:35:52Z
+SUP-0195,Industrial Partner 0195 Corp,Consumables,Asia-Pacific,supply0195@industrial-partner.com,14,92.6,93.5,active,2026-09-15T04:32:17Z
+SUP-0196,Industrial Partner 0196 Corp,Electronics,Europe,supply0196@industrial-partner.com,3,80.5,91.5,probation,2026-07-01T03:14:08Z
+SUP-0197,Industrial Partner 0197 Corp,Electronics,Europe,supply0197@industrial-partner.com,15,97.8,89.0,active,2026-11-05T13:36:33Z
+SUP-0198,Industrial Partner 0198 Corp,Spare Parts,LatAm,supply0198@industrial-partner.com,17,86.8,90.3,probation,2026-07-29T20:08:55Z
+SUP-0199,Industrial Partner 0199 Corp,Consumables,Europe,supply0199@industrial-partner.com,14,72.9,86.9,probation,2026-08-24T21:56:00Z
+SUP-0200,Industrial Partner 0200 Corp,Polymers,North America,supply0200@industrial-partner.com,3,92.0,76.7,active,2026-11-26T19:17:26Z
+SUP-0201,Industrial Partner 0201 Corp,Consumables,LatAm,supply0201@industrial-partner.com,11,77.0,99.2,active,2026-07-31T06:34:46Z
+SUP-0202,Industrial Partner 0202 Corp,Electronics,Asia-Pacific,supply0202@industrial-partner.com,12,83.5,79.6,active,2026-09-08T09:48:37Z
+SUP-0203,Industrial Partner 0203 Corp,Polymers,North America,supply0203@industrial-partner.com,2,84.1,76.1,active,2026-10-27T00:54:17Z
+SUP-0204,Industrial Partner 0204 Corp,Raw Metals,LatAm,supply0204@industrial-partner.com,16,73.2,87.6,active,2026-07-10T12:17:16Z
+SUP-0205,Industrial Partner 0205 Corp,Consumables,Asia-Pacific,supply0205@industrial-partner.com,4,97.2,77.9,active,2026-08-26T21:12:00Z
+SUP-0206,Industrial Partner 0206 Corp,Consumables,Asia-Pacific,supply0206@industrial-partner.com,8,79.8,84.3,active,2026-10-03T07:40:00Z
+SUP-0207,Industrial Partner 0207 Corp,Raw Metals,LatAm,supply0207@industrial-partner.com,8,88.8,95.4,active,2026-08-02T12:36:40Z
+SUP-0208,Industrial Partner 0208 Corp,Polymers,Europe,supply0208@industrial-partner.com,18,79.1,85.3,active,2026-09-09T21:28:25Z
+SUP-0209,Industrial Partner 0209 Corp,Raw Metals,North America,supply0209@industrial-partner.com,19,88.3,81.1,active,2026-08-17T08:56:33Z
+SUP-0210,Industrial Partner 0210 Corp,Consumables,LatAm,supply0210@industrial-partner.com,16,95.7,87.8,active,2026-07-16T09:51:43Z
+SUP-0211,Industrial Partner 0211 Corp,Spare Parts,North America,supply0211@industrial-partner.com,8,77.0,79.5,active,2026-07-11T14:29:23Z
+SUP-0212,Industrial Partner 0212 Corp,Raw Metals,Asia-Pacific,supply0212@industrial-partner.com,14,83.7,83.5,active,2026-11-14T00:52:04Z
+SUP-0213,Industrial Partner 0213 Corp,Spare Parts,Europe,supply0213@industrial-partner.com,14,86.6,98.5,probation,2026-09-04T06:58:01Z
+SUP-0214,Industrial Partner 0214 Corp,Consumables,LatAm,supply0214@industrial-partner.com,8,74.9,80.5,active,2026-10-05T19:02:49Z
+SUP-0215,Industrial Partner 0215 Corp,Polymers,North America,supply0215@industrial-partner.com,6,88.6,94.9,active,2026-09-23T20:11:08Z
+SUP-0216,Industrial Partner 0216 Corp,Electronics,North America,supply0216@industrial-partner.com,4,99.8,97.6,active,2026-11-29T00:54:39Z
+SUP-0217,Industrial Partner 0217 Corp,Spare Parts,Europe,supply0217@industrial-partner.com,10,94.4,99.4,active,2026-11-15T05:28:06Z
+SUP-0218,Industrial Partner 0218 Corp,Consumables,Asia-Pacific,supply0218@industrial-partner.com,13,86.4,75.0,active,2026-07-27T18:16:40Z
+SUP-0219,Industrial Partner 0219 Corp,Electronics,North America,supply0219@industrial-partner.com,15,77.6,75.1,active,2026-08-04T17:21:09Z
+SUP-0220,Industrial Partner 0220 Corp,Spare Parts,Asia-Pacific,supply0220@industrial-partner.com,5,75.0,78.3,active,2026-11-10T02:48:21Z
+SUP-0221,Industrial Partner 0221 Corp,Raw Metals,North America,supply0221@industrial-partner.com,14,96.4,89.7,probation,2026-08-15T22:18:05Z
+SUP-0222,Industrial Partner 0222 Corp,Consumables,LatAm,supply0222@industrial-partner.com,18,92.5,88.0,active,2026-09-17T18:54:11Z
+SUP-0223,Industrial Partner 0223 Corp,Consumables,LatAm,supply0223@industrial-partner.com,16,93.4,95.7,active,2026-07-16T18:40:44Z
+SUP-0224,Industrial Partner 0224 Corp,Spare Parts,North America,supply0224@industrial-partner.com,18,85.0,76.6,probation,2026-10-04T23:55:16Z
+SUP-0225,Industrial Partner 0225 Corp,Polymers,Asia-Pacific,supply0225@industrial-partner.com,17,73.3,86.2,active,2026-10-18T05:57:19Z
+SUP-0226,Industrial Partner 0226 Corp,Consumables,LatAm,supply0226@industrial-partner.com,11,87.9,94.3,active,2026-12-01T20:17:04Z
+SUP-0227,Industrial Partner 0227 Corp,Electronics,Europe,supply0227@industrial-partner.com,20,86.1,90.8,active,2026-10-28T00:29:02Z
+SUP-0228,Industrial Partner 0228 Corp,Raw Metals,Asia-Pacific,supply0228@industrial-partner.com,15,73.2,83.4,probation,2026-12-04T16:09:57Z
+SUP-0229,Industrial Partner 0229 Corp,Polymers,LatAm,supply0229@industrial-partner.com,10,82.7,79.9,active,2026-09-21T17:02:35Z
+SUP-0230,Industrial Partner 0230 Corp,Spare Parts,LatAm,supply0230@industrial-partner.com,15,90.0,85.1,active,2026-10-19T17:05:19Z
+SUP-0231,Industrial Partner 0231 Corp,Spare Parts,Asia-Pacific,supply0231@industrial-partner.com,19,75.7,78.8,probation,2026-10-01T03:18:12Z
+SUP-0232,Industrial Partner 0232 Corp,Raw Metals,Asia-Pacific,supply0232@industrial-partner.com,8,79.5,79.0,active,2026-11-08T16:39:57Z
+SUP-0233,Industrial Partner 0233 Corp,Polymers,North America,supply0233@industrial-partner.com,2,78.2,95.1,probation,2026-09-13T04:51:31Z
+SUP-0234,Industrial Partner 0234 Corp,Raw Metals,Europe,supply0234@industrial-partner.com,4,92.6,76.4,active,2026-08-25T14:28:02Z
+SUP-0235,Industrial Partner 0235 Corp,Electronics,Asia-Pacific,supply0235@industrial-partner.com,15,82.7,95.7,active,2026-10-11T03:04:47Z
+SUP-0236,Industrial Partner 0236 Corp,Polymers,LatAm,supply0236@industrial-partner.com,10,89.8,78.4,probation,2026-10-26T09:55:36Z
+SUP-0237,Industrial Partner 0237 Corp,Polymers,Europe,supply0237@industrial-partner.com,2,83.1,79.1,active,2026-08-17T16:08:17Z
+SUP-0238,Industrial Partner 0238 Corp,Spare Parts,Europe,supply0238@industrial-partner.com,11,83.9,77.3,active,2026-07-30T20:00:39Z
+SUP-0239,Industrial Partner 0239 Corp,Electronics,Asia-Pacific,supply0239@industrial-partner.com,19,75.4,83.0,active,2026-10-06T02:11:50Z
+SUP-0240,Industrial Partner 0240 Corp,Polymers,North America,supply0240@industrial-partner.com,15,83.9,88.5,active,2026-08-15T21:22:48Z
+SUP-0241,Industrial Partner 0241 Corp,Electronics,North America,supply0241@industrial-partner.com,19,99.8,85.8,active,2026-07-08T06:04:04Z
+SUP-0242,Industrial Partner 0242 Corp,Consumables,Asia-Pacific,supply0242@industrial-partner.com,15,92.9,96.5,active,2026-08-24T17:02:02Z
+SUP-0243,Industrial Partner 0243 Corp,Electronics,Asia-Pacific,supply0243@industrial-partner.com,3,91.3,90.6,active,2026-07-28T01:41:22Z
+SUP-0244,Industrial Partner 0244 Corp,Electronics,LatAm,supply0244@industrial-partner.com,3,94.4,83.7,probation,2026-07-02T19:46:11Z
+SUP-0245,Industrial Partner 0245 Corp,Consumables,LatAm,supply0245@industrial-partner.com,17,73.8,85.9,active,2026-09-18T01:24:27Z
+SUP-0246,Industrial Partner 0246 Corp,Spare Parts,LatAm,supply0246@industrial-partner.com,19,94.2,80.4,probation,2026-07-04T13:14:05Z
+SUP-0247,Industrial Partner 0247 Corp,Consumables,Europe,supply0247@industrial-partner.com,12,94.1,92.1,probation,2026-11-10T13:42:17Z
+SUP-0248,Industrial Partner 0248 Corp,Spare Parts,Europe,supply0248@industrial-partner.com,5,90.3,87.9,probation,2026-09-08T12:39:14Z
+SUP-0249,Industrial Partner 0249 Corp,Electronics,Asia-Pacific,supply0249@industrial-partner.com,18,97.4,90.4,active,2026-09-21T06:15:38Z
+SUP-0250,Industrial Partner 0250 Corp,Spare Parts,Asia-Pacific,supply0250@industrial-partner.com,6,73.8,75.8,active,2026-09-18T18:12:05Z
+SUP-0251,Industrial Partner 0251 Corp,Raw Metals,Europe,supply0251@industrial-partner.com,16,74.5,96.4,active,2026-12-01T21:43:31Z
+SUP-0252,Industrial Partner 0252 Corp,Raw Metals,Asia-Pacific,supply0252@industrial-partner.com,3,97.6,96.9,probation,2026-07-03T12:08:06Z
+SUP-0253,Industrial Partner 0253 Corp,Polymers,North America,supply0253@industrial-partner.com,10,83.4,92.7,active,2026-11-15T16:20:30Z
+SUP-0254,Industrial Partner 0254 Corp,Consumables,Europe,supply0254@industrial-partner.com,11,98.3,77.1,active,2026-11-18T10:45:03Z
+SUP-0255,Industrial Partner 0255 Corp,Spare Parts,Asia-Pacific,supply0255@industrial-partner.com,12,85.2,83.5,active,2026-08-01T22:43:11Z
+SUP-0256,Industrial Partner 0256 Corp,Electronics,LatAm,supply0256@industrial-partner.com,19,84.1,81.7,active,2026-07-26T03:26:13Z
+SUP-0257,Industrial Partner 0257 Corp,Spare Parts,North America,supply0257@industrial-partner.com,13,94.4,85.4,active,2026-10-04T14:13:12Z
+SUP-0258,Industrial Partner 0258 Corp,Polymers,LatAm,supply0258@industrial-partner.com,14,84.9,77.5,active,2026-09-03T16:30:33Z
+SUP-0259,Industrial Partner 0259 Corp,Spare Parts,LatAm,supply0259@industrial-partner.com,17,77.0,80.6,probation,2026-08-01T14:43:23Z
+SUP-0260,Industrial Partner 0260 Corp,Polymers,Europe,supply0260@industrial-partner.com,11,83.9,86.0,active,2026-07-11T16:37:53Z
+SUP-0261,Industrial Partner 0261 Corp,Raw Metals,Asia-Pacific,supply0261@industrial-partner.com,15,77.8,96.2,probation,2026-11-12T07:16:01Z
+SUP-0262,Industrial Partner 0262 Corp,Electronics,Europe,supply0262@industrial-partner.com,18,97.1,95.5,active,2026-08-14T18:32:22Z
+SUP-0263,Industrial Partner 0263 Corp,Electronics,North America,supply0263@industrial-partner.com,2,95.7,91.0,active,2026-09-18T22:26:51Z
+SUP-0264,Industrial Partner 0264 Corp,Consumables,Asia-Pacific,supply0264@industrial-partner.com,20,75.5,75.5,active,2026-07-12T13:54:54Z
+SUP-0265,Industrial Partner 0265 Corp,Polymers,LatAm,supply0265@industrial-partner.com,18,81.6,87.2,active,2026-09-13T07:38:13Z
+SUP-0266,Industrial Partner 0266 Corp,Consumables,LatAm,supply0266@industrial-partner.com,12,94.6,97.8,active,2026-11-25T05:40:44Z
+SUP-0267,Industrial Partner 0267 Corp,Polymers,North America,supply0267@industrial-partner.com,14,72.7,81.0,active,2026-07-05T10:05:38Z
+SUP-0268,Industrial Partner 0268 Corp,Electronics,Asia-Pacific,supply0268@industrial-partner.com,17,72.1,75.8,probation,2026-07-09T12:09:22Z
+SUP-0269,Industrial Partner 0269 Corp,Raw Metals,North America,supply0269@industrial-partner.com,13,77.2,83.1,active,2026-11-20T08:13:56Z
+SUP-0270,Industrial Partner 0270 Corp,Spare Parts,LatAm,supply0270@industrial-partner.com,20,97.9,85.8,active,2026-11-06T06:58:58Z
+SUP-0271,Industrial Partner 0271 Corp,Polymers,Europe,supply0271@industrial-partner.com,14,85.4,98.5,probation,2026-11-21T11:10:09Z
+SUP-0272,Industrial Partner 0272 Corp,Consumables,LatAm,supply0272@industrial-partner.com,2,76.9,99.2,active,2026-09-19T20:07:31Z
+SUP-0273,Industrial Partner 0273 Corp,Consumables,Asia-Pacific,supply0273@industrial-partner.com,7,77.9,77.0,active,2026-11-16T11:50:36Z
+SUP-0274,Industrial Partner 0274 Corp,Consumables,Asia-Pacific,supply0274@industrial-partner.com,13,75.8,90.3,active,2026-07-23T21:14:06Z
+SUP-0275,Industrial Partner 0275 Corp,Electronics,North America,supply0275@industrial-partner.com,14,87.9,84.8,active,2026-10-09T11:50:57Z
+SUP-0276,Industrial Partner 0276 Corp,Electronics,Asia-Pacific,supply0276@industrial-partner.com,15,77.6,92.2,active,2026-08-23T16:20:27Z
+SUP-0277,Industrial Partner 0277 Corp,Electronics,Asia-Pacific,supply0277@industrial-partner.com,15,89.2,97.0,active,2026-09-06T09:44:21Z
+SUP-0278,Industrial Partner 0278 Corp,Spare Parts,North America,supply0278@industrial-partner.com,12,99.2,93.5,active,2026-07-09T09:02:14Z
+SUP-0279,Industrial Partner 0279 Corp,Consumables,Europe,supply0279@industrial-partner.com,3,89.2,86.1,probation,2026-07-24T18:27:57Z
+SUP-0280,Industrial Partner 0280 Corp,Consumables,Europe,supply0280@industrial-partner.com,7,78.5,75.9,probation,2026-08-04T12:39:49Z
+SUP-0281,Industrial Partner 0281 Corp,Consumables,North America,supply0281@industrial-partner.com,12,76.6,97.7,active,2026-12-03T14:39:10Z
+SUP-0282,Industrial Partner 0282 Corp,Consumables,LatAm,supply0282@industrial-partner.com,7,79.8,97.9,active,2026-10-01T13:11:22Z
+SUP-0283,Industrial Partner 0283 Corp,Polymers,Asia-Pacific,supply0283@industrial-partner.com,11,85.4,90.7,probation,2026-08-23T02:03:22Z
+SUP-0284,Industrial Partner 0284 Corp,Polymers,Europe,supply0284@industrial-partner.com,18,77.9,96.7,active,2026-09-27T14:04:20Z
+SUP-0285,Industrial Partner 0285 Corp,Raw Metals,Europe,supply0285@industrial-partner.com,7,72.2,83.1,active,2026-11-19T05:02:04Z
+SUP-0286,Industrial Partner 0286 Corp,Raw Metals,North America,supply0286@industrial-partner.com,18,94.0,83.6,active,2026-11-04T17:01:21Z
+SUP-0287,Industrial Partner 0287 Corp,Raw Metals,LatAm,supply0287@industrial-partner.com,20,87.6,98.7,probation,2026-08-24T12:55:39Z
+SUP-0288,Industrial Partner 0288 Corp,Spare Parts,North America,supply0288@industrial-partner.com,4,92.2,83.2,active,2026-12-02T17:42:53Z
+SUP-0289,Industrial Partner 0289 Corp,Spare Parts,Asia-Pacific,supply0289@industrial-partner.com,19,83.0,86.1,active,2026-09-15T02:10:11Z
+SUP-0290,Industrial Partner 0290 Corp,Electronics,North America,supply0290@industrial-partner.com,16,78.3,83.0,active,2026-10-04T11:14:22Z
+SUP-0291,Industrial Partner 0291 Corp,Spare Parts,North America,supply0291@industrial-partner.com,9,88.9,80.3,active,2026-11-19T08:26:26Z
+SUP-0292,Industrial Partner 0292 Corp,Spare Parts,Asia-Pacific,supply0292@industrial-partner.com,15,83.6,85.7,probation,2026-08-03T10:16:50Z
+SUP-0293,Industrial Partner 0293 Corp,Raw Metals,Europe,supply0293@industrial-partner.com,4,79.8,93.4,probation,2026-08-24T21:55:00Z
+SUP-0294,Industrial Partner 0294 Corp,Raw Metals,LatAm,supply0294@industrial-partner.com,10,95.7,93.1,active,2026-07-14T15:48:07Z
+SUP-0295,Industrial Partner 0295 Corp,Consumables,Asia-Pacific,supply0295@industrial-partner.com,9,99.0,76.2,active,2026-08-15T00:08:46Z
+SUP-0296,Industrial Partner 0296 Corp,Spare Parts,Europe,supply0296@industrial-partner.com,9,93.8,83.0,active,2026-07-24T12:15:39Z
+SUP-0297,Industrial Partner 0297 Corp,Consumables,LatAm,supply0297@industrial-partner.com,17,96.9,94.8,active,2026-08-08T14:55:28Z
+SUP-0298,Industrial Partner 0298 Corp,Raw Metals,LatAm,supply0298@industrial-partner.com,8,88.5,95.4,probation,2026-10-19T06:12:56Z
+SUP-0299,Industrial Partner 0299 Corp,Consumables,Europe,supply0299@industrial-partner.com,12,79.0,83.0,active,2026-08-29T17:59:34Z
+SUP-0300,Industrial Partner 0300 Corp,Spare Parts,North America,supply0300@industrial-partner.com,15,95.5,94.6,probation,2026-08-07T03:12:05Z
+SUP-0301,Industrial Partner 0301 Corp,Raw Metals,North America,supply0301@industrial-partner.com,17,92.2,92.7,active,2026-08-21T20:14:33Z
+SUP-0302,Industrial Partner 0302 Corp,Electronics,LatAm,supply0302@industrial-partner.com,10,76.0,83.6,active,2026-11-15T13:07:37Z
+SUP-0303,Industrial Partner 0303 Corp,Spare Parts,Europe,supply0303@industrial-partner.com,16,99.3,88.1,active,2026-08-13T14:59:28Z
+SUP-0304,Industrial Partner 0304 Corp,Spare Parts,LatAm,supply0304@industrial-partner.com,14,98.2,79.2,active,2026-07-03T05:37:59Z
+SUP-0305,Industrial Partner 0305 Corp,Raw Metals,Europe,supply0305@industrial-partner.com,5,82.4,75.7,probation,2026-09-21T06:08:58Z
+SUP-0306,Industrial Partner 0306 Corp,Polymers,Asia-Pacific,supply0306@industrial-partner.com,15,84.5,80.4,active,2026-08-17T14:03:54Z
+SUP-0307,Industrial Partner 0307 Corp,Spare Parts,LatAm,supply0307@industrial-partner.com,8,83.4,89.1,active,2026-11-05T21:37:09Z
+SUP-0308,Industrial Partner 0308 Corp,Spare Parts,Europe,supply0308@industrial-partner.com,20,86.0,94.1,probation,2026-10-23T02:05:38Z
+SUP-0309,Industrial Partner 0309 Corp,Consumables,Asia-Pacific,supply0309@industrial-partner.com,17,79.5,97.4,active,2026-07-28T11:12:18Z
+SUP-0310,Industrial Partner 0310 Corp,Consumables,LatAm,supply0310@industrial-partner.com,14,76.5,96.8,active,2026-10-21T12:18:32Z
+SUP-0311,Industrial Partner 0311 Corp,Raw Metals,North America,supply0311@industrial-partner.com,15,98.1,76.1,probation,2026-09-24T11:02:57Z
+SUP-0312,Industrial Partner 0312 Corp,Raw Metals,North America,supply0312@industrial-partner.com,3,90.7,96.1,active,2026-11-15T08:34:24Z
+SUP-0313,Industrial Partner 0313 Corp,Spare Parts,LatAm,supply0313@industrial-partner.com,17,99.4,77.6,probation,2026-09-04T15:55:55Z
+SUP-0314,Industrial Partner 0314 Corp,Consumables,LatAm,supply0314@industrial-partner.com,6,91.4,77.0,active,2026-09-13T11:25:41Z
+SUP-0315,Industrial Partner 0315 Corp,Spare Parts,LatAm,supply0315@industrial-partner.com,16,81.0,82.6,active,2026-08-29T14:28:32Z
+SUP-0316,Industrial Partner 0316 Corp,Polymers,LatAm,supply0316@industrial-partner.com,13,94.3,82.1,active,2026-10-16T13:07:50Z
+SUP-0317,Industrial Partner 0317 Corp,Raw Metals,North America,supply0317@industrial-partner.com,20,78.8,95.7,probation,2026-09-19T10:39:25Z
+SUP-0318,Industrial Partner 0318 Corp,Raw Metals,LatAm,supply0318@industrial-partner.com,2,99.8,84.4,active,2026-11-18T01:17:57Z
+SUP-0319,Industrial Partner 0319 Corp,Consumables,North America,supply0319@industrial-partner.com,14,82.7,82.1,active,2026-07-20T16:50:38Z
+SUP-0320,Industrial Partner 0320 Corp,Consumables,LatAm,supply0320@industrial-partner.com,10,83.6,88.2,probation,2026-09-26T17:17:16Z
+SUP-0321,Industrial Partner 0321 Corp,Electronics,Asia-Pacific,supply0321@industrial-partner.com,12,91.2,98.1,probation,2026-11-14T01:40:44Z
+SUP-0322,Industrial Partner 0322 Corp,Polymers,Asia-Pacific,supply0322@industrial-partner.com,7,80.5,81.9,active,2026-08-30T11:17:57Z
+SUP-0323,Industrial Partner 0323 Corp,Spare Parts,Europe,supply0323@industrial-partner.com,14,84.4,95.3,probation,2026-08-05T13:04:50Z
+SUP-0324,Industrial Partner 0324 Corp,Polymers,Asia-Pacific,supply0324@industrial-partner.com,5,81.7,92.8,active,2026-09-13T19:37:49Z
+SUP-0325,Industrial Partner 0325 Corp,Raw Metals,Asia-Pacific,supply0325@industrial-partner.com,4,72.7,86.5,active,2026-08-01T07:10:59Z
+SUP-0326,Industrial Partner 0326 Corp,Spare Parts,Asia-Pacific,supply0326@industrial-partner.com,2,88.3,93.3,active,2026-11-17T05:43:18Z
+SUP-0327,Industrial Partner 0327 Corp,Polymers,North America,supply0327@industrial-partner.com,3,88.0,87.2,probation,2026-07-09T16:20:54Z
+SUP-0328,Industrial Partner 0328 Corp,Consumables,Europe,supply0328@industrial-partner.com,2,81.7,92.2,active,2026-11-15T04:00:13Z
+SUP-0329,Industrial Partner 0329 Corp,Spare Parts,North America,supply0329@industrial-partner.com,8,82.3,83.6,active,2026-09-20T17:31:01Z
+SUP-0330,Industrial Partner 0330 Corp,Spare Parts,LatAm,supply0330@industrial-partner.com,5,73.1,86.6,active,2026-08-15T03:52:14Z
+SUP-0331,Industrial Partner 0331 Corp,Raw Metals,LatAm,supply0331@industrial-partner.com,14,80.6,80.2,probation,2026-09-08T03:35:45Z
+SUP-0332,Industrial Partner 0332 Corp,Raw Metals,North America,supply0332@industrial-partner.com,19,92.5,82.7,active,2026-10-03T12:58:17Z
+SUP-0333,Industrial Partner 0333 Corp,Polymers,Asia-Pacific,supply0333@industrial-partner.com,20,85.6,99.3,active,2026-07-18T01:53:14Z
+SUP-0334,Industrial Partner 0334 Corp,Electronics,Europe,supply0334@industrial-partner.com,8,77.1,89.6,active,2026-11-15T17:25:14Z
+SUP-0335,Industrial Partner 0335 Corp,Polymers,Asia-Pacific,supply0335@industrial-partner.com,18,75.7,90.4,probation,2026-08-09T09:57:29Z
+SUP-0336,Industrial Partner 0336 Corp,Raw Metals,LatAm,supply0336@industrial-partner.com,19,85.4,83.0,probation,2026-11-08T08:58:48Z
+SUP-0337,Industrial Partner 0337 Corp,Polymers,Asia-Pacific,supply0337@industrial-partner.com,13,85.1,90.0,active,2026-11-19T07:53:20Z
+SUP-0338,Industrial Partner 0338 Corp,Raw Metals,LatAm,supply0338@industrial-partner.com,3,84.8,81.3,active,2026-11-09T16:13:02Z
+SUP-0339,Industrial Partner 0339 Corp,Consumables,Europe,supply0339@industrial-partner.com,3,88.4,84.2,active,2026-08-18T22:52:39Z
+SUP-0340,Industrial Partner 0340 Corp,Polymers,Europe,supply0340@industrial-partner.com,13,81.7,99.0,active,2026-11-28T10:24:55Z
+SUP-0341,Industrial Partner 0341 Corp,Spare Parts,LatAm,supply0341@industrial-partner.com,13,83.0,93.8,probation,2026-09-04T07:57:50Z
+SUP-0342,Industrial Partner 0342 Corp,Spare Parts,LatAm,supply0342@industrial-partner.com,12,81.1,85.6,active,2026-08-23T19:14:15Z
+SUP-0343,Industrial Partner 0343 Corp,Raw Metals,Asia-Pacific,supply0343@industrial-partner.com,13,89.3,88.7,active,2026-09-05T02:51:46Z
+SUP-0344,Industrial Partner 0344 Corp,Spare Parts,LatAm,supply0344@industrial-partner.com,14,72.9,82.6,active,2026-10-20T04:16:18Z
+SUP-0345,Industrial Partner 0345 Corp,Polymers,Europe,supply0345@industrial-partner.com,8,91.6,92.2,active,2026-11-08T18:17:49Z
+SUP-0346,Industrial Partner 0346 Corp,Polymers,LatAm,supply0346@industrial-partner.com,18,94.3,82.2,active,2026-10-05T01:02:29Z
+SUP-0347,Industrial Partner 0347 Corp,Consumables,North America,supply0347@industrial-partner.com,15,82.2,95.6,active,2026-07-03T16:41:16Z
+SUP-0348,Industrial Partner 0348 Corp,Electronics,Asia-Pacific,supply0348@industrial-partner.com,9,72.8,98.2,probation,2026-10-26T00:40:20Z
+SUP-0349,Industrial Partner 0349 Corp,Raw Metals,Asia-Pacific,supply0349@industrial-partner.com,15,91.6,91.4,active,2026-08-31T15:46:09Z
+SUP-0350,Industrial Partner 0350 Corp,Electronics,Europe,supply0350@industrial-partner.com,14,89.6,79.9,probation,2026-11-11T01:13:27Z
+SUP-0351,Industrial Partner 0351 Corp,Polymers,Europe,supply0351@industrial-partner.com,7,92.9,85.7,probation,2026-11-19T21:25:49Z
+SUP-0352,Industrial Partner 0352 Corp,Raw Metals,North America,supply0352@industrial-partner.com,6,75.9,82.1,active,2026-09-23T14:21:47Z
+SUP-0353,Industrial Partner 0353 Corp,Electronics,Europe,supply0353@industrial-partner.com,7,87.9,84.0,active,2026-08-30T15:25:52Z
+SUP-0354,Industrial Partner 0354 Corp,Electronics,Europe,supply0354@industrial-partner.com,16,82.7,79.0,active,2026-10-21T23:01:03Z
+SUP-0355,Industrial Partner 0355 Corp,Spare Parts,Asia-Pacific,supply0355@industrial-partner.com,4,73.7,89.8,probation,2026-07-13T09:21:04Z
+SUP-0356,Industrial Partner 0356 Corp,Raw Metals,Europe,supply0356@industrial-partner.com,12,89.7,82.9,active,2026-07-13T09:16:24Z
+SUP-0357,Industrial Partner 0357 Corp,Spare Parts,Asia-Pacific,supply0357@industrial-partner.com,20,86.1,79.1,active,2026-11-21T23:26:20Z
+SUP-0358,Industrial Partner 0358 Corp,Electronics,North America,supply0358@industrial-partner.com,3,94.4,98.0,active,2026-07-30T03:13:05Z
+SUP-0359,Industrial Partner 0359 Corp,Electronics,LatAm,supply0359@industrial-partner.com,12,81.8,75.7,active,2026-11-12T01:47:01Z
+SUP-0360,Industrial Partner 0360 Corp,Spare Parts,North America,supply0360@industrial-partner.com,7,83.4,99.5,active,2026-10-08T01:26:42Z
+SUP-0361,Industrial Partner 0361 Corp,Polymers,Europe,supply0361@industrial-partner.com,17,79.2,77.5,active,2026-08-12T22:05:05Z
+SUP-0362,Industrial Partner 0362 Corp,Consumables,Europe,supply0362@industrial-partner.com,4,85.6,85.9,probation,2026-10-04T05:03:43Z
+SUP-0363,Industrial Partner 0363 Corp,Raw Metals,LatAm,supply0363@industrial-partner.com,13,85.2,86.9,active,2026-08-10T11:55:46Z
+SUP-0364,Industrial Partner 0364 Corp,Consumables,Europe,supply0364@industrial-partner.com,16,74.0,93.2,active,2026-09-02T00:07:19Z
+SUP-0365,Industrial Partner 0365 Corp,Spare Parts,LatAm,supply0365@industrial-partner.com,4,98.7,97.4,active,2026-07-18T18:49:38Z
+SUP-0366,Industrial Partner 0366 Corp,Electronics,LatAm,supply0366@industrial-partner.com,9,94.9,84.4,active,2026-11-18T03:17:32Z
+SUP-0367,Industrial Partner 0367 Corp,Raw Metals,Asia-Pacific,supply0367@industrial-partner.com,4,95.6,92.3,active,2026-07-13T03:36:44Z
+SUP-0368,Industrial Partner 0368 Corp,Electronics,Asia-Pacific,supply0368@industrial-partner.com,11,85.6,75.6,active,2026-07-28T17:31:21Z
+SUP-0369,Industrial Partner 0369 Corp,Consumables,Asia-Pacific,supply0369@industrial-partner.com,2,82.5,75.6,probation,2026-08-20T21:17:52Z
+SUP-0370,Industrial Partner 0370 Corp,Spare Parts,Asia-Pacific,supply0370@industrial-partner.com,13,92.1,83.2,probation,2026-08-08T00:13:14Z
+SUP-0371,Industrial Partner 0371 Corp,Electronics,LatAm,supply0371@industrial-partner.com,7,99.5,84.4,active,2026-08-25T20:04:13Z
+SUP-0372,Industrial Partner 0372 Corp,Consumables,LatAm,supply0372@industrial-partner.com,9,93.0,84.4,active,2026-12-04T23:48:20Z
+SUP-0373,Industrial Partner 0373 Corp,Polymers,Europe,supply0373@industrial-partner.com,16,74.5,85.3,active,2026-11-05T07:25:37Z
+SUP-0374,Industrial Partner 0374 Corp,Consumables,LatAm,supply0374@industrial-partner.com,20,94.3,90.2,active,2026-09-20T08:29:26Z
+SUP-0375,Industrial Partner 0375 Corp,Consumables,North America,supply0375@industrial-partner.com,11,84.6,80.3,active,2026-11-02T00:25:18Z
+SUP-0376,Industrial Partner 0376 Corp,Raw Metals,Europe,supply0376@industrial-partner.com,16,72.3,84.3,active,2026-10-13T10:31:37Z
+SUP-0377,Industrial Partner 0377 Corp,Spare Parts,Asia-Pacific,supply0377@industrial-partner.com,9,79.1,83.1,active,2026-11-18T10:13:50Z
+SUP-0378,Industrial Partner 0378 Corp,Consumables,Asia-Pacific,supply0378@industrial-partner.com,14,97.2,99.3,active,2026-09-10T13:03:03Z
+SUP-0379,Industrial Partner 0379 Corp,Polymers,Europe,supply0379@industrial-partner.com,9,85.5,79.1,active,2026-09-29T17:27:43Z
+SUP-0380,Industrial Partner 0380 Corp,Spare Parts,LatAm,supply0380@industrial-partner.com,4,92.8,76.3,active,2026-08-14T05:46:30Z
+SUP-0381,Industrial Partner 0381 Corp,Polymers,North America,supply0381@industrial-partner.com,18,84.3,79.6,active,2026-11-08T10:22:55Z
+SUP-0382,Industrial Partner 0382 Corp,Raw Metals,North America,supply0382@industrial-partner.com,9,72.2,92.8,probation,2026-11-11T05:58:56Z
+SUP-0383,Industrial Partner 0383 Corp,Electronics,Europe,supply0383@industrial-partner.com,8,88.8,79.1,active,2026-11-17T13:52:16Z
+SUP-0384,Industrial Partner 0384 Corp,Polymers,Asia-Pacific,supply0384@industrial-partner.com,9,79.9,89.4,active,2026-07-16T12:45:09Z
+SUP-0385,Industrial Partner 0385 Corp,Raw Metals,Europe,supply0385@industrial-partner.com,17,75.9,91.6,probation,2026-08-16T17:38:02Z
+SUP-0386,Industrial Partner 0386 Corp,Polymers,LatAm,supply0386@industrial-partner.com,15,91.1,81.8,active,2026-07-20T06:00:50Z
+SUP-0387,Industrial Partner 0387 Corp,Consumables,Asia-Pacific,supply0387@industrial-partner.com,5,89.0,95.2,probation,2026-11-08T08:15:08Z
+SUP-0388,Industrial Partner 0388 Corp,Polymers,Europe,supply0388@industrial-partner.com,3,78.9,98.3,active,2026-10-20T03:58:17Z
+SUP-0389,Industrial Partner 0389 Corp,Polymers,Europe,supply0389@industrial-partner.com,13,73.3,81.3,active,2026-08-09T21:04:34Z
+SUP-0390,Industrial Partner 0390 Corp,Consumables,Asia-Pacific,supply0390@industrial-partner.com,4,94.7,83.4,active,2026-10-22T18:43:56Z
+SUP-0391,Industrial Partner 0391 Corp,Raw Metals,Europe,supply0391@industrial-partner.com,5,91.4,88.4,probation,2026-10-13T12:25:44Z
+SUP-0392,Industrial Partner 0392 Corp,Polymers,LatAm,supply0392@industrial-partner.com,17,75.6,83.2,probation,2026-10-01T09:40:42Z
+SUP-0393,Industrial Partner 0393 Corp,Polymers,North America,supply0393@industrial-partner.com,15,93.8,96.4,active,2026-09-21T16:26:38Z
+SUP-0394,Industrial Partner 0394 Corp,Electronics,LatAm,supply0394@industrial-partner.com,9,82.7,99.2,active,2026-11-13T21:21:05Z
+SUP-0395,Industrial Partner 0395 Corp,Polymers,Asia-Pacific,supply0395@industrial-partner.com,15,93.8,86.6,probation,2026-07-10T03:35:04Z
+SUP-0396,Industrial Partner 0396 Corp,Raw Metals,Asia-Pacific,supply0396@industrial-partner.com,7,95.8,91.9,active,2026-09-01T00:28:24Z
+SUP-0397,Industrial Partner 0397 Corp,Electronics,LatAm,supply0397@industrial-partner.com,10,76.4,76.3,active,2026-07-16T15:38:50Z
+SUP-0398,Industrial Partner 0398 Corp,Spare Parts,Asia-Pacific,supply0398@industrial-partner.com,3,85.4,91.8,probation,2026-09-01T13:08:58Z
+SUP-0399,Industrial Partner 0399 Corp,Electronics,LatAm,supply0399@industrial-partner.com,17,93.4,79.5,active,2026-11-13T12:02:22Z
+SUP-0400,Industrial Partner 0400 Corp,Spare Parts,Asia-Pacific,supply0400@industrial-partner.com,3,98.6,85.1,probation,2026-07-03T16:26:20Z
+SUP-0401,Industrial Partner 0401 Corp,Electronics,Europe,supply0401@industrial-partner.com,19,90.4,99.5,active,2026-08-09T14:44:08Z
+SUP-0402,Industrial Partner 0402 Corp,Consumables,Europe,supply0402@industrial-partner.com,9,90.2,79.8,active,2026-07-23T14:55:10Z
+SUP-0403,Industrial Partner 0403 Corp,Consumables,LatAm,supply0403@industrial-partner.com,7,98.6,95.0,active,2026-08-20T04:06:28Z
+SUP-0404,Industrial Partner 0404 Corp,Consumables,North America,supply0404@industrial-partner.com,10,75.5,76.6,active,2026-12-02T12:09:29Z
+SUP-0405,Industrial Partner 0405 Corp,Raw Metals,LatAm,supply0405@industrial-partner.com,13,89.1,95.6,active,2026-07-07T16:51:54Z
+SUP-0406,Industrial Partner 0406 Corp,Spare Parts,LatAm,supply0406@industrial-partner.com,20,91.7,77.2,active,2026-11-27T02:40:10Z
+SUP-0407,Industrial Partner 0407 Corp,Electronics,LatAm,supply0407@industrial-partner.com,20,82.7,75.3,active,2026-11-26T21:36:51Z
+SUP-0408,Industrial Partner 0408 Corp,Consumables,Europe,supply0408@industrial-partner.com,14,88.3,77.3,probation,2026-10-09T22:40:08Z
+SUP-0409,Industrial Partner 0409 Corp,Polymers,Asia-Pacific,supply0409@industrial-partner.com,20,84.5,92.6,probation,2026-10-12T21:54:31Z
+SUP-0410,Industrial Partner 0410 Corp,Consumables,Europe,supply0410@industrial-partner.com,6,73.9,83.7,active,2026-09-13T05:15:12Z
+SUP-0411,Industrial Partner 0411 Corp,Consumables,North America,supply0411@industrial-partner.com,2,82.7,78.8,probation,2026-08-31T03:59:31Z
+SUP-0412,Industrial Partner 0412 Corp,Consumables,Europe,supply0412@industrial-partner.com,14,72.0,93.4,active,2026-07-28T17:20:05Z
+SUP-0413,Industrial Partner 0413 Corp,Polymers,LatAm,supply0413@industrial-partner.com,19,91.9,91.1,probation,2026-07-03T07:37:39Z
+SUP-0414,Industrial Partner 0414 Corp,Raw Metals,Europe,supply0414@industrial-partner.com,2,96.8,77.2,active,2026-08-03T13:17:13Z
+SUP-0415,Industrial Partner 0415 Corp,Polymers,Asia-Pacific,supply0415@industrial-partner.com,18,77.0,89.2,active,2026-07-13T13:10:58Z
+SUP-0416,Industrial Partner 0416 Corp,Spare Parts,Asia-Pacific,supply0416@industrial-partner.com,16,96.7,86.5,active,2026-07-08T03:46:47Z
+SUP-0417,Industrial Partner 0417 Corp,Electronics,LatAm,supply0417@industrial-partner.com,16,78.9,96.6,active,2026-08-28T05:59:04Z
+SUP-0418,Industrial Partner 0418 Corp,Electronics,Asia-Pacific,supply0418@industrial-partner.com,7,72.7,96.4,active,2026-10-20T18:39:36Z
+SUP-0419,Industrial Partner 0419 Corp,Spare Parts,Europe,supply0419@industrial-partner.com,17,80.9,85.4,active,2026-11-10T13:17:45Z
+SUP-0420,Industrial Partner 0420 Corp,Electronics,Europe,supply0420@industrial-partner.com,14,84.3,88.6,active,2026-11-23T20:00:37Z
+SUP-0421,Industrial Partner 0421 Corp,Spare Parts,Asia-Pacific,supply0421@industrial-partner.com,17,95.3,84.8,active,2026-08-25T04:23:19Z
+SUP-0422,Industrial Partner 0422 Corp,Spare Parts,North America,supply0422@industrial-partner.com,20,88.0,80.2,probation,2026-07-12T21:35:55Z
+SUP-0423,Industrial Partner 0423 Corp,Spare Parts,LatAm,supply0423@industrial-partner.com,11,74.3,92.5,active,2026-08-16T00:42:03Z
+SUP-0424,Industrial Partner 0424 Corp,Polymers,LatAm,supply0424@industrial-partner.com,20,77.9,91.6,active,2026-09-05T04:37:04Z
+SUP-0425,Industrial Partner 0425 Corp,Spare Parts,North America,supply0425@industrial-partner.com,8,92.2,77.2,active,2026-07-17T08:35:25Z
+SUP-0426,Industrial Partner 0426 Corp,Spare Parts,North America,supply0426@industrial-partner.com,12,85.7,94.9,active,2026-08-21T19:29:52Z
+SUP-0427,Industrial Partner 0427 Corp,Consumables,LatAm,supply0427@industrial-partner.com,19,88.9,97.4,active,2026-09-21T04:10:17Z
+SUP-0428,Industrial Partner 0428 Corp,Polymers,LatAm,supply0428@industrial-partner.com,3,76.0,85.1,probation,2026-07-28T07:46:08Z
+SUP-0429,Industrial Partner 0429 Corp,Consumables,Europe,supply0429@industrial-partner.com,6,88.1,82.8,active,2026-08-05T08:49:59Z
+SUP-0430,Industrial Partner 0430 Corp,Raw Metals,North America,supply0430@industrial-partner.com,3,80.9,80.2,active,2026-07-12T02:10:08Z
+SUP-0431,Industrial Partner 0431 Corp,Raw Metals,North America,supply0431@industrial-partner.com,15,73.3,94.3,active,2026-07-30T22:56:46Z
+SUP-0432,Industrial Partner 0432 Corp,Spare Parts,Asia-Pacific,supply0432@industrial-partner.com,7,82.4,79.8,active,2026-10-15T15:51:12Z
+SUP-0433,Industrial Partner 0433 Corp,Spare Parts,LatAm,supply0433@industrial-partner.com,5,88.5,95.9,active,2026-07-09T12:19:06Z
+SUP-0434,Industrial Partner 0434 Corp,Spare Parts,LatAm,supply0434@industrial-partner.com,3,88.1,83.3,active,2026-09-17T19:05:41Z
+SUP-0435,Industrial Partner 0435 Corp,Spare Parts,North America,supply0435@industrial-partner.com,16,80.5,79.9,probation,2026-12-01T05:09:44Z
+SUP-0436,Industrial Partner 0436 Corp,Electronics,Asia-Pacific,supply0436@industrial-partner.com,7,84.7,99.4,active,2026-08-15T11:03:53Z
+SUP-0437,Industrial Partner 0437 Corp,Polymers,LatAm,supply0437@industrial-partner.com,19,81.1,96.0,active,2026-09-25T23:50:02Z
+SUP-0438,Industrial Partner 0438 Corp,Polymers,Asia-Pacific,supply0438@industrial-partner.com,18,85.1,83.6,probation,2026-09-18T01:28:06Z
+SUP-0439,Industrial Partner 0439 Corp,Consumables,Europe,supply0439@industrial-partner.com,8,93.9,80.6,probation,2026-08-03T05:29:03Z
+SUP-0440,Industrial Partner 0440 Corp,Raw Metals,North America,supply0440@industrial-partner.com,7,89.7,91.7,probation,2026-09-06T05:27:10Z
+SUP-0441,Industrial Partner 0441 Corp,Raw Metals,Asia-Pacific,supply0441@industrial-partner.com,18,84.4,89.9,active,2026-10-08T04:30:01Z
+SUP-0442,Industrial Partner 0442 Corp,Polymers,LatAm,supply0442@industrial-partner.com,8,77.0,95.3,active,2026-11-06T12:47:10Z
+SUP-0443,Industrial Partner 0443 Corp,Consumables,Asia-Pacific,supply0443@industrial-partner.com,13,78.3,90.0,probation,2026-08-27T06:29:15Z
+SUP-0444,Industrial Partner 0444 Corp,Polymers,Asia-Pacific,supply0444@industrial-partner.com,17,93.0,85.0,active,2026-09-02T00:03:10Z
+SUP-0445,Industrial Partner 0445 Corp,Raw Metals,North America,supply0445@industrial-partner.com,18,80.0,85.4,active,2026-12-02T19:01:15Z
+SUP-0446,Industrial Partner 0446 Corp,Consumables,LatAm,supply0446@industrial-partner.com,16,91.4,82.5,probation,2026-10-13T10:51:55Z
+SUP-0447,Industrial Partner 0447 Corp,Electronics,Europe,supply0447@industrial-partner.com,13,76.1,80.4,probation,2026-08-03T20:46:08Z
+SUP-0448,Industrial Partner 0448 Corp,Polymers,LatAm,supply0448@industrial-partner.com,8,75.9,83.5,active,2026-07-14T22:24:38Z
+SUP-0449,Industrial Partner 0449 Corp,Electronics,North America,supply0449@industrial-partner.com,6,95.5,91.9,active,2026-08-20T05:12:34Z
+SUP-0450,Industrial Partner 0450 Corp,Polymers,LatAm,supply0450@industrial-partner.com,11,90.2,99.4,active,2026-08-03T14:07:06Z
+SUP-0451,Industrial Partner 0451 Corp,Polymers,LatAm,supply0451@industrial-partner.com,20,76.1,96.4,active,2026-09-25T04:03:59Z
+SUP-0452,Industrial Partner 0452 Corp,Spare Parts,LatAm,supply0452@industrial-partner.com,12,97.2,80.1,probation,2026-10-31T00:13:24Z
+SUP-0453,Industrial Partner 0453 Corp,Polymers,Europe,supply0453@industrial-partner.com,9,95.6,94.3,active,2026-10-04T09:49:24Z
+SUP-0454,Industrial Partner 0454 Corp,Polymers,LatAm,supply0454@industrial-partner.com,15,87.4,78.1,active,2026-10-11T13:30:50Z
+SUP-0455,Industrial Partner 0455 Corp,Raw Metals,Europe,supply0455@industrial-partner.com,4,82.3,96.6,active,2026-08-14T05:00:23Z
+SUP-0456,Industrial Partner 0456 Corp,Electronics,Asia-Pacific,supply0456@industrial-partner.com,4,78.2,81.6,probation,2026-09-17T13:06:45Z
+SUP-0457,Industrial Partner 0457 Corp,Raw Metals,North America,supply0457@industrial-partner.com,8,81.4,86.9,active,2026-08-19T06:49:38Z
+SUP-0458,Industrial Partner 0458 Corp,Polymers,Asia-Pacific,supply0458@industrial-partner.com,16,91.4,78.6,active,2026-08-06T20:38:32Z
+SUP-0459,Industrial Partner 0459 Corp,Spare Parts,Europe,supply0459@industrial-partner.com,18,77.7,87.3,probation,2026-09-29T16:09:56Z
+SUP-0460,Industrial Partner 0460 Corp,Electronics,Asia-Pacific,supply0460@industrial-partner.com,3,92.9,98.5,active,2026-11-18T10:27:07Z
+SUP-0461,Industrial Partner 0461 Corp,Consumables,Asia-Pacific,supply0461@industrial-partner.com,4,99.0,96.2,active,2026-07-26T15:14:32Z
+SUP-0462,Industrial Partner 0462 Corp,Raw Metals,Asia-Pacific,supply0462@industrial-partner.com,13,92.3,84.5,active,2026-07-22T03:58:32Z
+SUP-0463,Industrial Partner 0463 Corp,Raw Metals,North America,supply0463@industrial-partner.com,16,74.2,77.3,active,2026-10-20T01:12:13Z
+SUP-0464,Industrial Partner 0464 Corp,Spare Parts,Asia-Pacific,supply0464@industrial-partner.com,19,79.0,90.0,probation,2026-10-01T01:14:21Z
+SUP-0465,Industrial Partner 0465 Corp,Electronics,Europe,supply0465@industrial-partner.com,9,75.3,92.8,active,2026-09-04T02:23:48Z
+SUP-0466,Industrial Partner 0466 Corp,Electronics,Asia-Pacific,supply0466@industrial-partner.com,5,88.3,97.2,active,2026-11-26T21:52:29Z
+SUP-0467,Industrial Partner 0467 Corp,Polymers,Asia-Pacific,supply0467@industrial-partner.com,6,79.0,93.5,active,2026-10-16T00:57:39Z
+SUP-0468,Industrial Partner 0468 Corp,Polymers,North America,supply0468@industrial-partner.com,16,80.4,96.8,active,2026-07-22T16:23:27Z
+SUP-0469,Industrial Partner 0469 Corp,Consumables,Europe,supply0469@industrial-partner.com,14,72.8,93.1,probation,2026-09-27T06:01:15Z
+SUP-0470,Industrial Partner 0470 Corp,Polymers,North America,supply0470@industrial-partner.com,9,89.8,84.1,active,2026-08-13T18:11:00Z
+SUP-0471,Industrial Partner 0471 Corp,Polymers,Asia-Pacific,supply0471@industrial-partner.com,12,91.1,98.9,active,2026-10-31T20:02:42Z
+SUP-0472,Industrial Partner 0472 Corp,Spare Parts,Europe,supply0472@industrial-partner.com,6,87.6,81.8,active,2026-07-01T19:43:37Z
+SUP-0473,Industrial Partner 0473 Corp,Polymers,North America,supply0473@industrial-partner.com,12,75.0,86.5,probation,2026-07-24T02:49:47Z
+SUP-0474,Industrial Partner 0474 Corp,Spare Parts,Europe,supply0474@industrial-partner.com,11,91.5,90.3,active,2026-09-02T00:39:09Z
+SUP-0475,Industrial Partner 0475 Corp,Consumables,LatAm,supply0475@industrial-partner.com,5,97.8,89.8,active,2026-07-12T07:44:00Z
+SUP-0476,Industrial Partner 0476 Corp,Consumables,Asia-Pacific,supply0476@industrial-partner.com,5,97.2,91.8,probation,2026-07-13T00:45:27Z
+SUP-0477,Industrial Partner 0477 Corp,Consumables,Europe,supply0477@industrial-partner.com,17,98.9,89.1,active,2026-08-27T00:46:43Z
+SUP-0478,Industrial Partner 0478 Corp,Spare Parts,LatAm,supply0478@industrial-partner.com,10,96.3,78.1,active,2026-08-04T21:21:04Z
+SUP-0479,Industrial Partner 0479 Corp,Spare Parts,Asia-Pacific,supply0479@industrial-partner.com,4,91.7,94.9,active,2026-07-20T15:50:35Z
+SUP-0480,Industrial Partner 0480 Corp,Polymers,Europe,supply0480@industrial-partner.com,13,76.9,92.2,probation,2026-08-03T00:23:18Z
+SUP-0481,Industrial Partner 0481 Corp,Consumables,North America,supply0481@industrial-partner.com,11,99.7,78.5,active,2026-08-08T17:19:59Z
+SUP-0482,Industrial Partner 0482 Corp,Consumables,LatAm,supply0482@industrial-partner.com,16,78.1,91.0,active,2026-09-15T08:27:07Z
+SUP-0483,Industrial Partner 0483 Corp,Raw Metals,Europe,supply0483@industrial-partner.com,4,82.7,80.6,probation,2026-08-29T00:00:09Z
+SUP-0484,Industrial Partner 0484 Corp,Electronics,Europe,supply0484@industrial-partner.com,17,98.1,87.6,active,2026-09-24T10:46:19Z
+SUP-0485,Industrial Partner 0485 Corp,Electronics,Europe,supply0485@industrial-partner.com,19,99.6,86.2,active,2026-10-02T05:17:45Z
+SUP-0486,Industrial Partner 0486 Corp,Electronics,Asia-Pacific,supply0486@industrial-partner.com,18,80.6,79.4,probation,2026-09-21T17:49:50Z
+SUP-0487,Industrial Partner 0487 Corp,Spare Parts,North America,supply0487@industrial-partner.com,4,98.1,84.9,active,2026-10-30T09:40:11Z
+SUP-0488,Industrial Partner 0488 Corp,Polymers,North America,supply0488@industrial-partner.com,11,76.5,82.3,active,2026-11-30T13:44:30Z
+SUP-0489,Industrial Partner 0489 Corp,Polymers,Asia-Pacific,supply0489@industrial-partner.com,8,78.5,93.2,active,2026-09-11T11:37:23Z
+SUP-0490,Industrial Partner 0490 Corp,Raw Metals,Asia-Pacific,supply0490@industrial-partner.com,19,73.7,76.3,active,2026-09-01T08:22:51Z
+SUP-0491,Industrial Partner 0491 Corp,Spare Parts,Asia-Pacific,supply0491@industrial-partner.com,19,91.1,82.8,active,2026-07-31T07:53:28Z
+SUP-0492,Industrial Partner 0492 Corp,Raw Metals,Asia-Pacific,supply0492@industrial-partner.com,19,74.0,75.7,active,2026-08-12T10:18:12Z
+SUP-0493,Industrial Partner 0493 Corp,Raw Metals,North America,supply0493@industrial-partner.com,18,87.4,90.6,probation,2026-10-13T02:23:34Z
+SUP-0494,Industrial Partner 0494 Corp,Polymers,LatAm,supply0494@industrial-partner.com,11,84.2,97.5,probation,2026-09-03T14:49:44Z
+SUP-0495,Industrial Partner 0495 Corp,Spare Parts,LatAm,supply0495@industrial-partner.com,2,80.6,88.1,probation,2026-11-02T20:32:53Z
+SUP-0496,Industrial Partner 0496 Corp,Raw Metals,North America,supply0496@industrial-partner.com,4,92.2,97.7,probation,2026-11-04T17:22:26Z
+SUP-0497,Industrial Partner 0497 Corp,Electronics,Europe,supply0497@industrial-partner.com,6,89.8,89.8,active,2026-09-18T01:19:49Z
+SUP-0498,Industrial Partner 0498 Corp,Raw Metals,Asia-Pacific,supply0498@industrial-partner.com,8,81.9,95.2,active,2026-07-21T11:46:47Z
+SUP-0499,Industrial Partner 0499 Corp,Spare Parts,Europe,supply0499@industrial-partner.com,11,77.9,87.4,active,2026-09-11T06:35:56Z
+SUP-0500,Industrial Partner 0500 Corp,Spare Parts,LatAm,supply0500@industrial-partner.com,16,95.2,96.2,active,2026-12-01T06:57:16Z
+SUP-0501,Industrial Partner 0501 Corp,Polymers,LatAm,supply0501@industrial-partner.com,6,90.0,77.4,active,2026-07-18T02:55:32Z
+SUP-0502,Industrial Partner 0502 Corp,Electronics,Asia-Pacific,supply0502@industrial-partner.com,12,99.3,86.9,active,2026-10-10T19:57:12Z
+SUP-0503,Industrial Partner 0503 Corp,Raw Metals,Europe,supply0503@industrial-partner.com,11,77.4,82.1,active,2026-10-19T16:36:46Z
+SUP-0504,Industrial Partner 0504 Corp,Raw Metals,North America,supply0504@industrial-partner.com,5,98.8,81.4,probation,2026-08-02T05:13:31Z
+SUP-0505,Industrial Partner 0505 Corp,Spare Parts,Asia-Pacific,supply0505@industrial-partner.com,6,98.4,89.2,active,2026-08-09T20:58:17Z
+SUP-0506,Industrial Partner 0506 Corp,Raw Metals,LatAm,supply0506@industrial-partner.com,18,97.5,77.9,active,2026-11-19T06:22:48Z
+SUP-0507,Industrial Partner 0507 Corp,Raw Metals,LatAm,supply0507@industrial-partner.com,11,83.8,97.3,active,2026-09-01T12:23:32Z
+SUP-0508,Industrial Partner 0508 Corp,Electronics,North America,supply0508@industrial-partner.com,14,93.8,83.0,probation,2026-08-20T21:09:31Z
+SUP-0509,Industrial Partner 0509 Corp,Spare Parts,Asia-Pacific,supply0509@industrial-partner.com,8,85.5,76.8,active,2026-07-14T07:18:20Z
+SUP-0510,Industrial Partner 0510 Corp,Consumables,North America,supply0510@industrial-partner.com,4,94.8,80.7,probation,2026-09-09T00:35:41Z
+SUP-0511,Industrial Partner 0511 Corp,Electronics,LatAm,supply0511@industrial-partner.com,7,79.3,83.9,active,2026-10-14T14:20:06Z
+SUP-0512,Industrial Partner 0512 Corp,Consumables,North America,supply0512@industrial-partner.com,17,93.2,84.9,active,2026-10-09T17:50:06Z
+SUP-0513,Industrial Partner 0513 Corp,Raw Metals,LatAm,supply0513@industrial-partner.com,18,76.5,75.3,probation,2026-10-16T19:46:34Z
+SUP-0514,Industrial Partner 0514 Corp,Spare Parts,LatAm,supply0514@industrial-partner.com,11,80.1,79.6,active,2026-11-22T05:05:39Z
+SUP-0515,Industrial Partner 0515 Corp,Raw Metals,Europe,supply0515@industrial-partner.com,14,83.9,88.1,active,2026-10-20T05:07:35Z
+SUP-0516,Industrial Partner 0516 Corp,Electronics,LatAm,supply0516@industrial-partner.com,8,76.2,81.6,active,2026-10-26T12:30:17Z
+SUP-0517,Industrial Partner 0517 Corp,Polymers,North America,supply0517@industrial-partner.com,19,79.7,83.7,active,2026-08-09T13:12:52Z
+SUP-0518,Industrial Partner 0518 Corp,Electronics,LatAm,supply0518@industrial-partner.com,11,91.9,91.5,active,2026-07-22T08:59:31Z
+SUP-0519,Industrial Partner 0519 Corp,Polymers,Europe,supply0519@industrial-partner.com,14,91.8,93.3,active,2026-07-16T21:56:22Z
+SUP-0520,Industrial Partner 0520 Corp,Polymers,LatAm,supply0520@industrial-partner.com,12,95.3,88.2,active,2026-10-15T19:49:31Z
+SUP-0521,Industrial Partner 0521 Corp,Raw Metals,North America,supply0521@industrial-partner.com,12,97.2,85.3,active,2026-09-27T11:09:45Z
+SUP-0522,Industrial Partner 0522 Corp,Electronics,LatAm,supply0522@industrial-partner.com,20,79.1,85.4,probation,2026-11-05T08:17:54Z
+SUP-0523,Industrial Partner 0523 Corp,Electronics,North America,supply0523@industrial-partner.com,11,92.7,82.3,probation,2026-07-01T00:52:52Z
+SUP-0524,Industrial Partner 0524 Corp,Polymers,LatAm,supply0524@industrial-partner.com,15,76.3,99.3,probation,2026-08-19T10:20:55Z
+SUP-0525,Industrial Partner 0525 Corp,Spare Parts,Europe,supply0525@industrial-partner.com,10,90.8,78.1,probation,2026-07-24T16:13:21Z
+SUP-0526,Industrial Partner 0526 Corp,Polymers,Asia-Pacific,supply0526@industrial-partner.com,7,72.5,94.6,probation,2026-07-12T07:03:21Z
+SUP-0527,Industrial Partner 0527 Corp,Polymers,Asia-Pacific,supply0527@industrial-partner.com,4,73.0,82.3,active,2026-09-23T15:40:36Z
+SUP-0528,Industrial Partner 0528 Corp,Consumables,Asia-Pacific,supply0528@industrial-partner.com,9,95.2,96.1,active,2026-09-12T02:48:39Z
+SUP-0529,Industrial Partner 0529 Corp,Spare Parts,Asia-Pacific,supply0529@industrial-partner.com,12,92.1,97.9,active,2026-09-29T05:07:52Z
+SUP-0530,Industrial Partner 0530 Corp,Consumables,LatAm,supply0530@industrial-partner.com,4,80.3,90.3,active,2026-07-11T03:42:56Z
+SUP-0531,Industrial Partner 0531 Corp,Electronics,Asia-Pacific,supply0531@industrial-partner.com,20,92.8,95.5,active,2026-08-19T01:22:50Z
+SUP-0532,Industrial Partner 0532 Corp,Spare Parts,Asia-Pacific,supply0532@industrial-partner.com,8,80.7,96.1,active,2026-11-14T12:08:43Z
+SUP-0533,Industrial Partner 0533 Corp,Consumables,North America,supply0533@industrial-partner.com,19,87.5,82.9,active,2026-08-30T00:39:38Z
+SUP-0534,Industrial Partner 0534 Corp,Polymers,North America,supply0534@industrial-partner.com,17,93.5,77.3,active,2026-11-20T09:04:26Z
+SUP-0535,Industrial Partner 0535 Corp,Spare Parts,Europe,supply0535@industrial-partner.com,4,77.3,98.5,probation,2026-10-25T16:07:40Z
+SUP-0536,Industrial Partner 0536 Corp,Raw Metals,LatAm,supply0536@industrial-partner.com,9,82.1,93.1,probation,2026-07-23T08:50:48Z
+SUP-0537,Industrial Partner 0537 Corp,Electronics,Asia-Pacific,supply0537@industrial-partner.com,4,81.8,96.4,active,2026-08-23T09:17:24Z
+SUP-0538,Industrial Partner 0538 Corp,Electronics,North America,supply0538@industrial-partner.com,17,90.7,75.2,active,2026-07-19T00:56:35Z
+SUP-0539,Industrial Partner 0539 Corp,Raw Metals,North America,supply0539@industrial-partner.com,8,78.0,94.0,active,2026-11-18T07:53:09Z
+SUP-0540,Industrial Partner 0540 Corp,Polymers,Asia-Pacific,supply0540@industrial-partner.com,7,89.2,94.0,active,2026-07-11T12:05:26Z
+SUP-0541,Industrial Partner 0541 Corp,Raw Metals,North America,supply0541@industrial-partner.com,16,93.0,93.2,active,2026-09-29T08:19:26Z
+SUP-0542,Industrial Partner 0542 Corp,Raw Metals,LatAm,supply0542@industrial-partner.com,13,78.4,99.4,probation,2026-10-18T14:49:19Z
+SUP-0543,Industrial Partner 0543 Corp,Raw Metals,North America,supply0543@industrial-partner.com,2,82.1,97.7,active,2026-07-02T19:08:40Z
+SUP-0544,Industrial Partner 0544 Corp,Electronics,Asia-Pacific,supply0544@industrial-partner.com,3,73.2,96.8,active,2026-11-19T18:16:21Z
+SUP-0545,Industrial Partner 0545 Corp,Polymers,LatAm,supply0545@industrial-partner.com,2,86.9,83.9,probation,2026-11-30T02:07:22Z
+SUP-0546,Industrial Partner 0546 Corp,Electronics,Asia-Pacific,supply0546@industrial-partner.com,4,86.0,79.3,probation,2026-10-31T04:11:15Z
+SUP-0547,Industrial Partner 0547 Corp,Consumables,Asia-Pacific,supply0547@industrial-partner.com,10,91.1,85.9,probation,2026-07-29T10:40:54Z
+SUP-0548,Industrial Partner 0548 Corp,Consumables,Europe,supply0548@industrial-partner.com,9,87.1,75.4,probation,2026-08-26T12:06:20Z
+SUP-0549,Industrial Partner 0549 Corp,Raw Metals,North America,supply0549@industrial-partner.com,8,96.0,89.9,active,2026-07-21T03:09:08Z
+SUP-0550,Industrial Partner 0550 Corp,Polymers,Europe,supply0550@industrial-partner.com,19,95.5,83.1,active,2026-08-15T07:24:45Z
+SUP-0551,Industrial Partner 0551 Corp,Polymers,Europe,supply0551@industrial-partner.com,12,75.2,75.1,active,2026-07-05T21:22:42Z
+SUP-0552,Industrial Partner 0552 Corp,Polymers,Asia-Pacific,supply0552@industrial-partner.com,15,88.4,98.1,active,2026-07-17T10:35:07Z
+SUP-0553,Industrial Partner 0553 Corp,Raw Metals,LatAm,supply0553@industrial-partner.com,5,91.0,85.3,probation,2026-09-15T00:43:01Z
+SUP-0554,Industrial Partner 0554 Corp,Raw Metals,Asia-Pacific,supply0554@industrial-partner.com,6,84.9,96.1,probation,2026-07-31T19:00:06Z
+SUP-0555,Industrial Partner 0555 Corp,Consumables,LatAm,supply0555@industrial-partner.com,6,79.7,88.5,active,2026-07-29T18:38:29Z
+SUP-0556,Industrial Partner 0556 Corp,Raw Metals,Asia-Pacific,supply0556@industrial-partner.com,7,76.2,84.4,active,2026-11-15T22:15:14Z
+SUP-0557,Industrial Partner 0557 Corp,Electronics,Europe,supply0557@industrial-partner.com,15,92.9,80.3,active,2026-08-16T07:35:06Z
+SUP-0558,Industrial Partner 0558 Corp,Spare Parts,LatAm,supply0558@industrial-partner.com,2,72.5,92.6,active,2026-09-22T01:16:30Z
+SUP-0559,Industrial Partner 0559 Corp,Electronics,Europe,supply0559@industrial-partner.com,3,86.6,79.8,active,2026-11-18T12:33:23Z
+SUP-0560,Industrial Partner 0560 Corp,Polymers,LatAm,supply0560@industrial-partner.com,14,99.6,97.9,active,2026-09-28T20:37:38Z
+SUP-0561,Industrial Partner 0561 Corp,Polymers,Asia-Pacific,supply0561@industrial-partner.com,4,92.0,95.4,active,2026-12-03T03:28:58Z
+SUP-0562,Industrial Partner 0562 Corp,Consumables,Asia-Pacific,supply0562@industrial-partner.com,19,76.6,88.4,probation,2026-09-23T09:37:29Z
+SUP-0563,Industrial Partner 0563 Corp,Electronics,LatAm,supply0563@industrial-partner.com,2,95.6,92.9,probation,2026-12-04T21:30:27Z
+SUP-0564,Industrial Partner 0564 Corp,Raw Metals,Asia-Pacific,supply0564@industrial-partner.com,14,90.3,80.7,active,2026-07-30T21:19:19Z
+SUP-0565,Industrial Partner 0565 Corp,Polymers,Europe,supply0565@industrial-partner.com,9,93.7,87.1,active,2026-11-04T13:16:40Z
+SUP-0566,Industrial Partner 0566 Corp,Raw Metals,LatAm,supply0566@industrial-partner.com,16,79.4,93.2,active,2026-10-28T18:40:22Z
+SUP-0567,Industrial Partner 0567 Corp,Consumables,LatAm,supply0567@industrial-partner.com,19,98.2,81.5,active,2026-07-18T10:18:10Z
+SUP-0568,Industrial Partner 0568 Corp,Consumables,Asia-Pacific,supply0568@industrial-partner.com,9,90.9,84.7,active,2026-09-28T04:51:13Z
+SUP-0569,Industrial Partner 0569 Corp,Raw Metals,LatAm,supply0569@industrial-partner.com,13,78.5,98.2,active,2026-10-18T12:27:33Z
+SUP-0570,Industrial Partner 0570 Corp,Electronics,Europe,supply0570@industrial-partner.com,16,81.6,85.7,probation,2026-11-25T13:03:51Z
+SUP-0571,Industrial Partner 0571 Corp,Electronics,Europe,supply0571@industrial-partner.com,10,76.9,77.9,probation,2026-09-01T01:14:09Z
+SUP-0572,Industrial Partner 0572 Corp,Electronics,LatAm,supply0572@industrial-partner.com,11,72.3,83.3,active,2026-08-05T15:45:55Z
+SUP-0573,Industrial Partner 0573 Corp,Electronics,North America,supply0573@industrial-partner.com,9,74.1,80.3,probation,2026-12-01T07:08:23Z
+SUP-0574,Industrial Partner 0574 Corp,Consumables,LatAm,supply0574@industrial-partner.com,15,76.2,75.0,active,2026-07-16T18:07:10Z
+SUP-0575,Industrial Partner 0575 Corp,Spare Parts,LatAm,supply0575@industrial-partner.com,20,96.2,98.6,active,2026-11-07T15:09:18Z
+SUP-0576,Industrial Partner 0576 Corp,Electronics,LatAm,supply0576@industrial-partner.com,6,88.9,85.1,active,2026-09-14T09:52:48Z
+SUP-0577,Industrial Partner 0577 Corp,Spare Parts,North America,supply0577@industrial-partner.com,7,84.4,86.1,probation,2026-11-25T15:41:53Z
+SUP-0578,Industrial Partner 0578 Corp,Polymers,North America,supply0578@industrial-partner.com,15,86.4,75.9,active,2026-08-09T19:38:54Z
+SUP-0579,Industrial Partner 0579 Corp,Consumables,Europe,supply0579@industrial-partner.com,9,98.2,83.9,active,2026-07-22T13:20:47Z
+SUP-0580,Industrial Partner 0580 Corp,Consumables,Asia-Pacific,supply0580@industrial-partner.com,6,82.9,77.3,active,2026-10-31T15:58:20Z
+SUP-0581,Industrial Partner 0581 Corp,Spare Parts,Asia-Pacific,supply0581@industrial-partner.com,3,83.2,76.5,active,2026-08-20T04:58:30Z
+SUP-0582,Industrial Partner 0582 Corp,Polymers,North America,supply0582@industrial-partner.com,8,76.9,88.7,active,2026-08-24T13:07:59Z
+SUP-0583,Industrial Partner 0583 Corp,Polymers,Asia-Pacific,supply0583@industrial-partner.com,11,76.1,97.1,probation,2026-07-09T05:10:09Z
+SUP-0584,Industrial Partner 0584 Corp,Spare Parts,Europe,supply0584@industrial-partner.com,7,72.6,81.2,active,2026-09-04T09:42:10Z
+SUP-0585,Industrial Partner 0585 Corp,Spare Parts,Europe,supply0585@industrial-partner.com,15,87.4,88.0,active,2026-09-22T11:39:50Z
+SUP-0586,Industrial Partner 0586 Corp,Electronics,Europe,supply0586@industrial-partner.com,10,87.8,85.4,active,2026-11-07T17:18:18Z
+SUP-0587,Industrial Partner 0587 Corp,Spare Parts,Asia-Pacific,supply0587@industrial-partner.com,8,86.7,90.5,probation,2026-11-08T20:33:31Z
+SUP-0588,Industrial Partner 0588 Corp,Polymers,North America,supply0588@industrial-partner.com,6,92.5,97.5,active,2026-11-09T23:34:45Z
+SUP-0589,Industrial Partner 0589 Corp,Raw Metals,LatAm,supply0589@industrial-partner.com,9,76.1,78.8,active,2026-12-02T14:22:37Z
+SUP-0590,Industrial Partner 0590 Corp,Consumables,LatAm,supply0590@industrial-partner.com,13,88.1,89.7,active,2026-09-07T08:27:22Z
+SUP-0591,Industrial Partner 0591 Corp,Electronics,Europe,supply0591@industrial-partner.com,13,98.3,96.4,active,2026-07-23T03:40:44Z
+SUP-0592,Industrial Partner 0592 Corp,Polymers,Asia-Pacific,supply0592@industrial-partner.com,14,88.9,89.5,active,2026-07-26T13:36:11Z
+SUP-0593,Industrial Partner 0593 Corp,Raw Metals,North America,supply0593@industrial-partner.com,9,93.6,83.0,active,2026-10-24T16:52:44Z
+SUP-0594,Industrial Partner 0594 Corp,Raw Metals,Europe,supply0594@industrial-partner.com,6,86.1,76.6,active,2026-09-21T04:36:34Z
+SUP-0595,Industrial Partner 0595 Corp,Spare Parts,Asia-Pacific,supply0595@industrial-partner.com,20,75.0,88.2,probation,2026-07-21T22:05:47Z
+SUP-0596,Industrial Partner 0596 Corp,Raw Metals,LatAm,supply0596@industrial-partner.com,16,99.4,87.7,active,2026-11-10T02:30:56Z
+SUP-0597,Industrial Partner 0597 Corp,Spare Parts,Europe,supply0597@industrial-partner.com,19,81.7,84.6,active,2026-09-24T12:56:49Z
+SUP-0598,Industrial Partner 0598 Corp,Polymers,North America,supply0598@industrial-partner.com,14,76.8,83.4,probation,2026-10-01T15:40:54Z
+SUP-0599,Industrial Partner 0599 Corp,Polymers,LatAm,supply0599@industrial-partner.com,17,87.9,77.0,active,2026-07-10T23:34:56Z
+SUP-0600,Industrial Partner 0600 Corp,Consumables,Europe,supply0600@industrial-partner.com,20,75.3,83.6,active,2026-08-26T00:30:36Z
+SUP-0601,Industrial Partner 0601 Corp,Electronics,North America,supply0601@industrial-partner.com,7,82.3,88.7,active,2026-08-09T03:21:43Z
+SUP-0602,Industrial Partner 0602 Corp,Consumables,LatAm,supply0602@industrial-partner.com,18,87.2,98.4,probation,2026-07-15T10:31:46Z
+SUP-0603,Industrial Partner 0603 Corp,Polymers,North America,supply0603@industrial-partner.com,13,72.2,95.5,probation,2026-10-22T11:48:37Z
+SUP-0604,Industrial Partner 0604 Corp,Spare Parts,Asia-Pacific,supply0604@industrial-partner.com,19,96.7,83.2,active,2026-11-22T15:48:53Z
+SUP-0605,Industrial Partner 0605 Corp,Electronics,Europe,supply0605@industrial-partner.com,19,78.7,95.8,active,2026-07-21T16:28:41Z
+SUP-0606,Industrial Partner 0606 Corp,Raw Metals,LatAm,supply0606@industrial-partner.com,19,87.9,85.5,probation,2026-08-31T10:41:54Z
+SUP-0607,Industrial Partner 0607 Corp,Consumables,LatAm,supply0607@industrial-partner.com,19,90.7,82.6,probation,2026-08-25T03:32:14Z
+SUP-0608,Industrial Partner 0608 Corp,Polymers,Europe,supply0608@industrial-partner.com,19,83.3,86.6,active,2026-10-10T06:28:41Z
+SUP-0609,Industrial Partner 0609 Corp,Polymers,North America,supply0609@industrial-partner.com,14,97.3,83.3,probation,2026-07-26T19:14:23Z
+SUP-0610,Industrial Partner 0610 Corp,Raw Metals,North America,supply0610@industrial-partner.com,20,93.7,82.5,active,2026-07-23T00:05:23Z
+SUP-0611,Industrial Partner 0611 Corp,Spare Parts,Asia-Pacific,supply0611@industrial-partner.com,19,90.4,94.9,active,2026-08-20T12:44:02Z
+SUP-0612,Industrial Partner 0612 Corp,Spare Parts,Europe,supply0612@industrial-partner.com,20,88.4,89.1,active,2026-10-02T19:07:11Z
+SUP-0613,Industrial Partner 0613 Corp,Raw Metals,LatAm,supply0613@industrial-partner.com,11,94.2,98.8,active,2026-10-31T05:06:34Z
+SUP-0614,Industrial Partner 0614 Corp,Polymers,Asia-Pacific,supply0614@industrial-partner.com,8,74.6,91.1,probation,2026-07-25T11:33:12Z
+SUP-0615,Industrial Partner 0615 Corp,Polymers,LatAm,supply0615@industrial-partner.com,5,96.4,98.8,probation,2026-11-21T21:45:41Z
+SUP-0616,Industrial Partner 0616 Corp,Spare Parts,LatAm,supply0616@industrial-partner.com,4,81.1,87.9,active,2026-09-15T15:07:22Z
+SUP-0617,Industrial Partner 0617 Corp,Electronics,LatAm,supply0617@industrial-partner.com,14,73.4,89.0,probation,2026-09-24T12:49:36Z
+SUP-0618,Industrial Partner 0618 Corp,Polymers,LatAm,supply0618@industrial-partner.com,19,82.2,99.3,active,2026-12-01T09:05:50Z
+SUP-0619,Industrial Partner 0619 Corp,Raw Metals,LatAm,supply0619@industrial-partner.com,14,81.4,96.3,active,2026-11-08T06:38:56Z
+SUP-0620,Industrial Partner 0620 Corp,Raw Metals,LatAm,supply0620@industrial-partner.com,7,99.8,82.3,probation,2026-08-25T15:07:01Z
+SUP-0621,Industrial Partner 0621 Corp,Spare Parts,Europe,supply0621@industrial-partner.com,5,80.0,84.3,probation,2026-08-07T22:27:40Z
+SUP-0622,Industrial Partner 0622 Corp,Raw Metals,Europe,supply0622@industrial-partner.com,18,81.6,93.8,active,2026-09-03T11:28:41Z
+SUP-0623,Industrial Partner 0623 Corp,Electronics,Asia-Pacific,supply0623@industrial-partner.com,2,95.2,88.1,active,2026-08-02T09:15:13Z
+SUP-0624,Industrial Partner 0624 Corp,Electronics,LatAm,supply0624@industrial-partner.com,20,94.5,76.0,probation,2026-11-08T03:39:44Z
+SUP-0625,Industrial Partner 0625 Corp,Electronics,North America,supply0625@industrial-partner.com,5,84.8,99.1,active,2026-12-05T02:40:33Z
+SUP-0626,Industrial Partner 0626 Corp,Polymers,LatAm,supply0626@industrial-partner.com,13,96.2,87.6,active,2026-11-04T08:36:40Z
+SUP-0627,Industrial Partner 0627 Corp,Polymers,Europe,supply0627@industrial-partner.com,17,72.4,80.4,active,2026-11-18T04:03:22Z
+SUP-0628,Industrial Partner 0628 Corp,Electronics,Europe,supply0628@industrial-partner.com,7,92.1,92.0,probation,2026-10-03T05:31:42Z
+SUP-0629,Industrial Partner 0629 Corp,Consumables,Europe,supply0629@industrial-partner.com,3,74.2,94.9,active,2026-10-21T15:28:27Z
+SUP-0630,Industrial Partner 0630 Corp,Electronics,North America,supply0630@industrial-partner.com,14,76.8,83.5,active,2026-07-04T22:26:09Z
+SUP-0631,Industrial Partner 0631 Corp,Raw Metals,Europe,supply0631@industrial-partner.com,19,98.7,92.4,probation,2026-11-21T11:58:35Z
+SUP-0632,Industrial Partner 0632 Corp,Raw Metals,North America,supply0632@industrial-partner.com,18,99.4,81.5,probation,2026-12-02T11:22:09Z
+SUP-0633,Industrial Partner 0633 Corp,Raw Metals,LatAm,supply0633@industrial-partner.com,10,89.7,94.6,active,2026-07-22T10:42:23Z
+SUP-0634,Industrial Partner 0634 Corp,Spare Parts,LatAm,supply0634@industrial-partner.com,5,84.5,86.5,active,2026-11-08T23:42:14Z
+SUP-0635,Industrial Partner 0635 Corp,Consumables,Asia-Pacific,supply0635@industrial-partner.com,5,96.3,82.4,probation,2026-11-18T04:29:38Z
+SUP-0636,Industrial Partner 0636 Corp,Polymers,LatAm,supply0636@industrial-partner.com,18,83.5,75.3,active,2026-12-03T16:18:39Z
+SUP-0637,Industrial Partner 0637 Corp,Polymers,North America,supply0637@industrial-partner.com,12,87.3,83.3,active,2026-07-27T19:23:58Z
+SUP-0638,Industrial Partner 0638 Corp,Raw Metals,Europe,supply0638@industrial-partner.com,15,75.1,76.9,probation,2026-10-14T17:33:20Z
+SUP-0639,Industrial Partner 0639 Corp,Raw Metals,LatAm,supply0639@industrial-partner.com,17,86.4,84.4,active,2026-11-18T23:52:02Z
+SUP-0640,Industrial Partner 0640 Corp,Raw Metals,LatAm,supply0640@industrial-partner.com,19,75.7,89.0,active,2026-08-16T17:40:35Z
+SUP-0641,Industrial Partner 0641 Corp,Spare Parts,Europe,supply0641@industrial-partner.com,7,80.9,92.2,active,2026-08-23T18:17:25Z
+SUP-0642,Industrial Partner 0642 Corp,Electronics,North America,supply0642@industrial-partner.com,8,78.9,84.6,active,2026-10-04T06:16:57Z
+SUP-0643,Industrial Partner 0643 Corp,Consumables,North America,supply0643@industrial-partner.com,13,92.4,89.7,probation,2026-11-23T00:10:56Z
+SUP-0644,Industrial Partner 0644 Corp,Electronics,Asia-Pacific,supply0644@industrial-partner.com,19,90.1,87.0,active,2026-10-17T05:12:34Z
+SUP-0645,Industrial Partner 0645 Corp,Spare Parts,Asia-Pacific,supply0645@industrial-partner.com,17,95.2,93.8,active,2026-08-17T05:55:30Z
+SUP-0646,Industrial Partner 0646 Corp,Spare Parts,North America,supply0646@industrial-partner.com,5,96.7,89.4,active,2026-08-18T15:30:48Z
+SUP-0647,Industrial Partner 0647 Corp,Electronics,Asia-Pacific,supply0647@industrial-partner.com,18,75.1,85.7,active,2026-08-26T19:49:04Z
+SUP-0648,Industrial Partner 0648 Corp,Consumables,LatAm,supply0648@industrial-partner.com,15,99.5,90.6,active,2026-10-28T23:55:04Z
+SUP-0649,Industrial Partner 0649 Corp,Consumables,Europe,supply0649@industrial-partner.com,17,95.7,82.1,probation,2026-10-12T10:03:12Z
+SUP-0650,Industrial Partner 0650 Corp,Polymers,North America,supply0650@industrial-partner.com,19,81.8,97.3,active,2026-08-15T19:23:35Z
+SUP-0651,Industrial Partner 0651 Corp,Raw Metals,North America,supply0651@industrial-partner.com,3,87.9,97.1,active,2026-07-30T00:07:02Z
+SUP-0652,Industrial Partner 0652 Corp,Consumables,Asia-Pacific,supply0652@industrial-partner.com,12,74.0,80.7,active,2026-07-26T09:03:45Z
+SUP-0653,Industrial Partner 0653 Corp,Spare Parts,Asia-Pacific,supply0653@industrial-partner.com,2,77.9,92.3,active,2026-09-25T02:04:01Z
+SUP-0654,Industrial Partner 0654 Corp,Spare Parts,Europe,supply0654@industrial-partner.com,4,80.8,78.2,active,2026-07-20T10:41:46Z
+SUP-0655,Industrial Partner 0655 Corp,Consumables,Asia-Pacific,supply0655@industrial-partner.com,8,86.2,90.6,active,2026-07-26T03:27:11Z
+SUP-0656,Industrial Partner 0656 Corp,Polymers,Asia-Pacific,supply0656@industrial-partner.com,20,74.5,99.4,active,2026-07-05T07:00:33Z
+SUP-0657,Industrial Partner 0657 Corp,Raw Metals,LatAm,supply0657@industrial-partner.com,14,99.5,91.3,active,2026-11-23T07:19:28Z
+SUP-0658,Industrial Partner 0658 Corp,Electronics,LatAm,supply0658@industrial-partner.com,13,97.1,87.9,active,2026-10-16T11:46:20Z
+SUP-0659,Industrial Partner 0659 Corp,Spare Parts,Asia-Pacific,supply0659@industrial-partner.com,3,82.8,83.4,active,2026-08-25T17:01:32Z
+SUP-0660,Industrial Partner 0660 Corp,Electronics,Europe,supply0660@industrial-partner.com,7,94.9,99.3,active,2026-08-22T14:27:38Z
+SUP-0661,Industrial Partner 0661 Corp,Polymers,Europe,supply0661@industrial-partner.com,2,86.0,84.3,active,2026-09-24T05:58:28Z
+SUP-0662,Industrial Partner 0662 Corp,Spare Parts,LatAm,supply0662@industrial-partner.com,19,78.7,84.4,active,2026-11-19T06:15:11Z
+SUP-0663,Industrial Partner 0663 Corp,Electronics,Europe,supply0663@industrial-partner.com,9,87.2,87.2,active,2026-07-22T03:58:30Z
+SUP-0664,Industrial Partner 0664 Corp,Electronics,Europe,supply0664@industrial-partner.com,17,75.8,93.6,active,2026-10-04T00:11:48Z
+SUP-0665,Industrial Partner 0665 Corp,Spare Parts,LatAm,supply0665@industrial-partner.com,2,89.7,77.6,active,2026-11-08T07:25:15Z
+SUP-0666,Industrial Partner 0666 Corp,Spare Parts,Europe,supply0666@industrial-partner.com,19,95.4,81.6,active,2026-11-20T17:04:31Z
+SUP-0667,Industrial Partner 0667 Corp,Polymers,LatAm,supply0667@industrial-partner.com,12,73.2,89.2,active,2026-08-29T21:23:04Z
+SUP-0668,Industrial Partner 0668 Corp,Consumables,North America,supply0668@industrial-partner.com,14,74.3,79.6,active,2026-10-22T04:24:58Z
+SUP-0669,Industrial Partner 0669 Corp,Polymers,Europe,supply0669@industrial-partner.com,15,79.1,87.9,probation,2026-08-12T21:44:21Z
+SUP-0670,Industrial Partner 0670 Corp,Consumables,North America,supply0670@industrial-partner.com,6,76.5,90.8,active,2026-11-10T01:15:55Z
+SUP-0671,Industrial Partner 0671 Corp,Electronics,LatAm,supply0671@industrial-partner.com,11,74.6,80.8,active,2026-10-27T07:02:37Z
+SUP-0672,Industrial Partner 0672 Corp,Polymers,North America,supply0672@industrial-partner.com,13,93.0,81.7,active,2026-10-04T03:46:14Z
+SUP-0673,Industrial Partner 0673 Corp,Electronics,LatAm,supply0673@industrial-partner.com,17,78.7,90.9,active,2026-10-05T16:32:00Z
+SUP-0674,Industrial Partner 0674 Corp,Electronics,LatAm,supply0674@industrial-partner.com,11,92.8,85.6,active,2026-10-03T02:04:43Z
+SUP-0675,Industrial Partner 0675 Corp,Electronics,North America,supply0675@industrial-partner.com,13,80.1,84.2,active,2026-09-15T21:16:56Z
+SUP-0676,Industrial Partner 0676 Corp,Polymers,North America,supply0676@industrial-partner.com,11,84.4,97.8,active,2026-08-22T08:23:09Z
+SUP-0677,Industrial Partner 0677 Corp,Electronics,LatAm,supply0677@industrial-partner.com,8,92.5,90.3,active,2026-10-30T17:24:22Z
+SUP-0678,Industrial Partner 0678 Corp,Electronics,Asia-Pacific,supply0678@industrial-partner.com,2,97.4,80.4,active,2026-10-24T11:41:33Z
+SUP-0679,Industrial Partner 0679 Corp,Electronics,Asia-Pacific,supply0679@industrial-partner.com,17,84.8,80.4,probation,2026-06-30T17:38:55Z
+SUP-0680,Industrial Partner 0680 Corp,Electronics,Asia-Pacific,supply0680@industrial-partner.com,6,81.7,89.5,active,2026-08-26T04:04:34Z
+SUP-0681,Industrial Partner 0681 Corp,Spare Parts,LatAm,supply0681@industrial-partner.com,9,90.3,89.0,active,2026-11-11T04:55:16Z
+SUP-0682,Industrial Partner 0682 Corp,Electronics,Asia-Pacific,supply0682@industrial-partner.com,7,78.9,79.3,active,2026-09-14T00:43:36Z
+SUP-0683,Industrial Partner 0683 Corp,Polymers,LatAm,supply0683@industrial-partner.com,15,78.6,77.5,probation,2026-10-15T11:41:31Z
+SUP-0684,Industrial Partner 0684 Corp,Electronics,Europe,supply0684@industrial-partner.com,3,76.1,82.2,active,2026-08-02T02:54:32Z
+SUP-0685,Industrial Partner 0685 Corp,Electronics,North America,supply0685@industrial-partner.com,10,79.9,97.3,probation,2026-12-02T03:08:28Z
+SUP-0686,Industrial Partner 0686 Corp,Raw Metals,North America,supply0686@industrial-partner.com,9,87.6,94.4,active,2026-07-27T01:32:02Z
+SUP-0687,Industrial Partner 0687 Corp,Raw Metals,LatAm,supply0687@industrial-partner.com,13,89.6,97.0,active,2026-10-27T19:22:10Z
+SUP-0688,Industrial Partner 0688 Corp,Consumables,North America,supply0688@industrial-partner.com,10,97.9,91.2,active,2026-10-23T03:13:59Z
+SUP-0689,Industrial Partner 0689 Corp,Spare Parts,North America,supply0689@industrial-partner.com,6,80.0,94.9,probation,2026-09-26T06:50:35Z
+SUP-0690,Industrial Partner 0690 Corp,Consumables,Asia-Pacific,supply0690@industrial-partner.com,15,92.8,98.9,active,2026-08-11T04:04:50Z
+SUP-0691,Industrial Partner 0691 Corp,Consumables,North America,supply0691@industrial-partner.com,17,89.5,94.4,active,2026-09-13T15:51:28Z
+SUP-0692,Industrial Partner 0692 Corp,Polymers,LatAm,supply0692@industrial-partner.com,11,98.3,81.3,probation,2026-10-04T17:48:31Z
+SUP-0693,Industrial Partner 0693 Corp,Consumables,Europe,supply0693@industrial-partner.com,15,98.8,76.4,active,2026-08-02T21:02:06Z
+SUP-0694,Industrial Partner 0694 Corp,Polymers,Europe,supply0694@industrial-partner.com,10,85.1,94.4,active,2026-08-14T21:33:18Z
+SUP-0695,Industrial Partner 0695 Corp,Polymers,Europe,supply0695@industrial-partner.com,12,83.3,98.2,active,2026-09-19T19:55:59Z
+SUP-0696,Industrial Partner 0696 Corp,Spare Parts,Europe,supply0696@industrial-partner.com,4,95.3,82.8,active,2026-08-09T17:16:59Z
+SUP-0697,Industrial Partner 0697 Corp,Polymers,Asia-Pacific,supply0697@industrial-partner.com,13,72.6,90.6,probation,2026-08-05T16:28:40Z
+SUP-0698,Industrial Partner 0698 Corp,Raw Metals,LatAm,supply0698@industrial-partner.com,6,92.5,80.4,active,2026-08-24T06:15:43Z
+SUP-0699,Industrial Partner 0699 Corp,Consumables,North America,supply0699@industrial-partner.com,18,95.4,90.6,probation,2026-10-21T19:52:50Z
+SUP-0700,Industrial Partner 0700 Corp,Consumables,North America,supply0700@industrial-partner.com,8,96.7,76.7,active,2026-07-11T07:19:58Z
+SUP-0701,Industrial Partner 0701 Corp,Consumables,Asia-Pacific,supply0701@industrial-partner.com,5,72.6,78.2,active,2026-08-15T09:06:26Z
+SUP-0702,Industrial Partner 0702 Corp,Raw Metals,Asia-Pacific,supply0702@industrial-partner.com,4,89.0,95.3,active,2026-12-03T16:35:14Z
+SUP-0703,Industrial Partner 0703 Corp,Consumables,Europe,supply0703@industrial-partner.com,2,83.3,90.1,active,2026-08-19T14:13:12Z
+SUP-0704,Industrial Partner 0704 Corp,Consumables,LatAm,supply0704@industrial-partner.com,6,73.9,92.6,active,2026-08-20T07:09:50Z
+SUP-0705,Industrial Partner 0705 Corp,Raw Metals,Europe,supply0705@industrial-partner.com,6,94.1,84.1,active,2026-08-01T22:45:17Z
+SUP-0706,Industrial Partner 0706 Corp,Raw Metals,Europe,supply0706@industrial-partner.com,9,83.4,96.2,probation,2026-11-04T22:09:50Z
+SUP-0707,Industrial Partner 0707 Corp,Consumables,LatAm,supply0707@industrial-partner.com,2,88.0,82.3,active,2026-11-07T20:39:33Z
+SUP-0708,Industrial Partner 0708 Corp,Polymers,Europe,supply0708@industrial-partner.com,6,82.1,78.4,probation,2026-08-18T00:17:32Z
+SUP-0709,Industrial Partner 0709 Corp,Polymers,LatAm,supply0709@industrial-partner.com,18,80.3,79.0,active,2026-09-27T08:52:06Z
+SUP-0710,Industrial Partner 0710 Corp,Raw Metals,Europe,supply0710@industrial-partner.com,6,94.3,78.4,active,2026-09-12T05:41:53Z
+SUP-0711,Industrial Partner 0711 Corp,Spare Parts,Asia-Pacific,supply0711@industrial-partner.com,19,95.0,92.1,active,2026-07-03T07:18:17Z
+SUP-0712,Industrial Partner 0712 Corp,Consumables,Asia-Pacific,supply0712@industrial-partner.com,16,76.1,99.3,active,2026-09-28T10:56:14Z
+SUP-0713,Industrial Partner 0713 Corp,Consumables,LatAm,supply0713@industrial-partner.com,3,86.1,87.9,probation,2026-11-14T09:51:12Z
+SUP-0714,Industrial Partner 0714 Corp,Spare Parts,LatAm,supply0714@industrial-partner.com,8,75.9,81.6,active,2026-11-02T04:15:06Z
+SUP-0715,Industrial Partner 0715 Corp,Spare Parts,North America,supply0715@industrial-partner.com,2,75.3,75.6,probation,2026-07-02T22:53:46Z
+SUP-0716,Industrial Partner 0716 Corp,Polymers,Asia-Pacific,supply0716@industrial-partner.com,9,75.5,94.2,active,2026-12-01T13:04:25Z
+SUP-0717,Industrial Partner 0717 Corp,Spare Parts,Europe,supply0717@industrial-partner.com,9,93.9,79.4,active,2026-07-20T07:25:40Z
+SUP-0718,Industrial Partner 0718 Corp,Spare Parts,Europe,supply0718@industrial-partner.com,16,93.8,92.2,probation,2026-10-21T06:03:01Z
+SUP-0719,Industrial Partner 0719 Corp,Spare Parts,LatAm,supply0719@industrial-partner.com,8,84.4,81.7,active,2026-08-04T11:44:06Z
+SUP-0720,Industrial Partner 0720 Corp,Polymers,Europe,supply0720@industrial-partner.com,16,77.0,94.0,probation,2026-09-19T23:36:56Z
+SUP-0721,Industrial Partner 0721 Corp,Polymers,North America,supply0721@industrial-partner.com,11,72.7,90.3,active,2026-09-12T03:45:25Z
+SUP-0722,Industrial Partner 0722 Corp,Consumables,Asia-Pacific,supply0722@industrial-partner.com,15,74.2,85.8,probation,2026-11-29T03:38:15Z
+SUP-0723,Industrial Partner 0723 Corp,Spare Parts,LatAm,supply0723@industrial-partner.com,8,97.5,81.5,probation,2026-08-30T23:19:26Z
+SUP-0724,Industrial Partner 0724 Corp,Raw Metals,Asia-Pacific,supply0724@industrial-partner.com,13,81.1,89.4,active,2026-08-16T07:46:15Z
+SUP-0725,Industrial Partner 0725 Corp,Spare Parts,Europe,supply0725@industrial-partner.com,2,75.3,92.0,active,2026-10-16T04:36:08Z
+SUP-0726,Industrial Partner 0726 Corp,Consumables,North America,supply0726@industrial-partner.com,3,97.8,75.9,active,2026-11-03T09:46:36Z
+SUP-0727,Industrial Partner 0727 Corp,Electronics,Europe,supply0727@industrial-partner.com,16,97.7,82.5,probation,2026-08-17T05:26:33Z
+SUP-0728,Industrial Partner 0728 Corp,Consumables,Asia-Pacific,supply0728@industrial-partner.com,18,84.1,93.5,active,2026-10-30T18:30:41Z
+SUP-0729,Industrial Partner 0729 Corp,Spare Parts,Europe,supply0729@industrial-partner.com,3,81.2,81.6,probation,2026-08-19T08:31:52Z
+SUP-0730,Industrial Partner 0730 Corp,Electronics,Asia-Pacific,supply0730@industrial-partner.com,13,78.4,92.8,probation,2026-09-25T14:23:04Z
+SUP-0731,Industrial Partner 0731 Corp,Polymers,Europe,supply0731@industrial-partner.com,4,88.1,85.0,active,2026-09-15T19:24:47Z
+SUP-0732,Industrial Partner 0732 Corp,Spare Parts,North America,supply0732@industrial-partner.com,19,78.5,91.8,active,2026-11-30T17:13:19Z
+SUP-0733,Industrial Partner 0733 Corp,Polymers,Asia-Pacific,supply0733@industrial-partner.com,3,78.8,97.6,probation,2026-10-02T09:03:48Z
+SUP-0734,Industrial Partner 0734 Corp,Electronics,LatAm,supply0734@industrial-partner.com,5,97.8,79.1,active,2026-10-31T00:24:08Z
+SUP-0735,Industrial Partner 0735 Corp,Polymers,LatAm,supply0735@industrial-partner.com,17,73.7,97.6,active,2026-12-03T20:03:15Z
+SUP-0736,Industrial Partner 0736 Corp,Raw Metals,North America,supply0736@industrial-partner.com,4,77.3,96.8,active,2026-09-16T23:40:12Z
+SUP-0737,Industrial Partner 0737 Corp,Spare Parts,LatAm,supply0737@industrial-partner.com,5,74.2,87.5,active,2026-12-01T21:19:08Z
+SUP-0738,Industrial Partner 0738 Corp,Electronics,North America,supply0738@industrial-partner.com,19,73.0,76.1,probation,2026-10-19T07:25:53Z
+SUP-0739,Industrial Partner 0739 Corp,Polymers,LatAm,supply0739@industrial-partner.com,3,74.7,94.8,active,2026-11-20T00:29:28Z
+SUP-0740,Industrial Partner 0740 Corp,Spare Parts,Asia-Pacific,supply0740@industrial-partner.com,7,97.6,89.5,active,2026-08-21T17:00:46Z
+SUP-0741,Industrial Partner 0741 Corp,Electronics,North America,supply0741@industrial-partner.com,18,98.4,82.7,probation,2026-11-22T15:34:20Z
+SUP-0742,Industrial Partner 0742 Corp,Spare Parts,LatAm,supply0742@industrial-partner.com,20,99.2,76.0,active,2026-07-29T06:13:03Z
+SUP-0743,Industrial Partner 0743 Corp,Spare Parts,LatAm,supply0743@industrial-partner.com,4,81.5,84.5,active,2026-09-26T01:21:23Z
+SUP-0744,Industrial Partner 0744 Corp,Raw Metals,Asia-Pacific,supply0744@industrial-partner.com,16,99.1,76.8,active,2026-09-23T08:33:04Z
+SUP-0745,Industrial Partner 0745 Corp,Electronics,Europe,supply0745@industrial-partner.com,19,97.6,86.0,active,2026-08-01T23:50:17Z
+SUP-0746,Industrial Partner 0746 Corp,Electronics,Asia-Pacific,supply0746@industrial-partner.com,6,81.0,76.6,active,2026-11-24T12:06:41Z
+SUP-0747,Industrial Partner 0747 Corp,Spare Parts,LatAm,supply0747@industrial-partner.com,11,88.3,91.2,active,2026-10-07T00:00:00Z
+SUP-0748,Industrial Partner 0748 Corp,Polymers,North America,supply0748@industrial-partner.com,13,89.6,90.3,active,2026-10-27T13:48:20Z
+SUP-0749,Industrial Partner 0749 Corp,Spare Parts,North America,supply0749@industrial-partner.com,8,76.9,80.7,active,2026-09-20T11:18:28Z
+SUP-0750,Industrial Partner 0750 Corp,Electronics,Asia-Pacific,supply0750@industrial-partner.com,8,93.4,90.4,active,2026-07-27T12:26:50Z
+SUP-0751,Industrial Partner 0751 Corp,Electronics,LatAm,supply0751@industrial-partner.com,8,89.0,79.3,active,2026-07-31T20:40:01Z
+SUP-0752,Industrial Partner 0752 Corp,Raw Metals,Asia-Pacific,supply0752@industrial-partner.com,17,80.9,78.1,active,2026-10-28T06:35:38Z
+SUP-0753,Industrial Partner 0753 Corp,Spare Parts,North America,supply0753@industrial-partner.com,2,92.5,83.8,probation,2026-09-12T21:34:05Z
+SUP-0754,Industrial Partner 0754 Corp,Electronics,North America,supply0754@industrial-partner.com,14,84.6,79.4,probation,2026-08-05T06:05:09Z
+SUP-0755,Industrial Partner 0755 Corp,Spare Parts,Asia-Pacific,supply0755@industrial-partner.com,12,75.6,86.4,active,2026-09-12T19:18:36Z
+SUP-0756,Industrial Partner 0756 Corp,Spare Parts,LatAm,supply0756@industrial-partner.com,15,83.7,88.9,active,2026-08-16T18:03:55Z
+SUP-0757,Industrial Partner 0757 Corp,Electronics,Asia-Pacific,supply0757@industrial-partner.com,15,75.3,86.3,active,2026-11-09T15:41:15Z
+SUP-0758,Industrial Partner 0758 Corp,Spare Parts,North America,supply0758@industrial-partner.com,7,83.4,88.2,active,2026-08-29T21:38:58Z
+SUP-0759,Industrial Partner 0759 Corp,Electronics,Europe,supply0759@industrial-partner.com,10,79.0,95.8,probation,2026-11-05T13:03:33Z
+SUP-0760,Industrial Partner 0760 Corp,Consumables,Europe,supply0760@industrial-partner.com,2,74.0,99.2,active,2026-10-02T22:57:20Z
+SUP-0761,Industrial Partner 0761 Corp,Raw Metals,North America,supply0761@industrial-partner.com,11,76.0,76.8,active,2026-10-19T22:12:44Z
+SUP-0762,Industrial Partner 0762 Corp,Raw Metals,Europe,supply0762@industrial-partner.com,9,74.8,90.0,active,2026-10-14T05:56:11Z
+SUP-0763,Industrial Partner 0763 Corp,Raw Metals,North America,supply0763@industrial-partner.com,17,92.7,75.5,active,2026-08-30T01:32:02Z
+SUP-0764,Industrial Partner 0764 Corp,Polymers,Asia-Pacific,supply0764@industrial-partner.com,15,96.2,87.8,active,2026-07-07T18:38:44Z
+SUP-0765,Industrial Partner 0765 Corp,Electronics,Asia-Pacific,supply0765@industrial-partner.com,9,79.2,84.8,probation,2026-07-12T15:26:40Z
+SUP-0766,Industrial Partner 0766 Corp,Polymers,LatAm,supply0766@industrial-partner.com,19,83.5,75.2,active,2026-10-07T04:58:41Z
+SUP-0767,Industrial Partner 0767 Corp,Raw Metals,North America,supply0767@industrial-partner.com,11,97.0,97.9,active,2026-10-31T21:16:25Z
+SUP-0768,Industrial Partner 0768 Corp,Raw Metals,LatAm,supply0768@industrial-partner.com,7,81.4,84.6,probation,2026-08-29T11:46:35Z
+SUP-0769,Industrial Partner 0769 Corp,Raw Metals,LatAm,supply0769@industrial-partner.com,14,89.3,87.5,active,2026-08-11T16:10:48Z
+SUP-0770,Industrial Partner 0770 Corp,Polymers,North America,supply0770@industrial-partner.com,10,92.0,93.7,active,2026-08-22T07:13:33Z
+SUP-0771,Industrial Partner 0771 Corp,Polymers,LatAm,supply0771@industrial-partner.com,20,88.6,89.5,active,2026-09-25T20:38:09Z
+SUP-0772,Industrial Partner 0772 Corp,Spare Parts,North America,supply0772@industrial-partner.com,18,99.5,96.1,probation,2026-09-03T14:49:29Z
+SUP-0773,Industrial Partner 0773 Corp,Consumables,Europe,supply0773@industrial-partner.com,2,73.7,76.6,probation,2026-07-03T02:44:19Z
+SUP-0774,Industrial Partner 0774 Corp,Spare Parts,Europe,supply0774@industrial-partner.com,6,75.0,75.7,active,2026-11-24T05:57:51Z
+SUP-0775,Industrial Partner 0775 Corp,Spare Parts,LatAm,supply0775@industrial-partner.com,9,99.4,79.5,active,2026-07-29T04:07:48Z
+SUP-0776,Industrial Partner 0776 Corp,Electronics,Europe,supply0776@industrial-partner.com,14,87.7,90.4,probation,2026-10-26T09:03:08Z
+SUP-0777,Industrial Partner 0777 Corp,Polymers,LatAm,supply0777@industrial-partner.com,13,82.3,90.2,probation,2026-08-30T07:23:46Z
+SUP-0778,Industrial Partner 0778 Corp,Polymers,Asia-Pacific,supply0778@industrial-partner.com,18,98.2,79.5,probation,2026-07-13T08:36:53Z
+SUP-0779,Industrial Partner 0779 Corp,Polymers,Asia-Pacific,supply0779@industrial-partner.com,4,97.3,76.4,active,2026-07-19T22:46:06Z
+SUP-0780,Industrial Partner 0780 Corp,Raw Metals,Asia-Pacific,supply0780@industrial-partner.com,13,96.5,88.2,active,2026-11-28T21:36:21Z
+SUP-0781,Industrial Partner 0781 Corp,Polymers,Europe,supply0781@industrial-partner.com,19,72.8,97.1,probation,2026-07-14T06:20:50Z
+SUP-0782,Industrial Partner 0782 Corp,Consumables,Europe,supply0782@industrial-partner.com,4,83.3,79.5,active,2026-09-20T15:37:52Z
+SUP-0783,Industrial Partner 0783 Corp,Raw Metals,Europe,supply0783@industrial-partner.com,14,95.1,85.5,active,2026-11-28T19:15:15Z
+SUP-0784,Industrial Partner 0784 Corp,Spare Parts,Asia-Pacific,supply0784@industrial-partner.com,14,83.7,95.5,active,2026-11-04T09:05:06Z
+SUP-0785,Industrial Partner 0785 Corp,Spare Parts,North America,supply0785@industrial-partner.com,2,91.2,95.0,active,2026-09-14T14:42:12Z
+SUP-0786,Industrial Partner 0786 Corp,Polymers,Europe,supply0786@industrial-partner.com,2,94.9,90.1,active,2026-11-14T02:16:14Z
+SUP-0787,Industrial Partner 0787 Corp,Electronics,Europe,supply0787@industrial-partner.com,3,90.8,93.3,active,2026-11-08T11:58:43Z
+SUP-0788,Industrial Partner 0788 Corp,Spare Parts,LatAm,supply0788@industrial-partner.com,7,79.8,85.6,active,2026-07-22T07:53:14Z
+SUP-0789,Industrial Partner 0789 Corp,Raw Metals,LatAm,supply0789@industrial-partner.com,15,92.0,93.4,probation,2026-11-12T10:46:27Z
+SUP-0790,Industrial Partner 0790 Corp,Consumables,Asia-Pacific,supply0790@industrial-partner.com,18,98.2,78.2,probation,2026-07-26T10:59:50Z
+SUP-0791,Industrial Partner 0791 Corp,Spare Parts,North America,supply0791@industrial-partner.com,15,83.9,77.8,probation,2026-09-13T17:35:27Z
+SUP-0792,Industrial Partner 0792 Corp,Consumables,LatAm,supply0792@industrial-partner.com,15,80.6,88.6,probation,2026-11-11T03:42:20Z
+SUP-0793,Industrial Partner 0793 Corp,Raw Metals,LatAm,supply0793@industrial-partner.com,9,89.8,94.8,active,2026-07-26T12:05:32Z
+SUP-0794,Industrial Partner 0794 Corp,Spare Parts,LatAm,supply0794@industrial-partner.com,6,78.8,97.3,probation,2026-11-04T23:19:29Z
+SUP-0795,Industrial Partner 0795 Corp,Spare Parts,Asia-Pacific,supply0795@industrial-partner.com,12,81.3,86.3,probation,2026-11-23T12:06:00Z
+SUP-0796,Industrial Partner 0796 Corp,Electronics,Asia-Pacific,supply0796@industrial-partner.com,15,82.4,88.3,active,2026-07-06T04:16:54Z
+SUP-0797,Industrial Partner 0797 Corp,Polymers,Europe,supply0797@industrial-partner.com,18,95.3,99.3,active,2026-09-29T22:42:26Z
+SUP-0798,Industrial Partner 0798 Corp,Consumables,Asia-Pacific,supply0798@industrial-partner.com,12,92.7,97.1,active,2026-08-05T05:51:16Z
+SUP-0799,Industrial Partner 0799 Corp,Consumables,Asia-Pacific,supply0799@industrial-partner.com,20,95.8,87.2,active,2026-08-24T07:43:42Z
+SUP-0800,Industrial Partner 0800 Corp,Consumables,LatAm,supply0800@industrial-partner.com,17,72.1,82.6,active,2026-08-13T08:25:38Z
+SUP-0801,Industrial Partner 0801 Corp,Electronics,North America,supply0801@industrial-partner.com,19,77.1,81.5,active,2026-10-12T01:25:22Z
+SUP-0802,Industrial Partner 0802 Corp,Spare Parts,Asia-Pacific,supply0802@industrial-partner.com,14,97.4,83.5,active,2026-11-01T10:00:56Z
+SUP-0803,Industrial Partner 0803 Corp,Consumables,Asia-Pacific,supply0803@industrial-partner.com,6,88.6,76.3,active,2026-09-19T12:20:37Z
+SUP-0804,Industrial Partner 0804 Corp,Spare Parts,LatAm,supply0804@industrial-partner.com,17,98.3,78.5,probation,2026-09-03T21:03:47Z
+SUP-0805,Industrial Partner 0805 Corp,Polymers,LatAm,supply0805@industrial-partner.com,14,82.8,87.4,active,2026-08-08T23:25:39Z
+SUP-0806,Industrial Partner 0806 Corp,Spare Parts,Europe,supply0806@industrial-partner.com,15,77.6,85.7,probation,2026-08-26T18:08:19Z
+SUP-0807,Industrial Partner 0807 Corp,Electronics,Asia-Pacific,supply0807@industrial-partner.com,7,89.9,82.2,active,2026-09-16T15:23:27Z
+SUP-0808,Industrial Partner 0808 Corp,Raw Metals,Europe,supply0808@industrial-partner.com,3,77.7,86.9,active,2026-07-07T07:07:24Z
+SUP-0809,Industrial Partner 0809 Corp,Polymers,North America,supply0809@industrial-partner.com,20,79.8,82.7,active,2026-10-12T06:50:01Z
+SUP-0810,Industrial Partner 0810 Corp,Raw Metals,North America,supply0810@industrial-partner.com,11,83.4,98.8,active,2026-11-20T19:12:06Z
+SUP-0811,Industrial Partner 0811 Corp,Spare Parts,North America,supply0811@industrial-partner.com,13,93.0,77.7,probation,2026-07-03T04:46:17Z
+SUP-0812,Industrial Partner 0812 Corp,Consumables,LatAm,supply0812@industrial-partner.com,3,87.1,81.8,probation,2026-08-19T17:50:31Z
+SUP-0813,Industrial Partner 0813 Corp,Spare Parts,Europe,supply0813@industrial-partner.com,18,87.7,95.7,active,2026-08-26T10:59:10Z
+SUP-0814,Industrial Partner 0814 Corp,Spare Parts,North America,supply0814@industrial-partner.com,7,85.5,85.1,active,2026-11-19T00:20:00Z
+SUP-0815,Industrial Partner 0815 Corp,Consumables,Europe,supply0815@industrial-partner.com,2,98.4,81.0,active,2026-08-03T19:17:13Z
+SUP-0816,Industrial Partner 0816 Corp,Consumables,LatAm,supply0816@industrial-partner.com,7,99.7,95.2,active,2026-09-03T22:16:07Z
+SUP-0817,Industrial Partner 0817 Corp,Consumables,Asia-Pacific,supply0817@industrial-partner.com,4,85.9,96.8,probation,2026-09-10T18:49:18Z
+SUP-0818,Industrial Partner 0818 Corp,Raw Metals,Europe,supply0818@industrial-partner.com,10,87.0,77.9,active,2026-09-08T06:09:34Z
+SUP-0819,Industrial Partner 0819 Corp,Spare Parts,Europe,supply0819@industrial-partner.com,14,72.2,97.8,active,2026-10-20T21:09:25Z
+SUP-0820,Industrial Partner 0820 Corp,Consumables,LatAm,supply0820@industrial-partner.com,8,93.2,84.3,probation,2026-10-16T18:47:42Z
+SUP-0821,Industrial Partner 0821 Corp,Electronics,Europe,supply0821@industrial-partner.com,5,91.5,95.1,active,2026-09-06T10:57:46Z
+SUP-0822,Industrial Partner 0822 Corp,Spare Parts,North America,supply0822@industrial-partner.com,6,74.1,95.5,active,2026-10-21T05:15:03Z
+SUP-0823,Industrial Partner 0823 Corp,Spare Parts,Asia-Pacific,supply0823@industrial-partner.com,4,75.6,82.5,active,2026-07-27T05:04:13Z
+SUP-0824,Industrial Partner 0824 Corp,Electronics,North America,supply0824@industrial-partner.com,18,73.6,87.1,active,2026-08-07T05:44:27Z
+SUP-0825,Industrial Partner 0825 Corp,Raw Metals,Asia-Pacific,supply0825@industrial-partner.com,11,84.0,83.5,active,2026-12-03T15:06:52Z
+SUP-0826,Industrial Partner 0826 Corp,Electronics,LatAm,supply0826@industrial-partner.com,3,87.8,87.0,active,2026-11-07T17:40:32Z
+SUP-0827,Industrial Partner 0827 Corp,Spare Parts,Asia-Pacific,supply0827@industrial-partner.com,9,74.2,81.4,probation,2026-07-08T18:50:56Z
+SUP-0828,Industrial Partner 0828 Corp,Consumables,Europe,supply0828@industrial-partner.com,10,98.4,82.2,active,2026-11-29T13:11:05Z
+SUP-0829,Industrial Partner 0829 Corp,Polymers,Asia-Pacific,supply0829@industrial-partner.com,15,73.5,76.5,active,2026-07-29T08:34:30Z
+SUP-0830,Industrial Partner 0830 Corp,Spare Parts,Europe,supply0830@industrial-partner.com,14,76.3,77.9,active,2026-09-02T10:16:44Z
+SUP-0831,Industrial Partner 0831 Corp,Spare Parts,Asia-Pacific,supply0831@industrial-partner.com,15,93.9,94.7,active,2026-07-14T01:26:43Z
+SUP-0832,Industrial Partner 0832 Corp,Raw Metals,North America,supply0832@industrial-partner.com,5,90.2,85.9,probation,2026-09-20T21:14:11Z
+SUP-0833,Industrial Partner 0833 Corp,Electronics,LatAm,supply0833@industrial-partner.com,2,95.6,81.6,active,2026-11-19T07:46:36Z
+SUP-0834,Industrial Partner 0834 Corp,Consumables,North America,supply0834@industrial-partner.com,10,97.2,77.0,active,2026-09-21T12:02:23Z
+SUP-0835,Industrial Partner 0835 Corp,Electronics,Europe,supply0835@industrial-partner.com,8,99.3,88.5,probation,2026-08-08T12:11:26Z
+SUP-0836,Industrial Partner 0836 Corp,Polymers,LatAm,supply0836@industrial-partner.com,8,88.9,91.9,active,2026-11-10T02:33:41Z
+SUP-0837,Industrial Partner 0837 Corp,Electronics,Asia-Pacific,supply0837@industrial-partner.com,19,88.0,81.9,active,2026-10-19T14:59:56Z
+SUP-0838,Industrial Partner 0838 Corp,Raw Metals,Asia-Pacific,supply0838@industrial-partner.com,18,72.4,84.0,active,2026-10-19T02:41:43Z
+SUP-0839,Industrial Partner 0839 Corp,Spare Parts,Asia-Pacific,supply0839@industrial-partner.com,16,85.2,89.6,active,2026-07-17T12:57:26Z
+SUP-0840,Industrial Partner 0840 Corp,Polymers,LatAm,supply0840@industrial-partner.com,2,79.8,90.8,active,2026-10-15T19:50:07Z
+SUP-0841,Industrial Partner 0841 Corp,Polymers,North America,supply0841@industrial-partner.com,5,73.7,78.5,active,2026-12-02T03:58:55Z
+SUP-0842,Industrial Partner 0842 Corp,Raw Metals,Europe,supply0842@industrial-partner.com,3,89.2,86.2,active,2026-07-18T15:20:07Z
+SUP-0843,Industrial Partner 0843 Corp,Raw Metals,Asia-Pacific,supply0843@industrial-partner.com,7,73.3,87.8,active,2026-07-05T08:43:46Z
+SUP-0844,Industrial Partner 0844 Corp,Polymers,Europe,supply0844@industrial-partner.com,10,89.5,84.9,active,2026-08-11T13:30:29Z
+SUP-0845,Industrial Partner 0845 Corp,Electronics,Europe,supply0845@industrial-partner.com,7,98.8,92.8,probation,2026-11-16T06:54:01Z
+SUP-0846,Industrial Partner 0846 Corp,Consumables,LatAm,supply0846@industrial-partner.com,15,83.6,90.2,active,2026-09-02T07:54:23Z
+SUP-0847,Industrial Partner 0847 Corp,Spare Parts,LatAm,supply0847@industrial-partner.com,3,90.2,88.1,active,2026-07-17T00:55:57Z
+SUP-0848,Industrial Partner 0848 Corp,Electronics,LatAm,supply0848@industrial-partner.com,18,72.3,88.7,active,2026-08-04T16:14:19Z
+SUP-0849,Industrial Partner 0849 Corp,Electronics,North America,supply0849@industrial-partner.com,4,81.9,97.2,active,2026-07-22T00:44:09Z
+SUP-0850,Industrial Partner 0850 Corp,Spare Parts,Asia-Pacific,supply0850@industrial-partner.com,11,75.1,81.1,active,2026-10-06T20:00:56Z
+SUP-0851,Industrial Partner 0851 Corp,Electronics,North America,supply0851@industrial-partner.com,13,79.1,95.3,active,2026-07-01T21:59:15Z
+SUP-0852,Industrial Partner 0852 Corp,Spare Parts,Asia-Pacific,supply0852@industrial-partner.com,20,72.7,86.2,active,2026-11-18T06:52:42Z
+SUP-0853,Industrial Partner 0853 Corp,Polymers,North America,supply0853@industrial-partner.com,2,85.7,83.1,probation,2026-09-16T01:23:50Z
+SUP-0854,Industrial Partner 0854 Corp,Spare Parts,North America,supply0854@industrial-partner.com,14,93.6,93.2,active,2026-07-14T05:43:18Z
+SUP-0855,Industrial Partner 0855 Corp,Consumables,Asia-Pacific,supply0855@industrial-partner.com,18,92.3,95.9,active,2026-07-28T20:11:56Z
+SUP-0856,Industrial Partner 0856 Corp,Raw Metals,Europe,supply0856@industrial-partner.com,20,99.4,89.6,active,2026-09-17T20:41:13Z
+SUP-0857,Industrial Partner 0857 Corp,Raw Metals,LatAm,supply0857@industrial-partner.com,16,97.1,97.7,active,2026-09-12T14:11:49Z
+SUP-0858,Industrial Partner 0858 Corp,Electronics,Asia-Pacific,supply0858@industrial-partner.com,18,91.7,81.1,active,2026-09-07T19:43:24Z
+SUP-0859,Industrial Partner 0859 Corp,Raw Metals,North America,supply0859@industrial-partner.com,2,93.1,76.6,active,2026-09-01T13:44:12Z
+SUP-0860,Industrial Partner 0860 Corp,Electronics,Europe,supply0860@industrial-partner.com,19,88.2,89.2,active,2026-11-23T22:12:08Z
+SUP-0861,Industrial Partner 0861 Corp,Consumables,LatAm,supply0861@industrial-partner.com,8,72.5,86.2,active,2026-09-03T14:22:29Z
+SUP-0862,Industrial Partner 0862 Corp,Consumables,Europe,supply0862@industrial-partner.com,2,93.3,76.7,active,2026-08-21T00:35:27Z
+SUP-0863,Industrial Partner 0863 Corp,Consumables,Asia-Pacific,supply0863@industrial-partner.com,2,89.1,95.5,active,2026-08-11T01:28:12Z
+SUP-0864,Industrial Partner 0864 Corp,Raw Metals,Asia-Pacific,supply0864@industrial-partner.com,18,97.9,96.4,probation,2026-11-04T03:38:17Z
+SUP-0865,Industrial Partner 0865 Corp,Raw Metals,Europe,supply0865@industrial-partner.com,9,77.2,87.0,probation,2026-09-26T02:46:12Z
+SUP-0866,Industrial Partner 0866 Corp,Raw Metals,North America,supply0866@industrial-partner.com,14,97.9,82.8,probation,2026-09-19T05:32:59Z
+SUP-0867,Industrial Partner 0867 Corp,Raw Metals,Asia-Pacific,supply0867@industrial-partner.com,12,76.5,76.7,active,2026-08-15T20:52:58Z
+SUP-0868,Industrial Partner 0868 Corp,Electronics,LatAm,supply0868@industrial-partner.com,4,73.8,96.2,active,2026-10-11T21:20:25Z
+SUP-0869,Industrial Partner 0869 Corp,Polymers,Europe,supply0869@industrial-partner.com,19,89.6,98.3,probation,2026-07-19T09:38:08Z
+SUP-0870,Industrial Partner 0870 Corp,Raw Metals,North America,supply0870@industrial-partner.com,3,81.0,91.7,active,2026-09-11T19:06:14Z
+SUP-0871,Industrial Partner 0871 Corp,Spare Parts,Asia-Pacific,supply0871@industrial-partner.com,2,86.8,84.8,active,2026-09-12T20:02:12Z
+SUP-0872,Industrial Partner 0872 Corp,Raw Metals,Asia-Pacific,supply0872@industrial-partner.com,4,82.5,79.5,active,2026-12-01T06:11:04Z
+SUP-0873,Industrial Partner 0873 Corp,Electronics,Asia-Pacific,supply0873@industrial-partner.com,10,77.0,84.7,active,2026-07-29T07:47:06Z
+SUP-0874,Industrial Partner 0874 Corp,Consumables,Europe,supply0874@industrial-partner.com,11,95.8,78.6,active,2026-09-29T18:24:54Z
+SUP-0875,Industrial Partner 0875 Corp,Raw Metals,North America,supply0875@industrial-partner.com,16,94.3,97.9,active,2026-11-11T09:08:12Z
+SUP-0876,Industrial Partner 0876 Corp,Spare Parts,Asia-Pacific,supply0876@industrial-partner.com,3,80.0,76.7,active,2026-11-04T15:09:10Z
+SUP-0877,Industrial Partner 0877 Corp,Consumables,Asia-Pacific,supply0877@industrial-partner.com,20,81.3,75.7,active,2026-08-16T14:28:34Z
+SUP-0878,Industrial Partner 0878 Corp,Polymers,Europe,supply0878@industrial-partner.com,9,93.3,75.5,active,2026-09-08T23:45:29Z
+SUP-0879,Industrial Partner 0879 Corp,Spare Parts,Asia-Pacific,supply0879@industrial-partner.com,18,84.7,88.9,active,2026-07-11T19:30:16Z
+SUP-0880,Industrial Partner 0880 Corp,Polymers,Europe,supply0880@industrial-partner.com,5,91.5,86.8,active,2026-10-31T19:32:54Z
+SUP-0881,Industrial Partner 0881 Corp,Polymers,North America,supply0881@industrial-partner.com,8,97.5,83.8,active,2026-07-17T22:17:17Z
+SUP-0882,Industrial Partner 0882 Corp,Consumables,Asia-Pacific,supply0882@industrial-partner.com,2,95.3,82.7,active,2026-10-19T00:18:19Z
+SUP-0883,Industrial Partner 0883 Corp,Polymers,Europe,supply0883@industrial-partner.com,10,88.6,80.3,active,2026-08-01T02:31:16Z
+SUP-0884,Industrial Partner 0884 Corp,Polymers,LatAm,supply0884@industrial-partner.com,4,93.9,87.3,active,2026-11-21T13:52:04Z
+SUP-0885,Industrial Partner 0885 Corp,Consumables,Europe,supply0885@industrial-partner.com,10,77.2,76.3,active,2026-08-21T12:11:26Z
+SUP-0886,Industrial Partner 0886 Corp,Electronics,Asia-Pacific,supply0886@industrial-partner.com,3,95.4,97.7,probation,2026-09-11T15:04:33Z
+SUP-0887,Industrial Partner 0887 Corp,Raw Metals,North America,supply0887@industrial-partner.com,10,78.9,96.8,active,2026-10-18T02:45:36Z
+SUP-0888,Industrial Partner 0888 Corp,Polymers,North America,supply0888@industrial-partner.com,19,83.8,83.9,active,2026-07-18T05:04:52Z
+SUP-0889,Industrial Partner 0889 Corp,Consumables,LatAm,supply0889@industrial-partner.com,2,88.9,93.3,active,2026-09-27T17:56:53Z
+SUP-0890,Industrial Partner 0890 Corp,Spare Parts,North America,supply0890@industrial-partner.com,14,81.0,82.5,probation,2026-07-07T13:18:22Z
+SUP-0891,Industrial Partner 0891 Corp,Electronics,North America,supply0891@industrial-partner.com,12,95.0,79.3,active,2026-10-23T08:57:56Z
+SUP-0892,Industrial Partner 0892 Corp,Raw Metals,North America,supply0892@industrial-partner.com,14,88.5,77.2,active,2026-11-29T13:01:01Z
+SUP-0893,Industrial Partner 0893 Corp,Raw Metals,North America,supply0893@industrial-partner.com,4,98.4,87.9,active,2026-08-13T05:13:38Z
+SUP-0894,Industrial Partner 0894 Corp,Consumables,Europe,supply0894@industrial-partner.com,20,79.8,76.8,active,2026-10-16T22:30:45Z
+SUP-0895,Industrial Partner 0895 Corp,Consumables,LatAm,supply0895@industrial-partner.com,15,91.5,95.3,active,2026-09-15T03:01:37Z
+SUP-0896,Industrial Partner 0896 Corp,Spare Parts,North America,supply0896@industrial-partner.com,12,76.3,94.2,active,2026-11-05T23:01:21Z
+SUP-0897,Industrial Partner 0897 Corp,Electronics,LatAm,supply0897@industrial-partner.com,5,76.8,98.3,active,2026-08-03T21:37:41Z
+SUP-0898,Industrial Partner 0898 Corp,Consumables,LatAm,supply0898@industrial-partner.com,19,86.3,98.1,active,2026-09-24T11:03:15Z
+SUP-0899,Industrial Partner 0899 Corp,Raw Metals,Europe,supply0899@industrial-partner.com,6,97.0,85.1,active,2026-09-17T16:10:03Z
+SUP-0900,Industrial Partner 0900 Corp,Consumables,Europe,supply0900@industrial-partner.com,14,85.1,94.8,probation,2026-07-31T15:32:29Z
+SUP-0901,Industrial Partner 0901 Corp,Spare Parts,North America,supply0901@industrial-partner.com,5,87.5,90.7,active,2026-07-05T03:29:04Z
+SUP-0902,Industrial Partner 0902 Corp,Electronics,Europe,supply0902@industrial-partner.com,10,98.4,79.9,active,2026-11-21T01:18:38Z
+SUP-0903,Industrial Partner 0903 Corp,Spare Parts,Asia-Pacific,supply0903@industrial-partner.com,2,77.7,87.8,probation,2026-10-30T01:46:50Z
+SUP-0904,Industrial Partner 0904 Corp,Raw Metals,North America,supply0904@industrial-partner.com,15,95.4,81.4,active,2026-07-20T10:33:47Z
+SUP-0905,Industrial Partner 0905 Corp,Electronics,LatAm,supply0905@industrial-partner.com,17,93.3,78.5,active,2026-09-03T07:56:22Z
+SUP-0906,Industrial Partner 0906 Corp,Spare Parts,Europe,supply0906@industrial-partner.com,10,90.5,93.6,active,2026-08-18T17:05:51Z
+SUP-0907,Industrial Partner 0907 Corp,Spare Parts,Asia-Pacific,supply0907@industrial-partner.com,17,82.5,90.5,probation,2026-09-10T21:14:53Z
+SUP-0908,Industrial Partner 0908 Corp,Consumables,Asia-Pacific,supply0908@industrial-partner.com,5,96.1,83.5,probation,2026-10-17T17:34:42Z
+SUP-0909,Industrial Partner 0909 Corp,Spare Parts,Asia-Pacific,supply0909@industrial-partner.com,2,99.0,89.9,active,2026-08-12T18:05:21Z
+SUP-0910,Industrial Partner 0910 Corp,Spare Parts,Europe,supply0910@industrial-partner.com,3,82.7,80.3,active,2026-08-18T10:51:43Z
+SUP-0911,Industrial Partner 0911 Corp,Polymers,LatAm,supply0911@industrial-partner.com,2,83.6,88.0,active,2026-08-22T08:07:27Z
+SUP-0912,Industrial Partner 0912 Corp,Raw Metals,North America,supply0912@industrial-partner.com,19,92.5,83.5,active,2026-09-27T19:05:32Z
+SUP-0913,Industrial Partner 0913 Corp,Polymers,Asia-Pacific,supply0913@industrial-partner.com,12,86.6,77.2,active,2026-10-18T01:02:43Z
+SUP-0914,Industrial Partner 0914 Corp,Electronics,Asia-Pacific,supply0914@industrial-partner.com,8,77.7,95.8,probation,2026-08-27T08:14:56Z
+SUP-0915,Industrial Partner 0915 Corp,Electronics,LatAm,supply0915@industrial-partner.com,6,96.7,98.0,active,2026-08-20T21:55:53Z
+SUP-0916,Industrial Partner 0916 Corp,Consumables,LatAm,supply0916@industrial-partner.com,17,90.8,84.2,probation,2026-07-16T13:12:27Z
+SUP-0917,Industrial Partner 0917 Corp,Polymers,LatAm,supply0917@industrial-partner.com,10,84.3,81.9,active,2026-11-06T03:01:44Z
+SUP-0918,Industrial Partner 0918 Corp,Spare Parts,North America,supply0918@industrial-partner.com,10,83.5,77.2,active,2026-08-12T19:46:59Z
+SUP-0919,Industrial Partner 0919 Corp,Electronics,Europe,supply0919@industrial-partner.com,7,89.5,87.0,active,2026-10-23T21:34:55Z
+SUP-0920,Industrial Partner 0920 Corp,Raw Metals,North America,supply0920@industrial-partner.com,3,80.6,93.3,active,2026-09-26T03:06:40Z
+SUP-0921,Industrial Partner 0921 Corp,Consumables,North America,supply0921@industrial-partner.com,13,89.2,81.4,active,2026-10-13T18:39:10Z
+SUP-0922,Industrial Partner 0922 Corp,Electronics,LatAm,supply0922@industrial-partner.com,12,75.2,98.8,active,2026-07-10T06:12:28Z
+SUP-0923,Industrial Partner 0923 Corp,Polymers,LatAm,supply0923@industrial-partner.com,17,82.9,90.4,probation,2026-10-18T22:54:41Z
+SUP-0924,Industrial Partner 0924 Corp,Polymers,Europe,supply0924@industrial-partner.com,3,94.5,97.8,active,2026-10-23T21:17:01Z
+SUP-0925,Industrial Partner 0925 Corp,Electronics,LatAm,supply0925@industrial-partner.com,18,75.9,97.6,active,2026-10-06T21:13:31Z
+SUP-0926,Industrial Partner 0926 Corp,Electronics,North America,supply0926@industrial-partner.com,15,91.5,91.2,active,2026-10-22T07:42:32Z
+SUP-0927,Industrial Partner 0927 Corp,Raw Metals,LatAm,supply0927@industrial-partner.com,15,91.8,80.6,probation,2026-08-25T21:58:44Z
+SUP-0928,Industrial Partner 0928 Corp,Polymers,North America,supply0928@industrial-partner.com,9,92.6,90.8,active,2026-07-14T00:58:47Z
+SUP-0929,Industrial Partner 0929 Corp,Polymers,Asia-Pacific,supply0929@industrial-partner.com,10,72.9,83.3,probation,2026-08-08T21:39:15Z
+SUP-0930,Industrial Partner 0930 Corp,Spare Parts,LatAm,supply0930@industrial-partner.com,17,95.0,87.4,active,2026-07-19T19:35:59Z
+SUP-0931,Industrial Partner 0931 Corp,Electronics,Europe,supply0931@industrial-partner.com,9,79.2,84.6,active,2026-11-12T04:29:53Z
+SUP-0932,Industrial Partner 0932 Corp,Raw Metals,Asia-Pacific,supply0932@industrial-partner.com,3,76.8,75.4,active,2026-10-03T13:39:33Z
+SUP-0933,Industrial Partner 0933 Corp,Spare Parts,LatAm,supply0933@industrial-partner.com,8,74.9,84.7,active,2026-10-31T18:06:39Z
+SUP-0934,Industrial Partner 0934 Corp,Polymers,Asia-Pacific,supply0934@industrial-partner.com,2,88.6,76.7,probation,2026-08-02T07:23:46Z
+SUP-0935,Industrial Partner 0935 Corp,Spare Parts,Europe,supply0935@industrial-partner.com,5,92.0,97.7,probation,2026-10-20T16:05:18Z
+SUP-0936,Industrial Partner 0936 Corp,Consumables,North America,supply0936@industrial-partner.com,4,89.7,81.7,active,2026-11-02T23:24:55Z
+SUP-0937,Industrial Partner 0937 Corp,Consumables,Asia-Pacific,supply0937@industrial-partner.com,16,97.7,75.7,active,2026-09-20T04:39:31Z
+SUP-0938,Industrial Partner 0938 Corp,Raw Metals,LatAm,supply0938@industrial-partner.com,19,82.7,85.3,active,2026-07-31T09:39:25Z
+SUP-0939,Industrial Partner 0939 Corp,Raw Metals,Europe,supply0939@industrial-partner.com,8,74.9,92.7,active,2026-11-24T07:08:25Z
+SUP-0940,Industrial Partner 0940 Corp,Spare Parts,Europe,supply0940@industrial-partner.com,7,80.1,98.3,active,2026-10-15T04:01:34Z
+SUP-0941,Industrial Partner 0941 Corp,Electronics,North America,supply0941@industrial-partner.com,16,77.5,85.0,active,2026-10-12T23:14:34Z
+SUP-0942,Industrial Partner 0942 Corp,Polymers,Europe,supply0942@industrial-partner.com,13,92.0,84.0,active,2026-11-10T07:46:20Z
+SUP-0943,Industrial Partner 0943 Corp,Polymers,Asia-Pacific,supply0943@industrial-partner.com,8,93.5,77.0,active,2026-10-24T03:42:54Z
+SUP-0944,Industrial Partner 0944 Corp,Consumables,LatAm,supply0944@industrial-partner.com,9,85.3,99.3,active,2026-10-07T06:31:02Z
+SUP-0945,Industrial Partner 0945 Corp,Consumables,LatAm,supply0945@industrial-partner.com,20,79.3,76.0,active,2026-07-09T11:13:54Z
+SUP-0946,Industrial Partner 0946 Corp,Raw Metals,LatAm,supply0946@industrial-partner.com,6,84.7,75.9,active,2026-07-30T04:06:09Z
+SUP-0947,Industrial Partner 0947 Corp,Consumables,Asia-Pacific,supply0947@industrial-partner.com,11,90.6,75.4,active,2026-09-07T06:33:32Z
+SUP-0948,Industrial Partner 0948 Corp,Electronics,North America,supply0948@industrial-partner.com,5,76.7,91.8,probation,2026-07-15T16:59:33Z
+SUP-0949,Industrial Partner 0949 Corp,Electronics,North America,supply0949@industrial-partner.com,14,86.6,81.6,probation,2026-09-11T18:47:01Z
+SUP-0950,Industrial Partner 0950 Corp,Spare Parts,Asia-Pacific,supply0950@industrial-partner.com,13,78.6,95.8,active,2026-09-24T00:58:37Z
+SUP-0951,Industrial Partner 0951 Corp,Consumables,Asia-Pacific,supply0951@industrial-partner.com,6,93.3,93.4,active,2026-07-23T16:49:00Z
+SUP-0952,Industrial Partner 0952 Corp,Electronics,Europe,supply0952@industrial-partner.com,10,86.6,94.5,active,2026-07-16T04:05:34Z
+SUP-0953,Industrial Partner 0953 Corp,Raw Metals,Asia-Pacific,supply0953@industrial-partner.com,3,85.5,79.0,active,2026-09-09T02:09:06Z
+SUP-0954,Industrial Partner 0954 Corp,Electronics,LatAm,supply0954@industrial-partner.com,20,86.3,91.7,active,2026-11-06T12:49:56Z
+SUP-0955,Industrial Partner 0955 Corp,Electronics,Asia-Pacific,supply0955@industrial-partner.com,18,81.6,98.7,active,2026-09-06T08:44:12Z
+SUP-0956,Industrial Partner 0956 Corp,Electronics,Europe,supply0956@industrial-partner.com,17,95.8,95.5,active,2026-11-25T12:57:19Z
+SUP-0957,Industrial Partner 0957 Corp,Electronics,LatAm,supply0957@industrial-partner.com,8,72.6,80.0,active,2026-07-01T07:24:36Z
+SUP-0958,Industrial Partner 0958 Corp,Spare Parts,Europe,supply0958@industrial-partner.com,17,79.4,76.4,probation,2026-10-02T16:16:54Z
+SUP-0959,Industrial Partner 0959 Corp,Polymers,North America,supply0959@industrial-partner.com,7,80.7,87.3,active,2026-08-25T06:50:59Z
+SUP-0960,Industrial Partner 0960 Corp,Electronics,Asia-Pacific,supply0960@industrial-partner.com,3,77.1,80.3,active,2026-10-22T15:42:32Z
+SUP-0961,Industrial Partner 0961 Corp,Raw Metals,Asia-Pacific,supply0961@industrial-partner.com,5,91.1,75.5,active,2026-09-18T07:27:46Z
+SUP-0962,Industrial Partner 0962 Corp,Spare Parts,LatAm,supply0962@industrial-partner.com,10,72.7,79.2,active,2026-07-09T01:35:42Z
+SUP-0963,Industrial Partner 0963 Corp,Spare Parts,North America,supply0963@industrial-partner.com,11,89.0,84.2,active,2026-07-23T15:10:39Z
+SUP-0964,Industrial Partner 0964 Corp,Spare Parts,Asia-Pacific,supply0964@industrial-partner.com,2,92.6,91.4,active,2026-08-29T18:08:54Z
+SUP-0965,Industrial Partner 0965 Corp,Raw Metals,LatAm,supply0965@industrial-partner.com,19,79.7,79.0,active,2026-07-05T11:28:11Z
+SUP-0966,Industrial Partner 0966 Corp,Raw Metals,Asia-Pacific,supply0966@industrial-partner.com,18,79.6,80.3,active,2026-09-22T15:35:01Z
+SUP-0967,Industrial Partner 0967 Corp,Electronics,LatAm,supply0967@industrial-partner.com,9,84.7,79.6,active,2026-08-21T03:06:31Z
+SUP-0968,Industrial Partner 0968 Corp,Polymers,North America,supply0968@industrial-partner.com,6,81.4,94.5,active,2026-09-09T05:31:52Z
+SUP-0969,Industrial Partner 0969 Corp,Electronics,North America,supply0969@industrial-partner.com,13,79.5,80.1,active,2026-09-09T03:03:00Z
+SUP-0970,Industrial Partner 0970 Corp,Raw Metals,Europe,supply0970@industrial-partner.com,10,90.0,77.8,active,2026-10-25T20:02:21Z
+SUP-0971,Industrial Partner 0971 Corp,Raw Metals,LatAm,supply0971@industrial-partner.com,14,79.6,95.7,probation,2026-12-03T11:17:26Z
+SUP-0972,Industrial Partner 0972 Corp,Electronics,LatAm,supply0972@industrial-partner.com,6,91.3,92.3,active,2026-11-02T20:07:59Z
+SUP-0973,Industrial Partner 0973 Corp,Electronics,Asia-Pacific,supply0973@industrial-partner.com,7,82.2,78.4,probation,2026-09-30T19:28:41Z
+SUP-0974,Industrial Partner 0974 Corp,Raw Metals,North America,supply0974@industrial-partner.com,3,95.4,82.2,active,2026-11-11T05:30:50Z
+SUP-0975,Industrial Partner 0975 Corp,Spare Parts,LatAm,supply0975@industrial-partner.com,13,98.3,98.1,probation,2026-08-03T21:34:44Z
+SUP-0976,Industrial Partner 0976 Corp,Polymers,LatAm,supply0976@industrial-partner.com,20,92.5,79.9,probation,2026-07-17T06:12:02Z
+SUP-0977,Industrial Partner 0977 Corp,Consumables,Europe,supply0977@industrial-partner.com,19,81.8,94.8,active,2026-10-01T09:03:11Z
+SUP-0978,Industrial Partner 0978 Corp,Electronics,LatAm,supply0978@industrial-partner.com,12,88.7,87.1,active,2026-08-03T21:44:49Z
+SUP-0979,Industrial Partner 0979 Corp,Raw Metals,North America,supply0979@industrial-partner.com,4,93.6,94.1,active,2026-07-26T09:10:07Z
+SUP-0980,Industrial Partner 0980 Corp,Raw Metals,Asia-Pacific,supply0980@industrial-partner.com,10,82.1,82.7,active,2026-09-09T04:44:00Z
+SUP-0981,Industrial Partner 0981 Corp,Raw Metals,Asia-Pacific,supply0981@industrial-partner.com,10,87.2,84.8,active,2026-07-12T20:45:59Z
+SUP-0982,Industrial Partner 0982 Corp,Polymers,Europe,supply0982@industrial-partner.com,16,75.5,78.1,active,2026-07-18T15:26:55Z
+SUP-0983,Industrial Partner 0983 Corp,Polymers,North America,supply0983@industrial-partner.com,7,85.5,91.9,active,2026-11-21T07:47:53Z
+SUP-0984,Industrial Partner 0984 Corp,Polymers,LatAm,supply0984@industrial-partner.com,11,83.4,98.5,active,2026-09-06T21:17:44Z
+SUP-0985,Industrial Partner 0985 Corp,Spare Parts,LatAm,supply0985@industrial-partner.com,11,79.7,83.8,probation,2026-07-11T15:43:37Z
+SUP-0986,Industrial Partner 0986 Corp,Consumables,LatAm,supply0986@industrial-partner.com,18,78.3,84.3,active,2026-08-10T02:35:19Z
+SUP-0987,Industrial Partner 0987 Corp,Electronics,Europe,supply0987@industrial-partner.com,19,75.3,93.2,active,2026-11-04T02:59:11Z
+SUP-0988,Industrial Partner 0988 Corp,Consumables,Asia-Pacific,supply0988@industrial-partner.com,17,74.5,91.4,active,2026-08-27T02:32:41Z
+SUP-0989,Industrial Partner 0989 Corp,Electronics,LatAm,supply0989@industrial-partner.com,7,72.6,93.9,active,2026-10-04T05:41:02Z
+SUP-0990,Industrial Partner 0990 Corp,Electronics,North America,supply0990@industrial-partner.com,2,75.1,78.8,active,2026-10-25T06:58:16Z
+SUP-0991,Industrial Partner 0991 Corp,Raw Metals,LatAm,supply0991@industrial-partner.com,13,99.1,95.3,probation,2026-08-08T20:19:18Z
+SUP-0992,Industrial Partner 0992 Corp,Consumables,Asia-Pacific,supply0992@industrial-partner.com,11,76.8,97.4,active,2026-11-09T20:56:33Z
+SUP-0993,Industrial Partner 0993 Corp,Consumables,Europe,supply0993@industrial-partner.com,19,82.8,91.6,active,2026-08-14T06:12:06Z
+SUP-0994,Industrial Partner 0994 Corp,Polymers,LatAm,supply0994@industrial-partner.com,2,99.5,75.9,active,2026-09-30T03:58:17Z
+SUP-0995,Industrial Partner 0995 Corp,Spare Parts,Asia-Pacific,supply0995@industrial-partner.com,14,83.2,89.0,probation,2026-09-18T21:08:56Z
+SUP-0996,Industrial Partner 0996 Corp,Spare Parts,North America,supply0996@industrial-partner.com,9,96.1,86.4,active,2026-10-30T18:50:45Z
+SUP-0997,Industrial Partner 0997 Corp,Spare Parts,Asia-Pacific,supply0997@industrial-partner.com,11,79.3,98.0,active,2026-09-28T20:34:39Z
+SUP-0998,Industrial Partner 0998 Corp,Raw Metals,Europe,supply0998@industrial-partner.com,9,98.6,88.5,active,2026-07-02T05:06:02Z
+SUP-0999,Industrial Partner 0999 Corp,Spare Parts,Europe,supply0999@industrial-partner.com,3,84.3,86.4,active,2026-08-24T22:52:03Z
+SUP-1000,Industrial Partner 1000 Corp,Raw Metals,Europe,supply1000@industrial-partner.com,17,90.5,86.6,active,2026-07-18T21:40:42Z

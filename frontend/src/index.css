@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 214 32% 95%;
+    --foreground: 222 47% 11%;
+    --card: 210 40% 98%;
+    --card-foreground: 222 47% 11%;
+    --popover: 210 40% 98%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 214 32% 91%;
+    --muted-foreground: 215 20% 42%;
+    --accent: 214 32% 88%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 222 47% 11%;
+    --info: 199 89% 48%;
+    --border: 214 28% 84%;
+    --input: 214 28% 84%;
+    --ring: 221 83% 53%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Exact Enterprise Manufacturing Palette */
+    --background: 215 63% 7%;       /* #07111F */
+    --foreground: 0 0% 100%;        /* #FFFFFF */
+    --card: 219 48% 13%;            /* #111C31 */
+    --card-foreground: 0 0% 100%;   /* #FFFFFF */
+    --popover: 219 48% 12%;         /* #0E1729 */
+    --popover-foreground: 0 0% 100%;
+    --primary: 221 83% 53%;         /* #2563EB */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 219 48% 11%;       /* #0E1729 */
+    --secondary-foreground: 213 27% 84%; /* #CBD5E1 */
+    --muted: 219 44% 15%;
+    --muted-foreground: 215 20% 65%; /* #94A3B8 */
+    --accent: 217 91% 60%;          /* #3B82F6 */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;       /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;         /* #22C55E */
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;          /* #F59E0B */
+    --warning-foreground: 215 63% 7%;
+    --info: 199 89% 60%;            /* #38BDF8 */
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 217 91% 60%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-background text-foreground font-sans overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .enterprise-card {
+    @apply relative overflow-hidden rounded-[16px] border border-black/10 dark:border-white/[0.08]
+      bg-gradient-to-br from-card via-card to-secondary/70
+      backdrop-blur-md shadow-[0_8px_30px_rgb(0,0,0,0.12)]
+      transition-all duration-300 ease-out
+      hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-[0_12px_36px_rgba(37,99,235,0.16)];
+  }
+
+  .enterprise-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.75), rgba(56, 189, 248, 0.75), transparent);
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+  }
+
+  .enterprise-card:hover::before {
+    opacity: 1;
+  }
+
+  .page-title {
+    @apply text-[28px] sm:text-[34px] font-bold tracking-tight leading-tight;
+  }
+
+  .section-title {
+    @apply text-[22px] font-semibold tracking-tight leading-snug;
+  }
+
+  .card-title-text {
+    @apply text-[18px] font-semibold tracking-tight leading-snug;
+  }
+
+  .label-text {
+    @apply text-[13px] font-medium text-muted-foreground;
+  }
+}
+
+/* Enterprise scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}

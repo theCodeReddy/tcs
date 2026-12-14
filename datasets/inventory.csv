@@ -1,0 +1,1001 @@
+inventory_id,sku,material_name,category,supplier_id,quantity,unit,min_threshold,reorder_point,unit_cost_usd,status,last_restocked_at
+INV-0001,SKU-0001,Industrial Material 0001,Raw Metals,SUP-0001,66.0,bars,78.1,125.0,107.91,low_stock,2026-12-09T21:20:43Z
+INV-0002,SKU-0002,Industrial Material 0002,Polymers,SUP-0002,101.3,kg,63.4,101.4,225.44,low_stock,2026-12-10T22:12:52Z
+INV-0003,SKU-0003,Industrial Material 0003,Electronics,SUP-0003,28.7,kits,60.4,96.6,33.48,critical,2026-12-04T18:19:33Z
+INV-0004,SKU-0004,Industrial Material 0004,Polymers,SUP-0004,226.2,bars,30.2,48.3,167.65,in_stock,2026-12-05T17:02:24Z
+INV-0005,SKU-0005,Industrial Material 0005,Polymers,SUP-0005,325.9,kits,117.3,187.7,174.34,in_stock,2026-12-04T23:45:32Z
+INV-0006,SKU-0006,Industrial Material 0006,Consumables,SUP-0006,553.8,units,83.2,133.1,33.2,in_stock,2026-11-29T19:18:08Z
+INV-0007,SKU-0007,Industrial Material 0007,Consumables,SUP-0007,96.4,bars,30.2,48.3,259.45,in_stock,2026-11-28T20:17:03Z
+INV-0008,SKU-0008,Industrial Material 0008,Polymers,SUP-0008,377.1,kits,78.8,126.1,49.4,in_stock,2026-12-12T16:07:23Z
+INV-0009,SKU-0009,Industrial Material 0009,Raw Metals,SUP-0009,182.8,units,40.5,64.8,191.91,in_stock,2026-11-17T02:11:13Z
+INV-0010,SKU-0010,Industrial Material 0010,Spare Parts,SUP-0010,244.4,kits,116.1,185.8,25.27,in_stock,2026-12-12T13:02:46Z
+INV-0011,SKU-0011,Industrial Material 0011,Spare Parts,SUP-0011,431.7,bars,102.5,164.0,83.47,in_stock,2026-11-16T21:13:25Z
+INV-0012,SKU-0012,Industrial Material 0012,Raw Metals,SUP-0012,114.5,units,45.0,72.0,217.66,in_stock,2026-12-11T15:21:21Z
+INV-0013,SKU-0013,Industrial Material 0013,Electronics,SUP-0013,138.3,kits,105.2,168.3,46.06,low_stock,2026-11-19T01:49:38Z
+INV-0014,SKU-0014,Industrial Material 0014,Raw Metals,SUP-0014,300.9,kits,73.4,117.4,51.95,in_stock,2026-11-17T03:01:33Z
+INV-0015,SKU-0015,Industrial Material 0015,Spare Parts,SUP-0015,405.4,bars,37.5,60.0,203.35,in_stock,2026-11-27T04:47:20Z
+INV-0016,SKU-0016,Industrial Material 0016,Raw Metals,SUP-0016,222.2,kits,116.9,187.0,79.96,in_stock,2026-11-25T20:07:38Z
+INV-0017,SKU-0017,Industrial Material 0017,Polymers,SUP-0017,286.4,kits,46.7,74.7,94.9,in_stock,2026-12-13T06:36:58Z
+INV-0018,SKU-0018,Industrial Material 0018,Consumables,SUP-0018,261.4,liters,95.2,152.3,9.85,in_stock,2026-12-03T01:44:33Z
+INV-0019,SKU-0019,Industrial Material 0019,Electronics,SUP-0019,113.7,bars,28.0,44.8,85.66,in_stock,2026-11-28T22:25:36Z
+INV-0020,SKU-0020,Industrial Material 0020,Spare Parts,SUP-0020,64.8,liters,27.6,44.2,236.62,in_stock,2026-12-12T03:03:53Z
+INV-0021,SKU-0021,Industrial Material 0021,Electronics,SUP-0021,256.9,bars,44.0,70.4,213.79,in_stock,2026-11-16T20:12:35Z
+INV-0022,SKU-0022,Industrial Material 0022,Electronics,SUP-0022,308.5,bars,86.7,138.7,221.67,in_stock,2026-12-10T05:46:24Z
+INV-0023,SKU-0023,Industrial Material 0023,Electronics,SUP-0023,171.0,units,60.6,97.0,219.68,in_stock,2026-12-02T12:05:55Z
+INV-0024,SKU-0024,Industrial Material 0024,Consumables,SUP-0024,399.0,liters,24.7,39.5,229.73,in_stock,2026-12-06T09:01:36Z
+INV-0025,SKU-0025,Industrial Material 0025,Raw Metals,SUP-0025,505.4,bars,112.9,180.6,154.7,in_stock,2026-12-12T08:58:35Z
+INV-0026,SKU-0026,Industrial Material 0026,Spare Parts,SUP-0026,61.0,bars,119.0,190.4,226.9,critical,2026-12-04T14:11:53Z
+INV-0027,SKU-0027,Industrial Material 0027,Raw Metals,SUP-0027,329.3,kits,107.8,172.5,125.73,in_stock,2026-11-28T20:25:23Z
+INV-0028,SKU-0028,Industrial Material 0028,Electronics,SUP-0028,575.5,liters,60.9,97.4,42.32,in_stock,2026-11-23T16:25:02Z
+INV-0029,SKU-0029,Industrial Material 0029,Electronics,SUP-0029,210.6,bars,119.6,191.4,253.73,in_stock,2026-12-02T03:16:13Z
+INV-0030,SKU-0030,Industrial Material 0030,Polymers,SUP-0030,378.0,units,76.1,121.8,64.37,in_stock,2026-12-12T15:11:09Z
+INV-0031,SKU-0031,Industrial Material 0031,Electronics,SUP-0031,219.4,bars,67.3,107.7,190.93,in_stock,2026-11-24T20:56:18Z
+INV-0032,SKU-0032,Industrial Material 0032,Raw Metals,SUP-0032,58.8,units,109.4,175.0,107.87,critical,2026-11-26T07:41:07Z
+INV-0033,SKU-0033,Industrial Material 0033,Electronics,SUP-0033,370.5,kg,115.1,184.2,315.55,in_stock,2026-11-30T21:16:55Z
+INV-0034,SKU-0034,Industrial Material 0034,Consumables,SUP-0034,582.5,liters,119.2,190.7,93.67,in_stock,2026-11-24T01:14:19Z
+INV-0035,SKU-0035,Industrial Material 0035,Consumables,SUP-0035,326.2,liters,26.2,41.9,36.51,in_stock,2026-11-15T14:20:00Z
+INV-0036,SKU-0036,Industrial Material 0036,Raw Metals,SUP-0036,465.5,units,68.6,109.8,181.3,in_stock,2026-12-11T05:21:22Z
+INV-0037,SKU-0037,Industrial Material 0037,Spare Parts,SUP-0037,246.1,liters,30.7,49.1,22.26,in_stock,2026-11-19T08:02:51Z
+INV-0038,SKU-0038,Industrial Material 0038,Spare Parts,SUP-0038,159.0,kits,69.0,110.4,166.05,in_stock,2026-12-08T21:27:04Z
+INV-0039,SKU-0039,Industrial Material 0039,Raw Metals,SUP-0039,356.0,bars,118.3,189.3,225.92,in_stock,2026-11-30T17:28:02Z
+INV-0040,SKU-0040,Industrial Material 0040,Polymers,SUP-0040,553.6,units,71.2,113.9,116.67,in_stock,2026-11-24T20:53:03Z
+INV-0041,SKU-0041,Industrial Material 0041,Electronics,SUP-0041,316.0,kits,67.2,107.5,284.57,in_stock,2026-12-11T02:53:47Z
+INV-0042,SKU-0042,Industrial Material 0042,Consumables,SUP-0042,48.6,bars,111.5,178.4,12.65,critical,2026-12-12T23:43:44Z
+INV-0043,SKU-0043,Industrial Material 0043,Consumables,SUP-0043,280.4,kg,69.2,110.7,101.69,in_stock,2026-12-09T00:45:30Z
+INV-0044,SKU-0044,Industrial Material 0044,Polymers,SUP-0044,388.1,units,106.7,170.7,67.73,in_stock,2026-11-26T15:29:03Z
+INV-0045,SKU-0045,Industrial Material 0045,Polymers,SUP-0045,144.4,bars,75.1,120.2,82.61,in_stock,2026-11-28T03:55:44Z
+INV-0046,SKU-0046,Industrial Material 0046,Polymers,SUP-0046,435.0,liters,94.7,151.5,277.35,in_stock,2026-11-16T19:31:20Z
+INV-0047,SKU-0047,Industrial Material 0047,Polymers,SUP-0047,85.7,bars,47.0,75.2,94.28,in_stock,2026-11-29T21:08:38Z
+INV-0048,SKU-0048,Industrial Material 0048,Raw Metals,SUP-0048,566.8,bars,54.6,87.4,224.2,in_stock,2026-11-26T22:28:09Z
+INV-0049,SKU-0049,Industrial Material 0049,Polymers,SUP-0049,104.8,units,110.9,177.4,112.96,low_stock,2026-12-05T11:04:32Z
+INV-0050,SKU-0050,Industrial Material 0050,Electronics,SUP-0050,494.1,bars,105.7,169.1,227.38,in_stock,2026-11-26T11:06:23Z
+INV-0051,SKU-0051,Industrial Material 0051,Raw Metals,SUP-0051,481.7,liters,86.9,139.0,308.68,in_stock,2026-11-27T23:59:41Z
+INV-0052,SKU-0052,Industrial Material 0052,Raw Metals,SUP-0052,533.4,units,79.7,127.5,18.62,in_stock,2026-11-20T18:54:49Z
+INV-0053,SKU-0053,Industrial Material 0053,Electronics,SUP-0053,515.6,liters,25.0,40.0,115.94,in_stock,2026-11-23T01:53:49Z
+INV-0054,SKU-0054,Industrial Material 0054,Polymers,SUP-0054,469.9,bars,100.9,161.4,166.78,in_stock,2026-12-09T20:04:20Z
+INV-0055,SKU-0055,Industrial Material 0055,Raw Metals,SUP-0055,538.5,kits,62.6,100.2,146.73,in_stock,2026-11-16T05:17:04Z
+INV-0056,SKU-0056,Industrial Material 0056,Polymers,SUP-0056,76.7,liters,76.4,122.2,239.09,low_stock,2026-11-19T03:13:04Z
+INV-0057,SKU-0057,Industrial Material 0057,Consumables,SUP-0057,199.6,kg,51.9,83.0,51.82,in_stock,2026-11-26T10:09:50Z
+INV-0058,SKU-0058,Industrial Material 0058,Electronics,SUP-0058,528.7,kg,89.9,143.8,261.71,in_stock,2026-11-23T21:51:13Z
+INV-0059,SKU-0059,Industrial Material 0059,Consumables,SUP-0059,170.9,kg,50.2,80.3,60.76,in_stock,2026-12-10T18:04:35Z
+INV-0060,SKU-0060,Industrial Material 0060,Polymers,SUP-0060,235.9,units,27.7,44.3,48.3,in_stock,2026-12-06T01:10:19Z
+INV-0061,SKU-0061,Industrial Material 0061,Electronics,SUP-0061,135.7,bars,86.8,138.9,62.38,low_stock,2026-11-15T13:06:44Z
+INV-0062,SKU-0062,Industrial Material 0062,Raw Metals,SUP-0062,464.7,units,101.5,162.4,147.87,in_stock,2026-12-05T20:07:58Z
+INV-0063,SKU-0063,Industrial Material 0063,Consumables,SUP-0063,452.1,kits,91.5,146.4,181.84,in_stock,2026-11-27T20:43:45Z
+INV-0064,SKU-0064,Industrial Material 0064,Consumables,SUP-0064,231.5,bars,48.2,77.1,258.48,in_stock,2026-11-18T04:01:37Z
+INV-0065,SKU-0065,Industrial Material 0065,Polymers,SUP-0065,143.8,liters,71.2,113.9,18.92,in_stock,2026-12-07T10:12:35Z
+INV-0066,SKU-0066,Industrial Material 0066,Polymers,SUP-0066,134.4,kits,106.1,169.8,216.88,low_stock,2026-11-15T00:45:43Z
+INV-0067,SKU-0067,Industrial Material 0067,Consumables,SUP-0067,225.2,kits,31.6,50.6,277.57,in_stock,2026-12-12T15:16:15Z
+INV-0068,SKU-0068,Industrial Material 0068,Polymers,SUP-0068,33.3,kg,116.5,186.4,44.98,critical,2026-11-20T18:16:23Z
+INV-0069,SKU-0069,Industrial Material 0069,Electronics,SUP-0069,55.6,kits,70.7,113.1,313.11,low_stock,2026-12-08T04:44:46Z
+INV-0070,SKU-0070,Industrial Material 0070,Consumables,SUP-0070,274.6,kg,77.8,124.5,200.29,in_stock,2026-12-06T16:54:08Z
+INV-0071,SKU-0071,Industrial Material 0071,Polymers,SUP-0071,226.0,liters,40.4,64.6,292.37,in_stock,2026-12-12T14:41:01Z
+INV-0072,SKU-0072,Industrial Material 0072,Electronics,SUP-0072,545.6,kg,38.0,60.8,255.92,in_stock,2026-12-02T09:56:37Z
+INV-0073,SKU-0073,Industrial Material 0073,Spare Parts,SUP-0073,555.5,units,43.6,69.8,269.87,in_stock,2026-12-04T09:44:42Z
+INV-0074,SKU-0074,Industrial Material 0074,Consumables,SUP-0074,217.7,liters,91.9,147.0,94.54,in_stock,2026-12-04T05:49:45Z
+INV-0075,SKU-0075,Industrial Material 0075,Polymers,SUP-0075,283.8,units,50.4,80.6,97.62,in_stock,2026-11-26T10:49:41Z
+INV-0076,SKU-0076,Industrial Material 0076,Raw Metals,SUP-0076,398.9,bars,34.3,54.9,261.71,in_stock,2026-12-03T07:13:49Z
+INV-0077,SKU-0077,Industrial Material 0077,Spare Parts,SUP-0077,109.7,units,63.8,102.1,256.8,in_stock,2026-12-02T15:32:54Z
+INV-0078,SKU-0078,Industrial Material 0078,Raw Metals,SUP-0078,121.2,liters,63.8,102.1,81.88,in_stock,2026-12-07T14:12:52Z
+INV-0079,SKU-0079,Industrial Material 0079,Raw Metals,SUP-0079,234.0,kg,57.0,91.2,197.24,in_stock,2026-12-09T15:38:04Z
+INV-0080,SKU-0080,Industrial Material 0080,Spare Parts,SUP-0080,596.0,units,61.5,98.4,113.68,in_stock,2026-11-21T09:24:34Z
+INV-0081,SKU-0081,Industrial Material 0081,Spare Parts,SUP-0081,467.2,bars,79.3,126.9,147.15,in_stock,2026-12-07T08:56:45Z
+INV-0082,SKU-0082,Industrial Material 0082,Consumables,SUP-0082,99.6,kits,36.1,57.8,210.96,in_stock,2026-12-03T07:21:09Z
+INV-0083,SKU-0083,Industrial Material 0083,Consumables,SUP-0083,55.3,kg,62.4,99.8,201.24,low_stock,2026-12-12T18:13:48Z
+INV-0084,SKU-0084,Industrial Material 0084,Spare Parts,SUP-0084,323.7,kg,111.9,179.0,107.59,in_stock,2026-11-25T10:39:07Z
+INV-0085,SKU-0085,Industrial Material 0085,Electronics,SUP-0085,347.1,bars,47.9,76.6,307.41,in_stock,2026-12-08T07:58:57Z
+INV-0086,SKU-0086,Industrial Material 0086,Electronics,SUP-0086,155.2,units,63.4,101.4,205.29,in_stock,2026-11-16T04:26:47Z
+INV-0087,SKU-0087,Industrial Material 0087,Electronics,SUP-0087,143.6,liters,101.9,163.0,120.53,low_stock,2026-11-26T18:13:13Z
+INV-0088,SKU-0088,Industrial Material 0088,Electronics,SUP-0088,120.0,liters,38.5,61.6,128.33,in_stock,2026-12-07T05:00:28Z
+INV-0089,SKU-0089,Industrial Material 0089,Polymers,SUP-0089,597.0,units,108.4,173.4,116.98,in_stock,2026-11-27T10:26:57Z
+INV-0090,SKU-0090,Industrial Material 0090,Polymers,SUP-0090,240.8,kits,80.9,129.4,288.26,in_stock,2026-12-07T18:13:01Z
+INV-0091,SKU-0091,Industrial Material 0091,Electronics,SUP-0091,527.6,units,24.3,38.9,245.3,in_stock,2026-11-19T02:39:57Z
+INV-0092,SKU-0092,Industrial Material 0092,Electronics,SUP-0092,381.9,units,36.6,58.6,88.69,in_stock,2026-12-09T02:31:54Z
+INV-0093,SKU-0093,Industrial Material 0093,Spare Parts,SUP-0093,296.7,kg,31.1,49.8,296.97,in_stock,2026-11-22T15:39:47Z
+INV-0094,SKU-0094,Industrial Material 0094,Electronics,SUP-0094,118.8,kits,71.8,114.9,85.86,in_stock,2026-12-11T13:25:27Z
+INV-0095,SKU-0095,Industrial Material 0095,Electronics,SUP-0095,437.5,kits,75.6,121.0,180.95,in_stock,2026-12-04T21:08:50Z
+INV-0096,SKU-0096,Industrial Material 0096,Electronics,SUP-0096,273.8,kits,88.7,141.9,143.16,in_stock,2026-11-27T12:34:18Z
+INV-0097,SKU-0097,Industrial Material 0097,Polymers,SUP-0097,287.3,liters,70.5,112.8,10.04,in_stock,2026-11-26T20:38:47Z
+INV-0098,SKU-0098,Industrial Material 0098,Polymers,SUP-0098,39.1,kg,55.0,88.0,245.18,low_stock,2026-11-17T06:53:14Z
+INV-0099,SKU-0099,Industrial Material 0099,Electronics,SUP-0099,393.7,units,111.3,178.1,60.23,in_stock,2026-12-10T03:28:37Z
+INV-0100,SKU-0100,Industrial Material 0100,Raw Metals,SUP-0100,133.9,units,52.7,84.3,83.4,in_stock,2026-11-22T04:05:43Z
+INV-0101,SKU-0101,Industrial Material 0101,Spare Parts,SUP-0101,46.1,units,57.0,91.2,64.05,low_stock,2026-11-18T23:38:48Z
+INV-0102,SKU-0102,Industrial Material 0102,Consumables,SUP-0102,293.3,kits,111.1,177.8,276.56,in_stock,2026-12-09T16:39:25Z
+INV-0103,SKU-0103,Industrial Material 0103,Consumables,SUP-0103,564.7,bars,112.8,180.5,60.88,in_stock,2026-12-09T08:30:40Z
+INV-0104,SKU-0104,Industrial Material 0104,Spare Parts,SUP-0104,74.4,units,97.2,155.5,179.41,low_stock,2026-11-23T20:03:10Z
+INV-0105,SKU-0105,Industrial Material 0105,Electronics,SUP-0105,34.5,bars,63.2,101.1,308.94,critical,2026-11-25T15:06:07Z
+INV-0106,SKU-0106,Industrial Material 0106,Consumables,SUP-0106,530.0,liters,100.4,160.6,294.54,in_stock,2026-11-17T16:30:05Z
+INV-0107,SKU-0107,Industrial Material 0107,Raw Metals,SUP-0107,571.8,units,20.5,32.8,104.97,in_stock,2026-11-21T17:33:18Z
+INV-0108,SKU-0108,Industrial Material 0108,Spare Parts,SUP-0108,266.5,bars,65.3,104.5,164.38,in_stock,2026-12-08T03:22:27Z
+INV-0109,SKU-0109,Industrial Material 0109,Raw Metals,SUP-0109,53.7,liters,80.8,129.3,256.18,low_stock,2026-12-06T03:36:28Z
+INV-0110,SKU-0110,Industrial Material 0110,Polymers,SUP-0110,400.4,kits,44.6,71.4,317.59,in_stock,2026-11-24T02:48:22Z
+INV-0111,SKU-0111,Industrial Material 0111,Raw Metals,SUP-0111,126.2,units,24.3,38.9,82.64,in_stock,2026-12-01T18:16:43Z
+INV-0112,SKU-0112,Industrial Material 0112,Polymers,SUP-0112,366.9,kg,64.3,102.9,278.96,in_stock,2026-12-08T20:19:34Z
+INV-0113,SKU-0113,Industrial Material 0113,Consumables,SUP-0113,555.8,kits,58.0,92.8,19.2,in_stock,2026-12-04T09:17:14Z
+INV-0114,SKU-0114,Industrial Material 0114,Spare Parts,SUP-0114,326.2,kits,94.5,151.2,230.42,in_stock,2026-12-01T01:25:50Z
+INV-0115,SKU-0115,Industrial Material 0115,Raw Metals,SUP-0115,440.9,kg,108.2,173.1,119.1,in_stock,2026-12-13T07:37:25Z
+INV-0116,SKU-0116,Industrial Material 0116,Spare Parts,SUP-0116,159.9,units,97.2,155.5,201.43,in_stock,2026-11-25T15:28:02Z
+INV-0117,SKU-0117,Industrial Material 0117,Electronics,SUP-0117,230.5,kg,37.1,59.4,227.46,in_stock,2026-12-02T01:11:40Z
+INV-0118,SKU-0118,Industrial Material 0118,Raw Metals,SUP-0118,363.6,kits,113.0,180.8,51.84,in_stock,2026-12-11T15:31:15Z
+INV-0119,SKU-0119,Industrial Material 0119,Raw Metals,SUP-0119,478.6,kits,55.1,88.2,87.79,in_stock,2026-11-22T09:01:31Z
+INV-0120,SKU-0120,Industrial Material 0120,Polymers,SUP-0120,185.4,kg,56.3,90.1,35.24,in_stock,2026-11-16T08:28:12Z
+INV-0121,SKU-0121,Industrial Material 0121,Consumables,SUP-0121,86.6,kits,51.5,82.4,12.74,in_stock,2026-12-09T20:12:19Z
+INV-0122,SKU-0122,Industrial Material 0122,Electronics,SUP-0122,19.5,kg,34.8,55.7,215.9,critical,2026-11-30T00:34:17Z
+INV-0123,SKU-0123,Industrial Material 0123,Raw Metals,SUP-0123,163.4,units,95.6,153.0,124.51,in_stock,2026-11-20T13:27:14Z
+INV-0124,SKU-0124,Industrial Material 0124,Polymers,SUP-0124,566.4,kg,37.2,59.5,99.92,in_stock,2026-12-07T09:26:04Z
+INV-0125,SKU-0125,Industrial Material 0125,Consumables,SUP-0125,500.0,liters,53.9,86.2,146.01,in_stock,2026-12-08T23:33:22Z
+INV-0126,SKU-0126,Industrial Material 0126,Spare Parts,SUP-0126,9.5,bars,59.4,95.0,207.66,critical,2026-11-17T00:41:26Z
+INV-0127,SKU-0127,Industrial Material 0127,Consumables,SUP-0127,378.9,kits,40.7,65.1,107.63,in_stock,2026-11-23T01:43:49Z
+INV-0128,SKU-0128,Industrial Material 0128,Spare Parts,SUP-0128,42.8,bars,111.6,178.6,103.99,critical,2026-12-04T18:21:14Z
+INV-0129,SKU-0129,Industrial Material 0129,Consumables,SUP-0129,297.3,kg,118.1,189.0,297.72,in_stock,2026-11-28T12:23:41Z
+INV-0130,SKU-0130,Industrial Material 0130,Spare Parts,SUP-0130,216.9,liters,96.2,153.9,215.2,in_stock,2026-11-23T07:11:31Z
+INV-0131,SKU-0131,Industrial Material 0131,Polymers,SUP-0131,263.6,units,59.6,95.4,114.35,in_stock,2026-12-07T01:36:25Z
+INV-0132,SKU-0132,Industrial Material 0132,Raw Metals,SUP-0132,297.7,kg,81.9,131.0,94.95,in_stock,2026-11-27T05:12:12Z
+INV-0133,SKU-0133,Industrial Material 0133,Electronics,SUP-0133,182.6,units,22.5,36.0,290.59,in_stock,2026-12-01T02:43:34Z
+INV-0134,SKU-0134,Industrial Material 0134,Spare Parts,SUP-0134,173.3,units,107.9,172.6,56.52,in_stock,2026-11-27T07:13:31Z
+INV-0135,SKU-0135,Industrial Material 0135,Consumables,SUP-0135,412.9,units,22.7,36.3,175.86,in_stock,2026-11-24T09:43:42Z
+INV-0136,SKU-0136,Industrial Material 0136,Electronics,SUP-0136,288.0,kg,47.2,75.5,161.34,in_stock,2026-12-10T02:16:11Z
+INV-0137,SKU-0137,Industrial Material 0137,Electronics,SUP-0137,53.6,kits,60.9,97.4,313.64,low_stock,2026-12-11T23:21:34Z
+INV-0138,SKU-0138,Industrial Material 0138,Polymers,SUP-0138,110.2,kg,24.7,39.5,18.54,in_stock,2026-11-23T13:37:24Z
+INV-0139,SKU-0139,Industrial Material 0139,Spare Parts,SUP-0139,532.3,kits,119.8,191.7,38.42,in_stock,2026-11-28T00:10:44Z
+INV-0140,SKU-0140,Industrial Material 0140,Electronics,SUP-0140,46.0,units,67.0,107.2,47.09,low_stock,2026-12-11T01:21:21Z
+INV-0141,SKU-0141,Industrial Material 0141,Electronics,SUP-0141,305.9,kits,55.1,88.2,149.89,in_stock,2026-11-24T02:28:07Z
+INV-0142,SKU-0142,Industrial Material 0142,Consumables,SUP-0142,116.0,liters,24.1,38.6,292.67,in_stock,2026-12-13T07:10:39Z
+INV-0143,SKU-0143,Industrial Material 0143,Electronics,SUP-0143,381.3,units,90.8,145.3,234.42,in_stock,2026-11-24T07:57:31Z
+INV-0144,SKU-0144,Industrial Material 0144,Electronics,SUP-0144,445.1,bars,72.5,116.0,277.48,in_stock,2026-12-09T09:53:54Z
+INV-0145,SKU-0145,Industrial Material 0145,Polymers,SUP-0145,545.7,kits,99.6,159.4,158.78,in_stock,2026-12-12T13:05:07Z
+INV-0146,SKU-0146,Industrial Material 0146,Electronics,SUP-0146,343.7,kits,67.4,107.8,288.73,in_stock,2026-11-25T03:00:23Z
+INV-0147,SKU-0147,Industrial Material 0147,Polymers,SUP-0147,122.5,kg,102.2,163.5,68.99,low_stock,2026-11-18T22:33:55Z
+INV-0148,SKU-0148,Industrial Material 0148,Polymers,SUP-0148,38.6,liters,115.0,184.0,21.96,critical,2026-11-16T01:18:23Z
+INV-0149,SKU-0149,Industrial Material 0149,Raw Metals,SUP-0149,169.0,units,26.9,43.0,85.25,in_stock,2026-11-23T16:10:58Z
+INV-0150,SKU-0150,Industrial Material 0150,Spare Parts,SUP-0150,35.6,kits,78.2,125.1,214.52,critical,2026-11-24T10:29:42Z
+INV-0151,SKU-0151,Industrial Material 0151,Spare Parts,SUP-0151,374.5,kits,43.7,69.9,146.69,in_stock,2026-11-30T21:48:44Z
+INV-0152,SKU-0152,Industrial Material 0152,Spare Parts,SUP-0152,412.4,liters,88.7,141.9,308.57,in_stock,2026-12-05T09:58:15Z
+INV-0153,SKU-0153,Industrial Material 0153,Electronics,SUP-0153,256.1,kg,44.7,71.5,139.6,in_stock,2026-11-28T15:27:28Z
+INV-0154,SKU-0154,Industrial Material 0154,Raw Metals,SUP-0154,495.1,kits,64.7,103.5,161.24,in_stock,2026-11-23T20:40:18Z
+INV-0155,SKU-0155,Industrial Material 0155,Spare Parts,SUP-0155,558.6,units,69.9,111.8,229.92,in_stock,2026-12-01T22:42:57Z
+INV-0156,SKU-0156,Industrial Material 0156,Consumables,SUP-0156,226.2,kg,119.1,190.6,121.02,in_stock,2026-11-24T19:58:37Z
+INV-0157,SKU-0157,Industrial Material 0157,Spare Parts,SUP-0157,535.9,bars,78.9,126.2,184.75,in_stock,2026-11-25T00:41:59Z
+INV-0158,SKU-0158,Industrial Material 0158,Spare Parts,SUP-0158,271.4,liters,47.4,75.8,192.6,in_stock,2026-11-17T04:52:38Z
+INV-0159,SKU-0159,Industrial Material 0159,Polymers,SUP-0159,197.2,kg,82.2,131.5,80.27,in_stock,2026-11-29T16:47:53Z
+INV-0160,SKU-0160,Industrial Material 0160,Consumables,SUP-0160,459.4,units,65.7,105.1,264.53,in_stock,2026-12-03T03:50:01Z
+INV-0161,SKU-0161,Industrial Material 0161,Electronics,SUP-0161,427.2,liters,60.9,97.4,216.46,in_stock,2026-11-29T23:02:55Z
+INV-0162,SKU-0162,Industrial Material 0162,Electronics,SUP-0162,152.6,bars,83.8,134.1,236.88,in_stock,2026-11-18T02:43:03Z
+INV-0163,SKU-0163,Industrial Material 0163,Spare Parts,SUP-0163,188.5,liters,39.0,62.4,284.22,in_stock,2026-11-16T05:58:43Z
+INV-0164,SKU-0164,Industrial Material 0164,Polymers,SUP-0164,503.4,units,106.3,170.1,101.56,in_stock,2026-11-18T01:49:03Z
+INV-0165,SKU-0165,Industrial Material 0165,Electronics,SUP-0165,579.9,bars,98.4,157.4,194.76,in_stock,2026-12-01T14:58:05Z
+INV-0166,SKU-0166,Industrial Material 0166,Consumables,SUP-0166,573.2,liters,66.3,106.1,311.19,in_stock,2026-12-13T02:04:45Z
+INV-0167,SKU-0167,Industrial Material 0167,Consumables,SUP-0167,265.5,kg,35.5,56.8,137.21,in_stock,2026-12-12T12:33:23Z
+INV-0168,SKU-0168,Industrial Material 0168,Electronics,SUP-0168,213.9,kg,86.7,138.7,118.29,in_stock,2026-12-08T19:22:14Z
+INV-0169,SKU-0169,Industrial Material 0169,Electronics,SUP-0169,587.9,kits,63.3,101.3,142.61,in_stock,2026-12-12T02:29:06Z
+INV-0170,SKU-0170,Industrial Material 0170,Consumables,SUP-0170,192.9,kits,92.2,147.5,52.94,in_stock,2026-11-14T12:30:18Z
+INV-0171,SKU-0171,Industrial Material 0171,Polymers,SUP-0171,238.5,liters,113.8,182.1,282.82,in_stock,2026-11-20T18:38:38Z
+INV-0172,SKU-0172,Industrial Material 0172,Spare Parts,SUP-0172,351.8,bars,86.2,137.9,217.76,in_stock,2026-12-10T07:39:39Z
+INV-0173,SKU-0173,Industrial Material 0173,Raw Metals,SUP-0173,195.2,liters,42.1,67.4,294.24,in_stock,2026-11-25T09:26:00Z
+INV-0174,SKU-0174,Industrial Material 0174,Raw Metals,SUP-0174,226.4,liters,62.0,99.2,246.46,in_stock,2026-12-07T14:33:23Z
+INV-0175,SKU-0175,Industrial Material 0175,Spare Parts,SUP-0175,529.7,units,80.5,128.8,154.96,in_stock,2026-12-04T03:47:41Z
+INV-0176,SKU-0176,Industrial Material 0176,Electronics,SUP-0176,477.4,bars,39.7,63.5,21.84,in_stock,2026-12-10T16:01:49Z
+INV-0177,SKU-0177,Industrial Material 0177,Raw Metals,SUP-0177,513.7,kg,78.7,125.9,223.18,in_stock,2026-11-26T14:18:30Z
+INV-0178,SKU-0178,Industrial Material 0178,Polymers,SUP-0178,574.2,kits,48.3,77.3,89.43,in_stock,2026-12-05T14:22:06Z
+INV-0179,SKU-0179,Industrial Material 0179,Raw Metals,SUP-0179,81.4,kg,45.2,72.3,12.95,in_stock,2026-12-11T20:26:17Z
+INV-0180,SKU-0180,Industrial Material 0180,Spare Parts,SUP-0180,48.7,bars,20.8,33.3,258.17,in_stock,2026-12-03T20:29:18Z
+INV-0181,SKU-0181,Industrial Material 0181,Consumables,SUP-0181,437.2,units,28.5,45.6,41.44,in_stock,2026-12-06T11:10:37Z
+INV-0182,SKU-0182,Industrial Material 0182,Polymers,SUP-0182,409.3,kits,26.2,41.9,159.38,in_stock,2026-12-12T23:58:37Z
+INV-0183,SKU-0183,Industrial Material 0183,Spare Parts,SUP-0183,92.2,kits,106.1,169.8,27.84,low_stock,2026-12-12T08:41:12Z
+INV-0184,SKU-0184,Industrial Material 0184,Raw Metals,SUP-0184,466.5,bars,66.0,105.6,270.07,in_stock,2026-11-15T22:54:39Z
+INV-0185,SKU-0185,Industrial Material 0185,Spare Parts,SUP-0185,197.9,kg,48.1,77.0,42.55,in_stock,2026-11-22T16:14:15Z
+INV-0186,SKU-0186,Industrial Material 0186,Spare Parts,SUP-0186,30.1,units,46.3,74.1,140.56,low_stock,2026-11-22T17:02:30Z
+INV-0187,SKU-0187,Industrial Material 0187,Spare Parts,SUP-0187,52.3,kg,27.1,43.4,289.48,in_stock,2026-12-12T19:24:29Z
+INV-0188,SKU-0188,Industrial Material 0188,Raw Metals,SUP-0188,443.5,units,79.0,126.4,294.85,in_stock,2026-11-29T18:07:43Z
+INV-0189,SKU-0189,Industrial Material 0189,Consumables,SUP-0189,121.7,units,117.6,188.2,278.88,low_stock,2026-11-29T05:03:32Z
+INV-0190,SKU-0190,Industrial Material 0190,Spare Parts,SUP-0190,337.7,kits,21.7,34.7,139.61,in_stock,2026-12-10T01:48:22Z
+INV-0191,SKU-0191,Industrial Material 0191,Spare Parts,SUP-0191,15.8,liters,22.0,35.2,270.91,low_stock,2026-12-01T00:17:15Z
+INV-0192,SKU-0192,Industrial Material 0192,Electronics,SUP-0192,499.3,liters,53.1,85.0,191.52,in_stock,2026-11-20T02:30:26Z
+INV-0193,SKU-0193,Industrial Material 0193,Spare Parts,SUP-0193,476.2,units,37.1,59.4,174.02,in_stock,2026-11-29T12:17:32Z
+INV-0194,SKU-0194,Industrial Material 0194,Spare Parts,SUP-0194,241.1,bars,53.5,85.6,305.99,in_stock,2026-11-24T20:38:42Z
+INV-0195,SKU-0195,Industrial Material 0195,Consumables,SUP-0195,251.9,kits,111.9,179.0,146.8,in_stock,2026-12-11T04:04:49Z
+INV-0196,SKU-0196,Industrial Material 0196,Polymers,SUP-0196,440.8,kits,110.7,177.1,310.98,in_stock,2026-11-25T22:04:03Z
+INV-0197,SKU-0197,Industrial Material 0197,Consumables,SUP-0197,506.3,bars,89.0,142.4,90.34,in_stock,2026-12-05T11:57:28Z
+INV-0198,SKU-0198,Industrial Material 0198,Raw Metals,SUP-0198,238.1,kits,116.8,186.9,196.92,in_stock,2026-12-11T12:54:08Z
+INV-0199,SKU-0199,Industrial Material 0199,Spare Parts,SUP-0199,60.9,units,77.6,124.2,312.74,low_stock,2026-12-03T22:09:42Z
+INV-0200,SKU-0200,Industrial Material 0200,Spare Parts,SUP-0200,300.4,liters,81.5,130.4,140.73,in_stock,2026-12-12T13:50:23Z
+INV-0201,SKU-0201,Industrial Material 0201,Spare Parts,SUP-0201,32.5,liters,71.9,115.0,243.74,critical,2026-11-30T23:41:06Z
+INV-0202,SKU-0202,Industrial Material 0202,Consumables,SUP-0202,259.2,kg,49.5,79.2,306.0,in_stock,2026-11-30T21:13:11Z
+INV-0203,SKU-0203,Industrial Material 0203,Electronics,SUP-0203,313.3,kits,74.1,118.6,210.49,in_stock,2026-11-20T23:16:29Z
+INV-0204,SKU-0204,Industrial Material 0204,Electronics,SUP-0204,4.6,kg,32.3,51.7,305.65,critical,2026-11-24T10:40:16Z
+INV-0205,SKU-0205,Industrial Material 0205,Raw Metals,SUP-0205,425.6,bars,37.3,59.7,26.5,in_stock,2026-12-09T17:45:43Z
+INV-0206,SKU-0206,Industrial Material 0206,Electronics,SUP-0206,364.6,kg,26.9,43.0,235.98,in_stock,2026-12-01T16:33:27Z
+INV-0207,SKU-0207,Industrial Material 0207,Electronics,SUP-0207,530.8,bars,70.6,113.0,50.33,in_stock,2026-11-24T01:54:17Z
+INV-0208,SKU-0208,Industrial Material 0208,Electronics,SUP-0208,144.3,units,84.2,134.7,43.62,in_stock,2026-12-11T09:25:05Z
+INV-0209,SKU-0209,Industrial Material 0209,Consumables,SUP-0209,426.8,units,72.2,115.5,315.45,in_stock,2026-11-27T22:15:36Z
+INV-0210,SKU-0210,Industrial Material 0210,Polymers,SUP-0210,491.1,liters,116.6,186.6,101.38,in_stock,2026-11-22T12:47:57Z
+INV-0211,SKU-0211,Industrial Material 0211,Polymers,SUP-0211,222.9,units,56.4,90.2,15.48,in_stock,2026-12-09T14:24:50Z
+INV-0212,SKU-0212,Industrial Material 0212,Raw Metals,SUP-0212,200.3,liters,23.6,37.8,235.06,in_stock,2026-11-22T22:45:13Z
+INV-0213,SKU-0213,Industrial Material 0213,Consumables,SUP-0213,176.3,kg,36.2,57.9,171.52,in_stock,2026-12-07T10:54:18Z
+INV-0214,SKU-0214,Industrial Material 0214,Raw Metals,SUP-0214,546.6,liters,91.3,146.1,45.48,in_stock,2026-12-01T02:58:48Z
+INV-0215,SKU-0215,Industrial Material 0215,Spare Parts,SUP-0215,432.7,units,64.3,102.9,275.81,in_stock,2026-12-02T21:17:26Z
+INV-0216,SKU-0216,Industrial Material 0216,Spare Parts,SUP-0216,105.4,bars,101.7,162.7,226.41,low_stock,2026-11-26T07:59:25Z
+INV-0217,SKU-0217,Industrial Material 0217,Consumables,SUP-0217,272.0,kits,66.3,106.1,231.97,in_stock,2026-11-29T01:04:44Z
+INV-0218,SKU-0218,Industrial Material 0218,Polymers,SUP-0218,485.5,kits,104.9,167.8,88.39,in_stock,2026-12-06T17:30:51Z
+INV-0219,SKU-0219,Industrial Material 0219,Electronics,SUP-0219,476.7,liters,100.6,161.0,31.69,in_stock,2026-11-28T21:50:05Z
+INV-0220,SKU-0220,Industrial Material 0220,Consumables,SUP-0220,195.6,bars,82.5,132.0,61.73,in_stock,2026-11-25T01:08:00Z
+INV-0221,SKU-0221,Industrial Material 0221,Spare Parts,SUP-0221,488.3,kits,53.9,86.2,196.48,in_stock,2026-12-07T12:38:00Z
+INV-0222,SKU-0222,Industrial Material 0222,Consumables,SUP-0222,187.9,kg,60.8,97.3,50.29,in_stock,2026-11-29T19:58:25Z
+INV-0223,SKU-0223,Industrial Material 0223,Consumables,SUP-0223,114.0,kg,57.3,91.7,284.43,in_stock,2026-12-03T18:31:04Z
+INV-0224,SKU-0224,Industrial Material 0224,Polymers,SUP-0224,293.7,liters,119.1,190.6,170.17,in_stock,2026-12-12T16:30:04Z
+INV-0225,SKU-0225,Industrial Material 0225,Raw Metals,SUP-0225,424.6,liters,31.9,51.0,127.63,in_stock,2026-11-24T06:44:28Z
+INV-0226,SKU-0226,Industrial Material 0226,Polymers,SUP-0226,390.0,kits,44.2,70.7,245.83,in_stock,2026-12-06T13:14:50Z
+INV-0227,SKU-0227,Industrial Material 0227,Polymers,SUP-0227,51.4,bars,20.5,32.8,239.85,in_stock,2026-11-23T21:58:49Z
+INV-0228,SKU-0228,Industrial Material 0228,Polymers,SUP-0228,467.7,kits,86.8,138.9,241.01,in_stock,2026-11-17T18:49:14Z
+INV-0229,SKU-0229,Industrial Material 0229,Spare Parts,SUP-0229,5.0,bars,39.4,63.0,242.0,critical,2026-12-07T01:35:03Z
+INV-0230,SKU-0230,Industrial Material 0230,Electronics,SUP-0230,299.0,kits,107.6,172.2,256.81,in_stock,2026-11-14T18:46:20Z
+INV-0231,SKU-0231,Industrial Material 0231,Consumables,SUP-0231,73.7,bars,41.8,66.9,288.1,in_stock,2026-11-19T19:33:46Z
+INV-0232,SKU-0232,Industrial Material 0232,Consumables,SUP-0232,516.0,kits,59.4,95.0,99.28,in_stock,2026-12-01T01:00:05Z
+INV-0233,SKU-0233,Industrial Material 0233,Electronics,SUP-0233,348.8,units,81.5,130.4,63.74,in_stock,2026-12-10T05:53:58Z
+INV-0234,SKU-0234,Industrial Material 0234,Electronics,SUP-0234,23.9,bars,35.5,56.8,190.87,low_stock,2026-11-28T15:46:01Z
+INV-0235,SKU-0235,Industrial Material 0235,Electronics,SUP-0235,327.4,units,32.8,52.5,47.1,in_stock,2026-11-28T10:29:57Z
+INV-0236,SKU-0236,Industrial Material 0236,Consumables,SUP-0236,93.7,bars,42.7,68.3,78.5,in_stock,2026-12-01T04:28:46Z
+INV-0237,SKU-0237,Industrial Material 0237,Consumables,SUP-0237,268.0,liters,73.1,117.0,64.91,in_stock,2026-11-25T03:43:47Z
+INV-0238,SKU-0238,Industrial Material 0238,Polymers,SUP-0238,506.9,kg,25.9,41.4,253.44,in_stock,2026-12-07T08:35:30Z
+INV-0239,SKU-0239,Industrial Material 0239,Electronics,SUP-0239,162.0,liters,116.1,185.8,308.14,low_stock,2026-11-18T14:03:29Z
+INV-0240,SKU-0240,Industrial Material 0240,Spare Parts,SUP-0240,565.4,units,69.6,111.4,168.44,in_stock,2026-11-29T20:06:43Z
+INV-0241,SKU-0241,Industrial Material 0241,Consumables,SUP-0241,260.5,units,83.8,134.1,314.4,in_stock,2026-11-21T07:51:09Z
+INV-0242,SKU-0242,Industrial Material 0242,Polymers,SUP-0242,44.4,units,92.4,147.8,229.88,critical,2026-11-19T11:10:38Z
+INV-0243,SKU-0243,Industrial Material 0243,Electronics,SUP-0243,249.5,kg,35.7,57.1,238.65,in_stock,2026-12-04T17:51:48Z
+INV-0244,SKU-0244,Industrial Material 0244,Spare Parts,SUP-0244,450.4,kits,29.7,47.5,107.56,in_stock,2026-12-01T04:40:51Z
+INV-0245,SKU-0245,Industrial Material 0245,Consumables,SUP-0245,76.5,liters,34.4,55.0,78.42,in_stock,2026-11-24T19:58:02Z
+INV-0246,SKU-0246,Industrial Material 0246,Consumables,SUP-0246,600.0,kits,48.8,78.1,102.03,in_stock,2026-12-05T07:47:46Z
+INV-0247,SKU-0247,Industrial Material 0247,Spare Parts,SUP-0247,221.9,kits,88.7,141.9,164.98,in_stock,2026-12-08T20:34:43Z
+INV-0248,SKU-0248,Industrial Material 0248,Polymers,SUP-0248,483.7,units,26.9,43.0,303.23,in_stock,2026-11-25T04:49:27Z
+INV-0249,SKU-0249,Industrial Material 0249,Raw Metals,SUP-0249,116.6,liters,20.8,33.3,287.66,in_stock,2026-12-01T22:42:12Z
+INV-0250,SKU-0250,Industrial Material 0250,Spare Parts,SUP-0250,404.7,units,46.9,75.0,294.58,in_stock,2026-11-22T06:45:19Z
+INV-0251,SKU-0251,Industrial Material 0251,Spare Parts,SUP-0251,321.0,units,100.7,161.1,291.88,in_stock,2026-11-29T06:25:26Z
+INV-0252,SKU-0252,Industrial Material 0252,Raw Metals,SUP-0252,351.2,units,64.5,103.2,234.6,in_stock,2026-11-29T14:16:21Z
+INV-0253,SKU-0253,Industrial Material 0253,Electronics,SUP-0253,103.1,liters,112.0,179.2,43.6,low_stock,2026-11-29T15:49:56Z
+INV-0254,SKU-0254,Industrial Material 0254,Raw Metals,SUP-0254,313.5,kg,84.6,135.4,307.4,in_stock,2026-12-04T02:07:07Z
+INV-0255,SKU-0255,Industrial Material 0255,Polymers,SUP-0255,478.4,liters,49.5,79.2,303.93,in_stock,2026-12-04T10:29:00Z
+INV-0256,SKU-0256,Industrial Material 0256,Polymers,SUP-0256,389.0,bars,54.9,87.8,251.15,in_stock,2026-11-21T16:40:58Z
+INV-0257,SKU-0257,Industrial Material 0257,Raw Metals,SUP-0257,514.4,bars,111.6,178.6,172.51,in_stock,2026-11-27T20:29:54Z
+INV-0258,SKU-0258,Industrial Material 0258,Polymers,SUP-0258,598.7,units,29.8,47.7,318.19,in_stock,2026-12-03T04:52:20Z
+INV-0259,SKU-0259,Industrial Material 0259,Spare Parts,SUP-0259,524.9,kits,36.8,58.9,284.65,in_stock,2026-12-02T22:29:14Z
+INV-0260,SKU-0260,Industrial Material 0260,Raw Metals,SUP-0260,565.1,units,49.3,78.9,98.69,in_stock,2026-11-26T13:48:03Z
+INV-0261,SKU-0261,Industrial Material 0261,Electronics,SUP-0261,112.2,liters,110.3,176.5,285.36,low_stock,2026-12-01T12:29:46Z
+INV-0262,SKU-0262,Industrial Material 0262,Spare Parts,SUP-0262,132.4,kg,87.0,139.2,66.74,low_stock,2026-12-08T12:26:00Z
+INV-0263,SKU-0263,Industrial Material 0263,Polymers,SUP-0263,83.0,liters,89.1,142.6,148.82,low_stock,2026-11-28T20:39:45Z
+INV-0264,SKU-0264,Industrial Material 0264,Electronics,SUP-0264,524.3,liters,117.2,187.5,52.09,in_stock,2026-12-12T23:01:10Z
+INV-0265,SKU-0265,Industrial Material 0265,Consumables,SUP-0265,47.1,liters,48.7,77.9,73.99,low_stock,2026-11-28T12:02:52Z
+INV-0266,SKU-0266,Industrial Material 0266,Electronics,SUP-0266,301.0,units,46.9,75.0,291.5,in_stock,2026-12-09T06:29:39Z
+INV-0267,SKU-0267,Industrial Material 0267,Consumables,SUP-0267,514.9,units,25.2,40.3,170.74,in_stock,2026-11-17T10:01:56Z
+INV-0268,SKU-0268,Industrial Material 0268,Spare Parts,SUP-0268,489.6,kg,94.2,150.7,195.95,in_stock,2026-12-10T14:27:29Z
+INV-0269,SKU-0269,Industrial Material 0269,Polymers,SUP-0269,598.8,kits,53.3,85.3,68.06,in_stock,2026-11-15T04:58:55Z
+INV-0270,SKU-0270,Industrial Material 0270,Spare Parts,SUP-0270,337.5,units,55.4,88.6,105.43,in_stock,2026-11-25T13:08:42Z
+INV-0271,SKU-0271,Industrial Material 0271,Raw Metals,SUP-0271,92.2,bars,66.5,106.4,307.76,low_stock,2026-11-19T18:06:37Z
+INV-0272,SKU-0272,Industrial Material 0272,Electronics,SUP-0272,438.6,liters,60.8,97.3,71.25,in_stock,2026-11-20T20:24:23Z
+INV-0273,SKU-0273,Industrial Material 0273,Consumables,SUP-0273,498.1,kg,33.9,54.2,257.52,in_stock,2026-11-15T03:38:26Z
+INV-0274,SKU-0274,Industrial Material 0274,Consumables,SUP-0274,308.9,units,36.6,58.6,10.72,in_stock,2026-11-29T12:37:52Z
+INV-0275,SKU-0275,Industrial Material 0275,Spare Parts,SUP-0275,245.9,kits,109.5,175.2,219.72,in_stock,2026-11-20T01:18:40Z
+INV-0276,SKU-0276,Industrial Material 0276,Electronics,SUP-0276,355.8,units,47.3,75.7,95.17,in_stock,2026-12-07T17:51:07Z
+INV-0277,SKU-0277,Industrial Material 0277,Consumables,SUP-0277,427.5,bars,75.8,121.3,57.94,in_stock,2026-12-09T14:33:25Z
+INV-0278,SKU-0278,Industrial Material 0278,Spare Parts,SUP-0278,70.6,kits,109.6,175.4,212.4,low_stock,2026-11-15T12:13:59Z
+INV-0279,SKU-0279,Industrial Material 0279,Electronics,SUP-0279,142.6,units,28.8,46.1,17.02,in_stock,2026-11-15T01:23:40Z
+INV-0280,SKU-0280,Industrial Material 0280,Consumables,SUP-0280,502.8,bars,74.6,119.4,11.93,in_stock,2026-11-21T22:02:44Z
+INV-0281,SKU-0281,Industrial Material 0281,Consumables,SUP-0281,439.0,bars,21.7,34.7,294.65,in_stock,2026-11-22T17:25:39Z
+INV-0282,SKU-0282,Industrial Material 0282,Raw Metals,SUP-0282,260.3,liters,21.9,35.0,87.09,in_stock,2026-12-09T01:47:55Z
+INV-0283,SKU-0283,Industrial Material 0283,Electronics,SUP-0283,549.5,kits,72.2,115.5,272.45,in_stock,2026-11-30T19:53:54Z
+INV-0284,SKU-0284,Industrial Material 0284,Raw Metals,SUP-0284,77.8,kits,37.8,60.5,33.21,in_stock,2026-12-02T01:10:49Z
+INV-0285,SKU-0285,Industrial Material 0285,Consumables,SUP-0285,498.2,kg,73.2,117.1,17.38,in_stock,2026-11-29T19:40:12Z
+INV-0286,SKU-0286,Industrial Material 0286,Electronics,SUP-0286,155.4,bars,104.8,167.7,169.44,low_stock,2026-12-01T18:36:46Z
+INV-0287,SKU-0287,Industrial Material 0287,Consumables,SUP-0287,465.0,liters,100.6,161.0,226.58,in_stock,2026-11-30T10:07:24Z
+INV-0288,SKU-0288,Industrial Material 0288,Polymers,SUP-0288,362.0,liters,103.6,165.8,59.03,in_stock,2026-11-16T12:12:17Z
+INV-0289,SKU-0289,Industrial Material 0289,Polymers,SUP-0289,284.8,kg,117.3,187.7,119.65,in_stock,2026-11-14T22:05:47Z
+INV-0290,SKU-0290,Industrial Material 0290,Electronics,SUP-0290,82.0,units,89.2,142.7,196.14,low_stock,2026-11-16T17:36:48Z
+INV-0291,SKU-0291,Industrial Material 0291,Raw Metals,SUP-0291,367.2,bars,112.3,179.7,98.77,in_stock,2026-12-03T22:48:39Z
+INV-0292,SKU-0292,Industrial Material 0292,Consumables,SUP-0292,231.7,kg,92.1,147.4,94.36,in_stock,2026-12-05T05:41:41Z
+INV-0293,SKU-0293,Industrial Material 0293,Electronics,SUP-0293,587.7,bars,99.9,159.8,196.67,in_stock,2026-11-15T12:07:17Z
+INV-0294,SKU-0294,Industrial Material 0294,Spare Parts,SUP-0294,575.9,kits,34.5,55.2,52.27,in_stock,2026-11-14T11:24:40Z
+INV-0295,SKU-0295,Industrial Material 0295,Spare Parts,SUP-0295,416.4,kg,75.1,120.2,170.43,in_stock,2026-11-25T10:07:10Z
+INV-0296,SKU-0296,Industrial Material 0296,Polymers,SUP-0296,377.9,liters,74.6,119.4,256.71,in_stock,2026-12-08T10:29:57Z
+INV-0297,SKU-0297,Industrial Material 0297,Consumables,SUP-0297,243.4,kits,57.9,92.6,154.3,in_stock,2026-12-04T14:50:07Z
+INV-0298,SKU-0298,Industrial Material 0298,Polymers,SUP-0298,16.6,kg,80.7,129.1,47.81,critical,2026-11-30T13:43:57Z
+INV-0299,SKU-0299,Industrial Material 0299,Consumables,SUP-0299,388.3,kg,33.8,54.1,52.12,in_stock,2026-11-17T11:05:21Z
+INV-0300,SKU-0300,Industrial Material 0300,Electronics,SUP-0300,151.4,kits,39.9,63.8,173.26,in_stock,2026-12-09T12:38:28Z
+INV-0301,SKU-0301,Industrial Material 0301,Polymers,SUP-0301,536.3,kg,41.9,67.0,66.19,in_stock,2026-11-23T08:55:03Z
+INV-0302,SKU-0302,Industrial Material 0302,Electronics,SUP-0302,560.3,kg,103.7,165.9,143.74,in_stock,2026-11-26T22:30:35Z
+INV-0303,SKU-0303,Industrial Material 0303,Polymers,SUP-0303,537.3,bars,68.8,110.1,275.68,in_stock,2026-11-26T21:05:40Z
+INV-0304,SKU-0304,Industrial Material 0304,Raw Metals,SUP-0304,223.5,kits,78.1,125.0,260.82,in_stock,2026-12-02T09:09:01Z
+INV-0305,SKU-0305,Industrial Material 0305,Consumables,SUP-0305,261.5,kg,42.3,67.7,292.02,in_stock,2026-12-04T07:15:25Z
+INV-0306,SKU-0306,Industrial Material 0306,Spare Parts,SUP-0306,490.7,bars,53.6,85.8,82.66,in_stock,2026-11-28T18:12:12Z
+INV-0307,SKU-0307,Industrial Material 0307,Polymers,SUP-0307,330.6,kits,82.3,131.7,134.68,in_stock,2026-11-20T16:13:15Z
+INV-0308,SKU-0308,Industrial Material 0308,Raw Metals,SUP-0308,128.8,bars,115.1,184.2,82.4,low_stock,2026-11-24T20:31:55Z
+INV-0309,SKU-0309,Industrial Material 0309,Spare Parts,SUP-0309,32.5,bars,58.1,93.0,231.4,critical,2026-12-06T18:58:15Z
+INV-0310,SKU-0310,Industrial Material 0310,Electronics,SUP-0310,549.3,units,77.9,124.6,79.63,in_stock,2026-12-02T22:46:01Z
+INV-0311,SKU-0311,Industrial Material 0311,Spare Parts,SUP-0311,366.5,kits,102.5,164.0,263.97,in_stock,2026-12-09T16:22:46Z
+INV-0312,SKU-0312,Industrial Material 0312,Polymers,SUP-0312,401.0,bars,89.3,142.9,74.04,in_stock,2026-11-18T08:58:07Z
+INV-0313,SKU-0313,Industrial Material 0313,Consumables,SUP-0313,147.6,units,65.1,104.2,204.34,in_stock,2026-11-20T23:50:46Z
+INV-0314,SKU-0314,Industrial Material 0314,Raw Metals,SUP-0314,476.8,kg,65.2,104.3,154.8,in_stock,2026-11-29T17:37:59Z
+INV-0315,SKU-0315,Industrial Material 0315,Consumables,SUP-0315,513.1,kits,41.3,66.1,125.18,in_stock,2026-12-11T00:30:55Z
+INV-0316,SKU-0316,Industrial Material 0316,Consumables,SUP-0316,593.8,liters,95.5,152.8,38.24,in_stock,2026-11-15T04:22:34Z
+INV-0317,SKU-0317,Industrial Material 0317,Electronics,SUP-0317,432.4,bars,31.3,50.1,187.72,in_stock,2026-11-26T21:53:02Z
+INV-0318,SKU-0318,Industrial Material 0318,Raw Metals,SUP-0318,33.1,bars,73.1,117.0,61.2,critical,2026-12-13T04:40:08Z
+INV-0319,SKU-0319,Industrial Material 0319,Consumables,SUP-0319,83.0,kg,93.2,149.1,259.41,low_stock,2026-12-08T20:51:33Z
+INV-0320,SKU-0320,Industrial Material 0320,Raw Metals,SUP-0320,442.8,kits,23.2,37.1,76.9,in_stock,2026-11-15T13:46:04Z
+INV-0321,SKU-0321,Industrial Material 0321,Consumables,SUP-0321,353.9,kits,59.8,95.7,245.59,in_stock,2026-11-21T06:28:09Z
+INV-0322,SKU-0322,Industrial Material 0322,Consumables,SUP-0322,344.0,kits,32.3,51.7,92.99,in_stock,2026-12-04T23:15:59Z
+INV-0323,SKU-0323,Industrial Material 0323,Electronics,SUP-0323,242.7,kits,94.8,151.7,131.31,in_stock,2026-11-27T23:32:24Z
+INV-0324,SKU-0324,Industrial Material 0324,Electronics,SUP-0324,422.3,liters,50.3,80.5,36.11,in_stock,2026-11-26T22:18:33Z
+INV-0325,SKU-0325,Industrial Material 0325,Electronics,SUP-0325,67.7,bars,78.4,125.4,230.85,low_stock,2026-11-26T08:07:35Z
+INV-0326,SKU-0326,Industrial Material 0326,Raw Metals,SUP-0326,133.3,kits,81.3,130.1,227.12,in_stock,2026-12-04T07:34:08Z
+INV-0327,SKU-0327,Industrial Material 0327,Electronics,SUP-0327,412.3,units,60.6,97.0,164.18,in_stock,2026-11-15T17:43:32Z
+INV-0328,SKU-0328,Industrial Material 0328,Polymers,SUP-0328,266.5,liters,92.7,148.3,259.24,in_stock,2026-11-14T20:21:40Z
+INV-0329,SKU-0329,Industrial Material 0329,Electronics,SUP-0329,38.3,units,38.1,61.0,67.03,low_stock,2026-12-07T05:20:44Z
+INV-0330,SKU-0330,Industrial Material 0330,Spare Parts,SUP-0330,457.3,units,96.9,155.0,104.86,in_stock,2026-12-05T19:38:21Z
+INV-0331,SKU-0331,Industrial Material 0331,Consumables,SUP-0331,293.4,kg,112.9,180.6,268.65,in_stock,2026-11-26T02:19:55Z
+INV-0332,SKU-0332,Industrial Material 0332,Polymers,SUP-0332,447.0,kits,29.5,47.2,49.86,in_stock,2026-12-11T17:56:07Z
+INV-0333,SKU-0333,Industrial Material 0333,Electronics,SUP-0333,306.9,bars,96.9,155.0,285.13,in_stock,2026-11-24T22:07:44Z
+INV-0334,SKU-0334,Industrial Material 0334,Spare Parts,SUP-0334,150.3,liters,94.1,150.6,174.63,low_stock,2026-12-03T05:18:20Z
+INV-0335,SKU-0335,Industrial Material 0335,Consumables,SUP-0335,512.9,units,51.9,83.0,248.57,in_stock,2026-11-23T13:40:50Z
+INV-0336,SKU-0336,Industrial Material 0336,Electronics,SUP-0336,514.3,liters,56.8,90.9,190.56,in_stock,2026-11-22T07:32:42Z
+INV-0337,SKU-0337,Industrial Material 0337,Spare Parts,SUP-0337,233.6,kits,102.7,164.3,246.49,in_stock,2026-12-12T11:32:41Z
+INV-0338,SKU-0338,Industrial Material 0338,Raw Metals,SUP-0338,32.6,kits,88.0,140.8,14.5,critical,2026-12-03T22:00:36Z
+INV-0339,SKU-0339,Industrial Material 0339,Spare Parts,SUP-0339,437.6,bars,27.9,44.6,131.76,in_stock,2026-12-07T21:15:13Z
+INV-0340,SKU-0340,Industrial Material 0340,Spare Parts,SUP-0340,367.5,kits,47.3,75.7,148.73,in_stock,2026-11-24T05:02:55Z
+INV-0341,SKU-0341,Industrial Material 0341,Polymers,SUP-0341,33.7,kits,58.2,93.1,81.91,critical,2026-12-07T20:01:55Z
+INV-0342,SKU-0342,Industrial Material 0342,Raw Metals,SUP-0342,72.8,kits,28.9,46.2,55.78,in_stock,2026-11-29T11:53:50Z
+INV-0343,SKU-0343,Industrial Material 0343,Consumables,SUP-0343,588.1,kg,69.4,111.0,247.7,in_stock,2026-12-03T09:34:47Z
+INV-0344,SKU-0344,Industrial Material 0344,Polymers,SUP-0344,555.4,units,36.2,57.9,222.84,in_stock,2026-11-14T23:12:46Z
+INV-0345,SKU-0345,Industrial Material 0345,Raw Metals,SUP-0345,525.4,liters,114.6,183.4,15.22,in_stock,2026-11-15T17:20:40Z
+INV-0346,SKU-0346,Industrial Material 0346,Polymers,SUP-0346,251.1,kg,97.6,156.2,59.35,in_stock,2026-11-26T21:39:52Z
+INV-0347,SKU-0347,Industrial Material 0347,Consumables,SUP-0347,86.0,kits,107.3,171.7,294.56,low_stock,2026-11-29T23:26:05Z
+INV-0348,SKU-0348,Industrial Material 0348,Raw Metals,SUP-0348,81.4,liters,101.3,162.1,152.22,low_stock,2026-11-22T08:49:30Z
+INV-0349,SKU-0349,Industrial Material 0349,Raw Metals,SUP-0349,428.6,kg,51.3,82.1,25.82,in_stock,2026-12-01T14:44:53Z
+INV-0350,SKU-0350,Industrial Material 0350,Spare Parts,SUP-0350,367.1,kg,91.3,146.1,38.48,in_stock,2026-11-27T01:31:01Z
+INV-0351,SKU-0351,Industrial Material 0351,Polymers,SUP-0351,500.1,bars,112.7,180.3,20.09,in_stock,2026-11-30T14:23:04Z
+INV-0352,SKU-0352,Industrial Material 0352,Consumables,SUP-0352,415.7,kg,22.5,36.0,166.87,in_stock,2026-11-30T10:28:53Z
+INV-0353,SKU-0353,Industrial Material 0353,Electronics,SUP-0353,130.7,bars,107.7,172.3,24.44,low_stock,2026-11-24T10:45:35Z
+INV-0354,SKU-0354,Industrial Material 0354,Polymers,SUP-0354,444.7,bars,69.8,111.7,224.2,in_stock,2026-11-18T18:50:14Z
+INV-0355,SKU-0355,Industrial Material 0355,Electronics,SUP-0355,567.4,bars,61.2,97.9,73.91,in_stock,2026-11-19T13:08:31Z
+INV-0356,SKU-0356,Industrial Material 0356,Polymers,SUP-0356,224.4,kg,32.1,51.4,108.02,in_stock,2026-11-29T00:28:57Z
+INV-0357,SKU-0357,Industrial Material 0357,Electronics,SUP-0357,152.1,kg,40.1,64.2,101.65,in_stock,2026-12-09T23:23:09Z
+INV-0358,SKU-0358,Industrial Material 0358,Raw Metals,SUP-0358,220.5,kits,50.9,81.4,206.19,in_stock,2026-11-16T03:12:29Z
+INV-0359,SKU-0359,Industrial Material 0359,Electronics,SUP-0359,284.5,bars,64.7,103.5,109.05,in_stock,2026-12-03T21:00:02Z
+INV-0360,SKU-0360,Industrial Material 0360,Polymers,SUP-0360,479.4,liters,66.5,106.4,244.29,in_stock,2026-11-20T00:02:31Z
+INV-0361,SKU-0361,Industrial Material 0361,Electronics,SUP-0361,122.5,units,50.8,81.3,62.53,in_stock,2026-12-09T06:26:43Z
+INV-0362,SKU-0362,Industrial Material 0362,Polymers,SUP-0362,580.1,bars,65.8,105.3,27.73,in_stock,2026-12-12T08:53:44Z
+INV-0363,SKU-0363,Industrial Material 0363,Polymers,SUP-0363,584.6,kits,99.9,159.8,307.86,in_stock,2026-12-12T01:50:46Z
+INV-0364,SKU-0364,Industrial Material 0364,Raw Metals,SUP-0364,371.3,kits,74.1,118.6,237.54,in_stock,2026-11-22T09:28:29Z
+INV-0365,SKU-0365,Industrial Material 0365,Raw Metals,SUP-0365,329.9,bars,107.6,172.2,143.91,in_stock,2026-12-01T00:58:53Z
+INV-0366,SKU-0366,Industrial Material 0366,Consumables,SUP-0366,595.7,liters,80.4,128.6,259.98,in_stock,2026-11-29T03:23:17Z
+INV-0367,SKU-0367,Industrial Material 0367,Electronics,SUP-0367,147.7,kg,49.6,79.4,49.78,in_stock,2026-11-24T00:40:47Z
+INV-0368,SKU-0368,Industrial Material 0368,Electronics,SUP-0368,421.4,bars,22.6,36.2,193.59,in_stock,2026-11-17T02:17:27Z
+INV-0369,SKU-0369,Industrial Material 0369,Electronics,SUP-0369,168.8,kits,37.9,60.6,126.3,in_stock,2026-11-28T11:35:28Z
+INV-0370,SKU-0370,Industrial Material 0370,Spare Parts,SUP-0370,428.2,liters,110.3,176.5,168.72,in_stock,2026-11-22T18:16:20Z
+INV-0371,SKU-0371,Industrial Material 0371,Raw Metals,SUP-0371,52.7,liters,101.7,162.7,26.95,critical,2026-12-03T13:00:35Z
+INV-0372,SKU-0372,Industrial Material 0372,Raw Metals,SUP-0372,498.5,kg,28.6,45.8,132.83,in_stock,2026-12-03T12:30:59Z
+INV-0373,SKU-0373,Industrial Material 0373,Electronics,SUP-0373,257.9,bars,43.8,70.1,16.5,in_stock,2026-11-15T22:33:37Z
+INV-0374,SKU-0374,Industrial Material 0374,Electronics,SUP-0374,93.2,units,94.4,151.0,131.0,low_stock,2026-11-18T10:11:05Z
+INV-0375,SKU-0375,Industrial Material 0375,Raw Metals,SUP-0375,485.5,kg,99.1,158.6,114.08,in_stock,2026-11-16T23:46:44Z
+INV-0376,SKU-0376,Industrial Material 0376,Spare Parts,SUP-0376,525.1,kg,22.7,36.3,303.0,in_stock,2026-11-28T15:31:40Z
+INV-0377,SKU-0377,Industrial Material 0377,Electronics,SUP-0377,235.2,bars,107.7,172.3,257.03,in_stock,2026-12-07T00:15:01Z
+INV-0378,SKU-0378,Industrial Material 0378,Consumables,SUP-0378,223.3,units,75.5,120.8,287.96,in_stock,2026-11-23T14:45:01Z
+INV-0379,SKU-0379,Industrial Material 0379,Consumables,SUP-0379,106.6,liters,31.2,49.9,65.37,in_stock,2026-11-28T23:57:59Z
+INV-0380,SKU-0380,Industrial Material 0380,Electronics,SUP-0380,2.4,kits,57.8,92.5,151.2,critical,2026-12-09T20:34:12Z
+INV-0381,SKU-0381,Industrial Material 0381,Polymers,SUP-0381,532.0,kits,115.6,185.0,120.15,in_stock,2026-12-02T11:38:50Z
+INV-0382,SKU-0382,Industrial Material 0382,Raw Metals,SUP-0382,371.0,kg,39.9,63.8,237.08,in_stock,2026-12-10T11:14:23Z
+INV-0383,SKU-0383,Industrial Material 0383,Polymers,SUP-0383,220.5,liters,119.4,191.0,195.21,in_stock,2026-11-26T19:59:04Z
+INV-0384,SKU-0384,Industrial Material 0384,Polymers,SUP-0384,45.3,liters,98.3,157.3,93.22,critical,2026-11-22T03:02:49Z
+INV-0385,SKU-0385,Industrial Material 0385,Consumables,SUP-0385,578.8,units,44.0,70.4,284.42,in_stock,2026-12-08T23:24:03Z
+INV-0386,SKU-0386,Industrial Material 0386,Electronics,SUP-0386,378.6,kits,46.9,75.0,213.83,in_stock,2026-12-07T13:38:34Z
+INV-0387,SKU-0387,Industrial Material 0387,Spare Parts,SUP-0387,88.0,liters,69.6,111.4,93.34,low_stock,2026-12-07T10:48:55Z
+INV-0388,SKU-0388,Industrial Material 0388,Spare Parts,SUP-0388,518.4,kits,94.9,151.8,63.2,in_stock,2026-12-06T06:06:36Z
+INV-0389,SKU-0389,Industrial Material 0389,Polymers,SUP-0389,72.4,liters,83.3,133.3,218.77,low_stock,2026-11-18T23:19:23Z
+INV-0390,SKU-0390,Industrial Material 0390,Electronics,SUP-0390,545.7,bars,50.0,80.0,10.41,in_stock,2026-12-05T02:50:04Z
+INV-0391,SKU-0391,Industrial Material 0391,Spare Parts,SUP-0391,484.0,kg,22.0,35.2,303.37,in_stock,2026-11-29T16:36:41Z
+INV-0392,SKU-0392,Industrial Material 0392,Spare Parts,SUP-0392,338.2,liters,104.2,166.7,312.0,in_stock,2026-11-16T19:37:30Z
+INV-0393,SKU-0393,Industrial Material 0393,Consumables,SUP-0393,145.4,units,80.3,128.5,317.25,in_stock,2026-11-18T00:50:37Z
+INV-0394,SKU-0394,Industrial Material 0394,Consumables,SUP-0394,237.3,kits,87.8,140.5,225.85,in_stock,2026-11-20T14:26:40Z
+INV-0395,SKU-0395,Industrial Material 0395,Electronics,SUP-0395,148.1,liters,84.6,135.4,318.84,in_stock,2026-11-27T09:32:54Z
+INV-0396,SKU-0396,Industrial Material 0396,Electronics,SUP-0396,489.6,bars,74.4,119.0,223.81,in_stock,2026-12-05T20:48:08Z
+INV-0397,SKU-0397,Industrial Material 0397,Polymers,SUP-0397,496.8,units,80.9,129.4,23.23,in_stock,2026-11-30T13:19:41Z
+INV-0398,SKU-0398,Industrial Material 0398,Spare Parts,SUP-0398,473.2,kits,72.7,116.3,313.13,in_stock,2026-12-12T01:43:21Z
+INV-0399,SKU-0399,Industrial Material 0399,Polymers,SUP-0399,155.3,kg,39.3,62.9,182.74,in_stock,2026-11-27T22:46:42Z
+INV-0400,SKU-0400,Industrial Material 0400,Consumables,SUP-0400,307.4,units,39.0,62.4,24.63,in_stock,2026-11-16T01:31:51Z
+INV-0401,SKU-0401,Industrial Material 0401,Raw Metals,SUP-0401,52.5,liters,59.6,95.4,19.6,low_stock,2026-11-23T18:46:57Z
+INV-0402,SKU-0402,Industrial Material 0402,Consumables,SUP-0402,431.9,bars,76.1,121.8,175.69,in_stock,2026-11-19T14:59:18Z
+INV-0403,SKU-0403,Industrial Material 0403,Raw Metals,SUP-0403,313.6,kg,109.5,175.2,284.38,in_stock,2026-11-14T14:31:10Z
+INV-0404,SKU-0404,Industrial Material 0404,Polymers,SUP-0404,74.6,units,91.3,146.1,239.65,low_stock,2026-12-09T20:55:03Z
+INV-0405,SKU-0405,Industrial Material 0405,Electronics,SUP-0405,290.6,units,39.8,63.7,239.84,in_stock,2026-11-23T17:34:04Z
+INV-0406,SKU-0406,Industrial Material 0406,Electronics,SUP-0406,440.7,units,74.6,119.4,266.35,in_stock,2026-12-10T09:25:14Z
+INV-0407,SKU-0407,Industrial Material 0407,Raw Metals,SUP-0407,132.4,bars,78.4,125.4,71.59,in_stock,2026-11-23T14:53:24Z
+INV-0408,SKU-0408,Industrial Material 0408,Polymers,SUP-0408,373.7,liters,69.3,110.9,180.17,in_stock,2026-12-09T11:53:38Z
+INV-0409,SKU-0409,Industrial Material 0409,Electronics,SUP-0409,295.0,units,67.8,108.5,16.76,in_stock,2026-12-01T02:38:46Z
+INV-0410,SKU-0410,Industrial Material 0410,Raw Metals,SUP-0410,464.5,kg,43.8,70.1,213.38,in_stock,2026-12-06T04:22:35Z
+INV-0411,SKU-0411,Industrial Material 0411,Spare Parts,SUP-0411,53.7,kg,70.2,112.3,83.23,low_stock,2026-11-19T07:25:36Z
+INV-0412,SKU-0412,Industrial Material 0412,Raw Metals,SUP-0412,597.7,kg,23.6,37.8,60.77,in_stock,2026-12-09T03:27:22Z
+INV-0413,SKU-0413,Industrial Material 0413,Polymers,SUP-0413,257.4,kits,81.0,129.6,56.87,in_stock,2026-12-05T22:23:04Z
+INV-0414,SKU-0414,Industrial Material 0414,Raw Metals,SUP-0414,229.1,kits,99.5,159.2,148.39,in_stock,2026-11-28T19:49:36Z
+INV-0415,SKU-0415,Industrial Material 0415,Spare Parts,SUP-0415,299.1,bars,89.7,143.5,90.94,in_stock,2026-11-15T08:29:02Z
+INV-0416,SKU-0416,Industrial Material 0416,Electronics,SUP-0416,454.7,liters,84.6,135.4,119.15,in_stock,2026-11-15T10:20:49Z
+INV-0417,SKU-0417,Industrial Material 0417,Consumables,SUP-0417,283.7,kg,37.3,59.7,255.35,in_stock,2026-12-13T06:27:45Z
+INV-0418,SKU-0418,Industrial Material 0418,Spare Parts,SUP-0418,264.2,liters,21.5,34.4,104.26,in_stock,2026-12-10T04:39:52Z
+INV-0419,SKU-0419,Industrial Material 0419,Consumables,SUP-0419,326.0,liters,62.8,100.5,246.51,in_stock,2026-12-01T03:53:23Z
+INV-0420,SKU-0420,Industrial Material 0420,Consumables,SUP-0420,140.9,liters,67.0,107.2,56.56,in_stock,2026-11-18T09:31:52Z
+INV-0421,SKU-0421,Industrial Material 0421,Consumables,SUP-0421,49.4,liters,42.6,68.2,287.7,low_stock,2026-11-29T15:45:04Z
+INV-0422,SKU-0422,Industrial Material 0422,Consumables,SUP-0422,553.6,kits,94.4,151.0,284.1,in_stock,2026-12-04T12:22:55Z
+INV-0423,SKU-0423,Industrial Material 0423,Spare Parts,SUP-0423,405.6,kits,108.8,174.1,13.27,in_stock,2026-11-19T23:17:40Z
+INV-0424,SKU-0424,Industrial Material 0424,Consumables,SUP-0424,201.7,units,53.7,85.9,236.02,in_stock,2026-11-25T18:50:10Z
+INV-0425,SKU-0425,Industrial Material 0425,Polymers,SUP-0425,177.1,liters,75.6,121.0,160.34,in_stock,2026-12-03T00:10:04Z
+INV-0426,SKU-0426,Industrial Material 0426,Consumables,SUP-0426,540.0,liters,52.5,84.0,285.45,in_stock,2026-11-30T20:04:05Z
+INV-0427,SKU-0427,Industrial Material 0427,Electronics,SUP-0427,554.1,kg,69.3,110.9,302.68,in_stock,2026-11-18T09:54:54Z
+INV-0428,SKU-0428,Industrial Material 0428,Spare Parts,SUP-0428,120.3,units,94.7,151.5,115.29,low_stock,2026-11-24T06:14:23Z
+INV-0429,SKU-0429,Industrial Material 0429,Consumables,SUP-0429,30.0,kits,114.9,183.8,286.78,critical,2026-11-18T00:31:54Z
+INV-0430,SKU-0430,Industrial Material 0430,Consumables,SUP-0430,508.7,liters,110.0,176.0,258.56,in_stock,2026-12-08T22:50:29Z
+INV-0431,SKU-0431,Industrial Material 0431,Consumables,SUP-0431,39.3,liters,118.4,189.4,309.95,critical,2026-12-10T19:17:44Z
+INV-0432,SKU-0432,Industrial Material 0432,Electronics,SUP-0432,439.0,kg,38.1,61.0,44.51,in_stock,2026-11-14T10:52:44Z
+INV-0433,SKU-0433,Industrial Material 0433,Consumables,SUP-0433,183.0,kits,29.7,47.5,239.05,in_stock,2026-11-17T12:38:20Z
+INV-0434,SKU-0434,Industrial Material 0434,Spare Parts,SUP-0434,345.4,kg,91.1,145.8,246.27,in_stock,2026-12-01T05:31:01Z
+INV-0435,SKU-0435,Industrial Material 0435,Raw Metals,SUP-0435,103.5,bars,32.5,52.0,317.96,in_stock,2026-11-16T07:29:57Z
+INV-0436,SKU-0436,Industrial Material 0436,Consumables,SUP-0436,563.0,liters,30.3,48.5,70.99,in_stock,2026-12-07T05:50:52Z
+INV-0437,SKU-0437,Industrial Material 0437,Polymers,SUP-0437,214.6,kits,107.1,171.4,192.07,in_stock,2026-12-03T10:07:37Z
+INV-0438,SKU-0438,Industrial Material 0438,Polymers,SUP-0438,540.6,bars,63.9,102.2,269.8,in_stock,2026-11-16T20:03:35Z
+INV-0439,SKU-0439,Industrial Material 0439,Consumables,SUP-0439,329.2,kg,78.7,125.9,317.52,in_stock,2026-11-18T21:35:25Z
+INV-0440,SKU-0440,Industrial Material 0440,Spare Parts,SUP-0440,390.4,kits,21.5,34.4,152.84,in_stock,2026-11-22T18:25:36Z
+INV-0441,SKU-0441,Industrial Material 0441,Polymers,SUP-0441,271.6,bars,91.6,146.6,105.8,in_stock,2026-11-23T16:18:12Z
+INV-0442,SKU-0442,Industrial Material 0442,Spare Parts,SUP-0442,258.2,kits,112.8,180.5,261.86,in_stock,2026-12-07T23:54:17Z
+INV-0443,SKU-0443,Industrial Material 0443,Spare Parts,SUP-0443,475.6,bars,66.4,106.2,288.72,in_stock,2026-12-02T06:54:30Z
+INV-0444,SKU-0444,Industrial Material 0444,Polymers,SUP-0444,378.4,kits,33.4,53.4,158.9,in_stock,2026-11-14T13:42:36Z
+INV-0445,SKU-0445,Industrial Material 0445,Consumables,SUP-0445,292.8,liters,65.8,105.3,70.08,in_stock,2026-12-04T16:06:57Z
+INV-0446,SKU-0446,Industrial Material 0446,Consumables,SUP-0446,575.0,kits,47.1,75.4,44.97,in_stock,2026-12-11T10:14:38Z
+INV-0447,SKU-0447,Industrial Material 0447,Raw Metals,SUP-0447,382.9,liters,54.2,86.7,52.88,in_stock,2026-11-27T09:30:34Z
+INV-0448,SKU-0448,Industrial Material 0448,Consumables,SUP-0448,7.5,kits,63.6,101.8,22.49,critical,2026-12-05T03:11:57Z
+INV-0449,SKU-0449,Industrial Material 0449,Spare Parts,SUP-0449,381.4,bars,106.9,171.0,41.05,in_stock,2026-11-18T03:21:53Z
+INV-0450,SKU-0450,Industrial Material 0450,Raw Metals,SUP-0450,37.5,kits,99.5,159.2,144.22,critical,2026-12-01T08:02:55Z
+INV-0451,SKU-0451,Industrial Material 0451,Spare Parts,SUP-0451,243.2,kg,82.6,132.2,174.15,in_stock,2026-11-26T05:47:48Z
+INV-0452,SKU-0452,Industrial Material 0452,Consumables,SUP-0452,338.2,liters,68.8,110.1,35.12,in_stock,2026-11-21T03:17:32Z
+INV-0453,SKU-0453,Industrial Material 0453,Spare Parts,SUP-0453,16.9,kg,47.9,76.6,149.27,critical,2026-12-06T11:13:06Z
+INV-0454,SKU-0454,Industrial Material 0454,Consumables,SUP-0454,51.5,liters,90.7,145.1,172.97,critical,2026-11-18T00:04:16Z
+INV-0455,SKU-0455,Industrial Material 0455,Polymers,SUP-0455,24.8,kg,115.5,184.8,305.87,critical,2026-12-03T14:08:42Z
+INV-0456,SKU-0456,Industrial Material 0456,Raw Metals,SUP-0456,435.6,liters,31.8,50.9,48.28,in_stock,2026-11-17T19:39:51Z
+INV-0457,SKU-0457,Industrial Material 0457,Electronics,SUP-0457,493.9,kits,30.9,49.4,203.4,in_stock,2026-11-22T14:48:12Z
+INV-0458,SKU-0458,Industrial Material 0458,Consumables,SUP-0458,505.2,bars,25.0,40.0,86.51,in_stock,2026-11-20T15:56:43Z
+INV-0459,SKU-0459,Industrial Material 0459,Polymers,SUP-0459,572.0,bars,85.2,136.3,291.84,in_stock,2026-11-17T04:52:55Z
+INV-0460,SKU-0460,Industrial Material 0460,Consumables,SUP-0460,367.9,bars,89.4,143.0,316.81,in_stock,2026-11-19T08:42:53Z
+INV-0461,SKU-0461,Industrial Material 0461,Raw Metals,SUP-0461,18.2,units,30.7,49.1,112.14,critical,2026-11-18T14:42:15Z
+INV-0462,SKU-0462,Industrial Material 0462,Polymers,SUP-0462,231.5,liters,116.1,185.8,171.0,in_stock,2026-11-19T23:58:13Z
+INV-0463,SKU-0463,Industrial Material 0463,Spare Parts,SUP-0463,523.0,kg,108.4,173.4,284.55,in_stock,2026-12-03T16:21:02Z
+INV-0464,SKU-0464,Industrial Material 0464,Polymers,SUP-0464,14.0,bars,37.7,60.3,289.03,critical,2026-11-29T09:13:37Z
+INV-0465,SKU-0465,Industrial Material 0465,Spare Parts,SUP-0465,490.0,units,98.7,157.9,271.95,in_stock,2026-12-11T12:02:02Z
+INV-0466,SKU-0466,Industrial Material 0466,Raw Metals,SUP-0466,577.0,bars,36.0,57.6,179.24,in_stock,2026-12-06T21:37:50Z
+INV-0467,SKU-0467,Industrial Material 0467,Polymers,SUP-0467,258.1,kits,46.9,75.0,112.54,in_stock,2026-11-23T18:51:27Z
+INV-0468,SKU-0468,Industrial Material 0468,Raw Metals,SUP-0468,333.2,bars,112.4,179.8,102.41,in_stock,2026-11-29T11:10:39Z
+INV-0469,SKU-0469,Industrial Material 0469,Spare Parts,SUP-0469,70.8,liters,31.2,49.9,189.59,in_stock,2026-11-14T21:38:22Z
+INV-0470,SKU-0470,Industrial Material 0470,Spare Parts,SUP-0470,279.1,units,74.9,119.8,290.03,in_stock,2026-12-06T06:11:14Z
+INV-0471,SKU-0471,Industrial Material 0471,Consumables,SUP-0471,383.4,kg,63.8,102.1,268.48,in_stock,2026-12-05T16:34:45Z
+INV-0472,SKU-0472,Industrial Material 0472,Electronics,SUP-0472,586.2,units,109.7,175.5,125.53,in_stock,2026-11-29T21:06:06Z
+INV-0473,SKU-0473,Industrial Material 0473,Polymers,SUP-0473,16.6,liters,114.1,182.6,294.18,critical,2026-11-26T14:26:04Z
+INV-0474,SKU-0474,Industrial Material 0474,Consumables,SUP-0474,418.4,bars,48.6,77.8,240.06,in_stock,2026-11-30T11:39:40Z
+INV-0475,SKU-0475,Industrial Material 0475,Polymers,SUP-0475,257.6,units,99.1,158.6,229.18,in_stock,2026-12-07T03:04:27Z
+INV-0476,SKU-0476,Industrial Material 0476,Polymers,SUP-0476,95.0,bars,33.8,54.1,178.29,in_stock,2026-12-12T19:12:18Z
+INV-0477,SKU-0477,Industrial Material 0477,Polymers,SUP-0477,467.2,kits,116.8,186.9,294.44,in_stock,2026-11-23T08:02:36Z
+INV-0478,SKU-0478,Industrial Material 0478,Raw Metals,SUP-0478,156.8,liters,37.5,60.0,182.15,in_stock,2026-11-29T18:11:15Z
+INV-0479,SKU-0479,Industrial Material 0479,Electronics,SUP-0479,523.0,units,53.2,85.1,47.28,in_stock,2026-11-22T09:56:01Z
+INV-0480,SKU-0480,Industrial Material 0480,Electronics,SUP-0480,171.7,units,55.2,88.3,98.27,in_stock,2026-11-28T08:49:05Z
+INV-0481,SKU-0481,Industrial Material 0481,Consumables,SUP-0481,129.0,kg,59.2,94.7,256.3,in_stock,2026-11-24T10:48:55Z
+INV-0482,SKU-0482,Industrial Material 0482,Raw Metals,SUP-0482,425.3,bars,36.4,58.2,229.4,in_stock,2026-11-25T03:25:59Z
+INV-0483,SKU-0483,Industrial Material 0483,Raw Metals,SUP-0483,5.7,units,22.0,35.2,78.07,critical,2026-11-26T07:47:13Z
+INV-0484,SKU-0484,Industrial Material 0484,Spare Parts,SUP-0484,382.7,bars,25.7,41.1,291.96,in_stock,2026-11-19T06:08:33Z
+INV-0485,SKU-0485,Industrial Material 0485,Electronics,SUP-0485,575.3,units,93.8,150.1,182.84,in_stock,2026-11-14T22:09:34Z
+INV-0486,SKU-0486,Industrial Material 0486,Consumables,SUP-0486,199.0,units,45.4,72.6,167.16,in_stock,2026-11-21T15:11:30Z
+INV-0487,SKU-0487,Industrial Material 0487,Polymers,SUP-0487,267.4,kits,62.7,100.3,195.1,in_stock,2026-12-09T02:07:12Z
+INV-0488,SKU-0488,Industrial Material 0488,Raw Metals,SUP-0488,173.9,liters,25.8,41.3,313.31,in_stock,2026-11-22T22:28:08Z
+INV-0489,SKU-0489,Industrial Material 0489,Spare Parts,SUP-0489,522.9,liters,64.9,103.8,311.84,in_stock,2026-11-26T02:25:22Z
+INV-0490,SKU-0490,Industrial Material 0490,Raw Metals,SUP-0490,377.4,kits,98.6,157.8,66.37,in_stock,2026-12-05T16:14:09Z
+INV-0491,SKU-0491,Industrial Material 0491,Consumables,SUP-0491,582.2,kits,70.9,113.4,143.84,in_stock,2026-12-05T01:49:00Z
+INV-0492,SKU-0492,Industrial Material 0492,Electronics,SUP-0492,456.5,bars,72.7,116.3,254.17,in_stock,2026-11-22T17:44:36Z
+INV-0493,SKU-0493,Industrial Material 0493,Polymers,SUP-0493,351.7,units,63.0,100.8,128.14,in_stock,2026-11-19T15:35:48Z
+INV-0494,SKU-0494,Industrial Material 0494,Polymers,SUP-0494,100.1,kg,49.0,78.4,43.41,in_stock,2026-11-22T19:40:16Z
+INV-0495,SKU-0495,Industrial Material 0495,Consumables,SUP-0495,404.7,kg,93.1,149.0,8.56,in_stock,2026-11-16T17:08:50Z
+INV-0496,SKU-0496,Industrial Material 0496,Consumables,SUP-0496,357.3,bars,103.4,165.4,190.74,in_stock,2026-12-05T02:46:51Z
+INV-0497,SKU-0497,Industrial Material 0497,Consumables,SUP-0497,163.0,kits,48.4,77.4,282.07,in_stock,2026-12-11T16:51:34Z
+INV-0498,SKU-0498,Industrial Material 0498,Spare Parts,SUP-0498,184.2,units,112.2,179.5,171.13,in_stock,2026-12-08T17:01:13Z
+INV-0499,SKU-0499,Industrial Material 0499,Spare Parts,SUP-0499,25.5,kg,60.4,96.6,70.91,critical,2026-11-20T22:40:06Z
+INV-0500,SKU-0500,Industrial Material 0500,Polymers,SUP-0500,546.7,kg,112.2,179.5,182.04,in_stock,2026-12-06T09:22:58Z
+INV-0501,SKU-0501,Industrial Material 0501,Raw Metals,SUP-0501,393.1,bars,106.1,169.8,176.61,in_stock,2026-12-02T12:42:48Z
+INV-0502,SKU-0502,Industrial Material 0502,Consumables,SUP-0502,523.2,liters,54.9,87.8,130.85,in_stock,2026-12-01T19:20:12Z
+INV-0503,SKU-0503,Industrial Material 0503,Consumables,SUP-0503,45.0,units,30.6,49.0,231.7,low_stock,2026-11-15T23:08:10Z
+INV-0504,SKU-0504,Industrial Material 0504,Spare Parts,SUP-0504,16.9,kg,47.5,76.0,221.42,critical,2026-12-12T21:20:16Z
+INV-0505,SKU-0505,Industrial Material 0505,Polymers,SUP-0505,292.4,units,115.9,185.4,14.09,in_stock,2026-12-10T01:24:53Z
+INV-0506,SKU-0506,Industrial Material 0506,Spare Parts,SUP-0506,168.9,bars,40.7,65.1,145.93,in_stock,2026-12-11T12:24:19Z
+INV-0507,SKU-0507,Industrial Material 0507,Consumables,SUP-0507,11.5,kg,46.9,75.0,250.63,critical,2026-11-16T23:28:33Z
+INV-0508,SKU-0508,Industrial Material 0508,Spare Parts,SUP-0508,80.0,bars,43.1,69.0,18.87,in_stock,2026-11-16T10:04:39Z
+INV-0509,SKU-0509,Industrial Material 0509,Polymers,SUP-0509,110.8,liters,25.7,41.1,142.62,in_stock,2026-11-25T21:36:32Z
+INV-0510,SKU-0510,Industrial Material 0510,Polymers,SUP-0510,356.9,units,96.4,154.2,129.66,in_stock,2026-11-27T14:42:42Z
+INV-0511,SKU-0511,Industrial Material 0511,Electronics,SUP-0511,210.8,liters,39.1,62.6,53.71,in_stock,2026-12-10T13:06:55Z
+INV-0512,SKU-0512,Industrial Material 0512,Polymers,SUP-0512,457.8,bars,74.0,118.4,286.42,in_stock,2026-11-26T08:39:38Z
+INV-0513,SKU-0513,Industrial Material 0513,Spare Parts,SUP-0513,526.3,kg,106.7,170.7,214.33,in_stock,2026-12-08T10:07:21Z
+INV-0514,SKU-0514,Industrial Material 0514,Consumables,SUP-0514,97.2,units,24.2,38.7,305.95,in_stock,2026-11-16T09:13:57Z
+INV-0515,SKU-0515,Industrial Material 0515,Polymers,SUP-0515,343.5,kg,44.4,71.0,29.85,in_stock,2026-12-10T06:11:38Z
+INV-0516,SKU-0516,Industrial Material 0516,Raw Metals,SUP-0516,77.2,kg,79.1,126.6,265.16,low_stock,2026-12-11T08:40:43Z
+INV-0517,SKU-0517,Industrial Material 0517,Electronics,SUP-0517,213.0,liters,33.1,53.0,30.44,in_stock,2026-12-02T07:57:52Z
+INV-0518,SKU-0518,Industrial Material 0518,Electronics,SUP-0518,327.8,bars,69.8,111.7,75.69,in_stock,2026-11-30T18:15:08Z
+INV-0519,SKU-0519,Industrial Material 0519,Spare Parts,SUP-0519,456.2,bars,67.9,108.6,296.19,in_stock,2026-11-24T03:55:41Z
+INV-0520,SKU-0520,Industrial Material 0520,Electronics,SUP-0520,171.0,liters,52.7,84.3,26.95,in_stock,2026-11-20T23:03:26Z
+INV-0521,SKU-0521,Industrial Material 0521,Spare Parts,SUP-0521,381.5,kits,28.9,46.2,81.39,in_stock,2026-11-23T01:29:23Z
+INV-0522,SKU-0522,Industrial Material 0522,Polymers,SUP-0522,445.0,bars,68.0,108.8,215.62,in_stock,2026-12-09T04:01:15Z
+INV-0523,SKU-0523,Industrial Material 0523,Consumables,SUP-0523,594.1,kits,118.3,189.3,187.3,in_stock,2026-11-27T08:04:54Z
+INV-0524,SKU-0524,Industrial Material 0524,Consumables,SUP-0524,306.2,units,52.3,83.7,37.59,in_stock,2026-12-08T08:32:35Z
+INV-0525,SKU-0525,Industrial Material 0525,Polymers,SUP-0525,228.5,bars,85.8,137.3,229.43,in_stock,2026-12-05T08:02:35Z
+INV-0526,SKU-0526,Industrial Material 0526,Spare Parts,SUP-0526,566.0,units,95.1,152.2,296.93,in_stock,2026-12-12T14:44:37Z
+INV-0527,SKU-0527,Industrial Material 0527,Polymers,SUP-0527,435.8,kg,44.5,71.2,231.38,in_stock,2026-11-22T10:42:23Z
+INV-0528,SKU-0528,Industrial Material 0528,Consumables,SUP-0528,127.3,units,52.5,84.0,45.83,in_stock,2026-11-28T18:17:49Z
+INV-0529,SKU-0529,Industrial Material 0529,Polymers,SUP-0529,11.8,bars,33.0,52.8,157.25,critical,2026-12-11T03:55:12Z
+INV-0530,SKU-0530,Industrial Material 0530,Spare Parts,SUP-0530,224.7,kg,109.4,175.0,163.82,in_stock,2026-12-07T05:46:48Z
+INV-0531,SKU-0531,Industrial Material 0531,Polymers,SUP-0531,444.9,units,82.8,132.5,201.8,in_stock,2026-12-12T01:15:10Z
+INV-0532,SKU-0532,Industrial Material 0532,Raw Metals,SUP-0532,144.2,units,54.9,87.8,218.31,in_stock,2026-11-21T03:40:04Z
+INV-0533,SKU-0533,Industrial Material 0533,Spare Parts,SUP-0533,33.2,bars,67.5,108.0,299.28,critical,2026-12-01T01:48:08Z
+INV-0534,SKU-0534,Industrial Material 0534,Consumables,SUP-0534,210.9,units,34.0,54.4,187.83,in_stock,2026-12-13T00:24:19Z
+INV-0535,SKU-0535,Industrial Material 0535,Consumables,SUP-0535,570.4,liters,69.8,111.7,49.7,in_stock,2026-11-29T20:52:03Z
+INV-0536,SKU-0536,Industrial Material 0536,Consumables,SUP-0536,572.2,units,60.7,97.1,214.7,in_stock,2026-12-06T12:54:16Z
+INV-0537,SKU-0537,Industrial Material 0537,Consumables,SUP-0537,503.3,units,110.0,176.0,203.69,in_stock,2026-12-08T14:42:44Z
+INV-0538,SKU-0538,Industrial Material 0538,Raw Metals,SUP-0538,45.8,liters,40.7,65.1,111.39,low_stock,2026-11-30T05:30:19Z
+INV-0539,SKU-0539,Industrial Material 0539,Consumables,SUP-0539,307.4,units,102.1,163.4,147.19,in_stock,2026-12-11T07:21:10Z
+INV-0540,SKU-0540,Industrial Material 0540,Spare Parts,SUP-0540,115.8,bars,58.0,92.8,206.74,in_stock,2026-12-11T05:39:16Z
+INV-0541,SKU-0541,Industrial Material 0541,Electronics,SUP-0541,34.2,units,45.6,73.0,263.51,low_stock,2026-12-02T23:57:14Z
+INV-0542,SKU-0542,Industrial Material 0542,Consumables,SUP-0542,149.8,units,45.4,72.6,160.79,in_stock,2026-12-13T01:09:45Z
+INV-0543,SKU-0543,Industrial Material 0543,Consumables,SUP-0543,554.6,kits,61.5,98.4,11.07,in_stock,2026-11-22T10:47:26Z
+INV-0544,SKU-0544,Industrial Material 0544,Spare Parts,SUP-0544,6.1,kg,55.5,88.8,269.11,critical,2026-11-14T17:52:54Z
+INV-0545,SKU-0545,Industrial Material 0545,Consumables,SUP-0545,442.4,bars,84.8,135.7,85.05,in_stock,2026-11-24T20:07:58Z
+INV-0546,SKU-0546,Industrial Material 0546,Consumables,SUP-0546,53.9,bars,49.5,79.2,303.17,low_stock,2026-11-25T20:29:17Z
+INV-0547,SKU-0547,Industrial Material 0547,Electronics,SUP-0547,386.6,liters,31.2,49.9,273.2,in_stock,2026-12-09T15:04:52Z
+INV-0548,SKU-0548,Industrial Material 0548,Raw Metals,SUP-0548,350.6,kg,89.8,143.7,303.83,in_stock,2026-12-10T18:15:00Z
+INV-0549,SKU-0549,Industrial Material 0549,Consumables,SUP-0549,392.4,kits,44.5,71.2,152.35,in_stock,2026-12-12T05:16:15Z
+INV-0550,SKU-0550,Industrial Material 0550,Spare Parts,SUP-0550,447.4,liters,59.9,95.8,152.86,in_stock,2026-11-26T03:03:57Z
+INV-0551,SKU-0551,Industrial Material 0551,Electronics,SUP-0551,497.6,units,113.4,181.4,185.88,in_stock,2026-12-12T01:10:00Z
+INV-0552,SKU-0552,Industrial Material 0552,Spare Parts,SUP-0552,478.0,liters,102.0,163.2,171.49,in_stock,2026-12-02T12:22:37Z
+INV-0553,SKU-0553,Industrial Material 0553,Electronics,SUP-0553,307.7,kg,58.9,94.2,254.51,in_stock,2026-11-30T20:31:21Z
+INV-0554,SKU-0554,Industrial Material 0554,Consumables,SUP-0554,264.5,units,21.8,34.9,29.48,in_stock,2026-11-20T14:58:15Z
+INV-0555,SKU-0555,Industrial Material 0555,Electronics,SUP-0555,449.3,kits,34.9,55.8,300.25,in_stock,2026-12-11T03:51:34Z
+INV-0556,SKU-0556,Industrial Material 0556,Raw Metals,SUP-0556,553.9,kg,70.4,112.6,49.07,in_stock,2026-12-01T01:50:49Z
+INV-0557,SKU-0557,Industrial Material 0557,Spare Parts,SUP-0557,279.8,units,72.3,115.7,25.52,in_stock,2026-12-06T11:14:55Z
+INV-0558,SKU-0558,Industrial Material 0558,Raw Metals,SUP-0558,345.7,kits,96.9,155.0,171.23,in_stock,2026-11-19T14:33:13Z
+INV-0559,SKU-0559,Industrial Material 0559,Polymers,SUP-0559,70.5,kg,92.6,148.2,260.09,low_stock,2026-11-28T20:27:00Z
+INV-0560,SKU-0560,Industrial Material 0560,Consumables,SUP-0560,34.9,units,75.4,120.6,226.76,critical,2026-11-18T21:20:22Z
+INV-0561,SKU-0561,Industrial Material 0561,Polymers,SUP-0561,371.3,kits,86.3,138.1,28.68,in_stock,2026-12-04T23:52:08Z
+INV-0562,SKU-0562,Industrial Material 0562,Consumables,SUP-0562,197.3,units,108.1,173.0,81.09,in_stock,2026-12-01T16:34:10Z
+INV-0563,SKU-0563,Industrial Material 0563,Consumables,SUP-0563,530.8,units,49.5,79.2,56.55,in_stock,2026-12-01T22:02:09Z
+INV-0564,SKU-0564,Industrial Material 0564,Raw Metals,SUP-0564,58.4,liters,90.8,145.3,73.45,low_stock,2026-12-11T22:50:29Z
+INV-0565,SKU-0565,Industrial Material 0565,Electronics,SUP-0565,422.4,kits,48.1,77.0,259.16,in_stock,2026-12-13T03:35:34Z
+INV-0566,SKU-0566,Industrial Material 0566,Polymers,SUP-0566,261.0,kits,109.2,174.7,24.85,in_stock,2026-12-01T04:51:47Z
+INV-0567,SKU-0567,Industrial Material 0567,Electronics,SUP-0567,439.2,kits,24.7,39.5,296.86,in_stock,2026-11-16T00:24:12Z
+INV-0568,SKU-0568,Industrial Material 0568,Polymers,SUP-0568,470.0,kits,85.1,136.2,286.72,in_stock,2026-12-04T13:28:37Z
+INV-0569,SKU-0569,Industrial Material 0569,Raw Metals,SUP-0569,372.4,kits,61.5,98.4,158.33,in_stock,2026-12-12T13:38:12Z
+INV-0570,SKU-0570,Industrial Material 0570,Consumables,SUP-0570,503.0,bars,101.8,162.9,116.73,in_stock,2026-12-04T20:22:53Z
+INV-0571,SKU-0571,Industrial Material 0571,Spare Parts,SUP-0571,142.0,kg,113.1,181.0,68.1,low_stock,2026-12-07T21:51:26Z
+INV-0572,SKU-0572,Industrial Material 0572,Spare Parts,SUP-0572,42.1,bars,42.7,68.3,83.65,low_stock,2026-12-10T20:01:34Z
+INV-0573,SKU-0573,Industrial Material 0573,Spare Parts,SUP-0573,115.9,kg,104.8,167.7,271.86,low_stock,2026-11-17T20:43:34Z
+INV-0574,SKU-0574,Industrial Material 0574,Raw Metals,SUP-0574,582.1,bars,45.5,72.8,265.22,in_stock,2026-12-03T05:11:47Z
+INV-0575,SKU-0575,Industrial Material 0575,Raw Metals,SUP-0575,409.6,units,69.7,111.5,231.0,in_stock,2026-11-30T16:39:28Z
+INV-0576,SKU-0576,Industrial Material 0576,Polymers,SUP-0576,219.7,kits,38.2,61.1,119.46,in_stock,2026-12-12T17:25:27Z
+INV-0577,SKU-0577,Industrial Material 0577,Consumables,SUP-0577,312.8,kits,99.8,159.7,146.41,in_stock,2026-11-24T17:21:25Z
+INV-0578,SKU-0578,Industrial Material 0578,Raw Metals,SUP-0578,325.9,kits,118.9,190.2,312.22,in_stock,2026-12-02T07:49:17Z
+INV-0579,SKU-0579,Industrial Material 0579,Raw Metals,SUP-0579,383.4,kg,115.3,184.5,49.33,in_stock,2026-11-22T05:52:32Z
+INV-0580,SKU-0580,Industrial Material 0580,Consumables,SUP-0580,0.6,units,84.9,135.8,183.33,critical,2026-12-12T16:52:02Z
+INV-0581,SKU-0581,Industrial Material 0581,Raw Metals,SUP-0581,350.0,kg,51.3,82.1,176.38,in_stock,2026-11-24T09:42:43Z
+INV-0582,SKU-0582,Industrial Material 0582,Consumables,SUP-0582,577.7,kg,32.4,51.8,134.09,in_stock,2026-11-23T10:40:34Z
+INV-0583,SKU-0583,Industrial Material 0583,Polymers,SUP-0583,126.5,liters,31.3,50.1,254.11,in_stock,2026-11-21T20:27:29Z
+INV-0584,SKU-0584,Industrial Material 0584,Polymers,SUP-0584,89.9,kits,78.9,126.2,169.28,low_stock,2026-11-22T19:28:23Z
+INV-0585,SKU-0585,Industrial Material 0585,Electronics,SUP-0585,23.7,bars,39.5,63.2,302.69,critical,2026-11-26T09:49:11Z
+INV-0586,SKU-0586,Industrial Material 0586,Raw Metals,SUP-0586,539.8,kits,115.4,184.6,319.52,in_stock,2026-11-22T08:05:55Z
+INV-0587,SKU-0587,Industrial Material 0587,Polymers,SUP-0587,64.7,units,112.0,179.2,302.87,critical,2026-11-30T01:37:24Z
+INV-0588,SKU-0588,Industrial Material 0588,Spare Parts,SUP-0588,419.4,bars,73.5,117.6,48.03,in_stock,2026-12-05T15:15:15Z
+INV-0589,SKU-0589,Industrial Material 0589,Spare Parts,SUP-0589,497.4,liters,109.0,174.4,151.08,in_stock,2026-12-12T07:36:39Z
+INV-0590,SKU-0590,Industrial Material 0590,Spare Parts,SUP-0590,328.9,units,80.4,128.6,63.18,in_stock,2026-12-07T11:27:12Z
+INV-0591,SKU-0591,Industrial Material 0591,Raw Metals,SUP-0591,37.6,liters,104.9,167.8,135.29,critical,2026-11-20T03:13:44Z
+INV-0592,SKU-0592,Industrial Material 0592,Spare Parts,SUP-0592,82.1,liters,27.2,43.5,269.01,in_stock,2026-11-23T13:17:09Z
+INV-0593,SKU-0593,Industrial Material 0593,Raw Metals,SUP-0593,161.0,bars,26.9,43.0,224.52,in_stock,2026-12-08T12:56:27Z
+INV-0594,SKU-0594,Industrial Material 0594,Electronics,SUP-0594,459.0,bars,91.1,145.8,213.83,in_stock,2026-11-20T12:05:47Z
+INV-0595,SKU-0595,Industrial Material 0595,Electronics,SUP-0595,540.7,kits,20.7,33.1,147.08,in_stock,2026-12-09T04:21:54Z
+INV-0596,SKU-0596,Industrial Material 0596,Consumables,SUP-0596,467.2,bars,97.0,155.2,157.54,in_stock,2026-12-08T03:40:28Z
+INV-0597,SKU-0597,Industrial Material 0597,Polymers,SUP-0597,405.5,bars,27.6,44.2,232.58,in_stock,2026-11-26T04:43:17Z
+INV-0598,SKU-0598,Industrial Material 0598,Raw Metals,SUP-0598,417.9,kits,108.5,173.6,163.55,in_stock,2026-11-15T11:12:17Z
+INV-0599,SKU-0599,Industrial Material 0599,Spare Parts,SUP-0599,542.7,liters,99.2,158.7,166.46,in_stock,2026-11-17T04:28:59Z
+INV-0600,SKU-0600,Industrial Material 0600,Polymers,SUP-0600,428.2,liters,63.9,102.2,168.63,in_stock,2026-12-09T03:24:18Z
+INV-0601,SKU-0601,Industrial Material 0601,Electronics,SUP-0601,12.6,bars,108.5,173.6,266.8,critical,2026-11-18T08:53:09Z
+INV-0602,SKU-0602,Industrial Material 0602,Electronics,SUP-0602,440.2,kits,24.9,39.8,269.46,in_stock,2026-12-12T21:18:04Z
+INV-0603,SKU-0603,Industrial Material 0603,Raw Metals,SUP-0603,172.6,bars,91.8,146.9,131.23,in_stock,2026-11-23T06:39:30Z
+INV-0604,SKU-0604,Industrial Material 0604,Raw Metals,SUP-0604,31.4,kits,24.1,38.6,278.06,low_stock,2026-11-29T03:33:53Z
+INV-0605,SKU-0605,Industrial Material 0605,Electronics,SUP-0605,520.0,kits,63.7,101.9,27.67,in_stock,2026-12-03T04:43:50Z
+INV-0606,SKU-0606,Industrial Material 0606,Consumables,SUP-0606,101.8,liters,115.6,185.0,294.07,low_stock,2026-11-17T00:23:10Z
+INV-0607,SKU-0607,Industrial Material 0607,Consumables,SUP-0607,214.2,bars,118.2,189.1,226.82,in_stock,2026-12-11T12:16:58Z
+INV-0608,SKU-0608,Industrial Material 0608,Raw Metals,SUP-0608,502.1,kits,109.4,175.0,91.11,in_stock,2026-11-14T23:16:09Z
+INV-0609,SKU-0609,Industrial Material 0609,Electronics,SUP-0609,195.1,units,83.6,133.8,281.52,in_stock,2026-11-30T08:41:28Z
+INV-0610,SKU-0610,Industrial Material 0610,Raw Metals,SUP-0610,106.9,liters,107.7,172.3,277.74,low_stock,2026-12-12T22:46:01Z
+INV-0611,SKU-0611,Industrial Material 0611,Spare Parts,SUP-0611,316.8,units,100.7,161.1,54.02,in_stock,2026-11-29T03:42:10Z
+INV-0612,SKU-0612,Industrial Material 0612,Consumables,SUP-0612,265.0,liters,41.0,65.6,47.41,in_stock,2026-11-25T15:50:55Z
+INV-0613,SKU-0613,Industrial Material 0613,Consumables,SUP-0613,437.7,bars,103.2,165.1,54.54,in_stock,2026-11-23T11:38:11Z
+INV-0614,SKU-0614,Industrial Material 0614,Polymers,SUP-0614,256.5,units,73.6,117.8,71.19,in_stock,2026-11-30T17:55:27Z
+INV-0615,SKU-0615,Industrial Material 0615,Spare Parts,SUP-0615,530.1,liters,109.4,175.0,208.48,in_stock,2026-11-20T11:26:05Z
+INV-0616,SKU-0616,Industrial Material 0616,Raw Metals,SUP-0616,251.2,kg,111.5,178.4,288.89,in_stock,2026-11-27T13:08:44Z
+INV-0617,SKU-0617,Industrial Material 0617,Raw Metals,SUP-0617,176.9,kits,81.8,130.9,292.39,in_stock,2026-12-12T01:18:42Z
+INV-0618,SKU-0618,Industrial Material 0618,Electronics,SUP-0618,226.8,kg,55.5,88.8,240.23,in_stock,2026-12-04T05:05:47Z
+INV-0619,SKU-0619,Industrial Material 0619,Electronics,SUP-0619,310.1,units,20.3,32.5,223.27,in_stock,2026-12-01T01:39:53Z
+INV-0620,SKU-0620,Industrial Material 0620,Polymers,SUP-0620,396.4,kits,34.7,55.5,216.25,in_stock,2026-12-06T13:03:44Z
+INV-0621,SKU-0621,Industrial Material 0621,Raw Metals,SUP-0621,522.4,kits,120.0,192.0,141.17,in_stock,2026-11-27T12:41:32Z
+INV-0622,SKU-0622,Industrial Material 0622,Consumables,SUP-0622,261.7,kits,23.9,38.2,117.73,in_stock,2026-12-07T10:52:58Z
+INV-0623,SKU-0623,Industrial Material 0623,Polymers,SUP-0623,257.8,liters,66.1,105.8,133.84,in_stock,2026-12-12T05:52:12Z
+INV-0624,SKU-0624,Industrial Material 0624,Spare Parts,SUP-0624,365.2,bars,90.7,145.1,141.71,in_stock,2026-11-17T00:21:12Z
+INV-0625,SKU-0625,Industrial Material 0625,Polymers,SUP-0625,8.4,kits,80.0,128.0,274.3,critical,2026-12-10T01:20:54Z
+INV-0626,SKU-0626,Industrial Material 0626,Electronics,SUP-0626,146.5,units,78.5,125.6,301.51,in_stock,2026-11-28T15:52:24Z
+INV-0627,SKU-0627,Industrial Material 0627,Consumables,SUP-0627,32.6,liters,94.9,151.8,281.63,critical,2026-12-02T22:43:08Z
+INV-0628,SKU-0628,Industrial Material 0628,Electronics,SUP-0628,204.6,bars,88.7,141.9,309.45,in_stock,2026-12-07T22:19:46Z
+INV-0629,SKU-0629,Industrial Material 0629,Polymers,SUP-0629,54.2,kg,106.7,170.7,270.62,critical,2026-12-10T23:47:26Z
+INV-0630,SKU-0630,Industrial Material 0630,Consumables,SUP-0630,129.7,kits,48.8,78.1,199.46,in_stock,2026-11-25T16:37:33Z
+INV-0631,SKU-0631,Industrial Material 0631,Raw Metals,SUP-0631,317.9,units,39.9,63.8,25.6,in_stock,2026-12-06T19:01:23Z
+INV-0632,SKU-0632,Industrial Material 0632,Raw Metals,SUP-0632,270.8,units,53.1,85.0,9.48,in_stock,2026-11-23T07:27:40Z
+INV-0633,SKU-0633,Industrial Material 0633,Raw Metals,SUP-0633,307.8,kg,67.1,107.4,262.51,in_stock,2026-12-10T22:19:21Z
+INV-0634,SKU-0634,Industrial Material 0634,Spare Parts,SUP-0634,347.5,kits,59.1,94.6,108.01,in_stock,2026-11-25T06:02:14Z
+INV-0635,SKU-0635,Industrial Material 0635,Electronics,SUP-0635,6.4,kits,82.6,132.2,173.03,critical,2026-11-17T01:35:41Z
+INV-0636,SKU-0636,Industrial Material 0636,Polymers,SUP-0636,22.9,units,74.1,118.6,17.96,critical,2026-11-30T22:19:27Z
+INV-0637,SKU-0637,Industrial Material 0637,Polymers,SUP-0637,552.7,bars,79.4,127.0,114.18,in_stock,2026-11-16T21:48:55Z
+INV-0638,SKU-0638,Industrial Material 0638,Raw Metals,SUP-0638,437.0,kits,72.1,115.4,185.37,in_stock,2026-11-24T00:51:01Z
+INV-0639,SKU-0639,Industrial Material 0639,Spare Parts,SUP-0639,92.2,bars,47.1,75.4,110.99,in_stock,2026-11-25T08:27:10Z
+INV-0640,SKU-0640,Industrial Material 0640,Polymers,SUP-0640,234.0,bars,48.0,76.8,214.01,in_stock,2026-12-12T12:39:11Z
+INV-0641,SKU-0641,Industrial Material 0641,Spare Parts,SUP-0641,426.6,kits,102.9,164.6,193.12,in_stock,2026-12-11T22:24:03Z
+INV-0642,SKU-0642,Industrial Material 0642,Electronics,SUP-0642,549.9,kg,116.1,185.8,119.95,in_stock,2026-12-11T12:06:22Z
+INV-0643,SKU-0643,Industrial Material 0643,Electronics,SUP-0643,228.3,kg,96.5,154.4,111.09,in_stock,2026-11-25T13:45:25Z
+INV-0644,SKU-0644,Industrial Material 0644,Polymers,SUP-0644,75.9,kits,29.9,47.8,149.6,in_stock,2026-12-02T21:31:54Z
+INV-0645,SKU-0645,Industrial Material 0645,Raw Metals,SUP-0645,506.7,liters,48.2,77.1,174.13,in_stock,2026-11-19T03:14:51Z
+INV-0646,SKU-0646,Industrial Material 0646,Polymers,SUP-0646,498.7,liters,91.1,145.8,249.57,in_stock,2026-12-03T09:39:44Z
+INV-0647,SKU-0647,Industrial Material 0647,Polymers,SUP-0647,444.3,kg,30.1,48.2,241.76,in_stock,2026-11-22T12:27:48Z
+INV-0648,SKU-0648,Industrial Material 0648,Spare Parts,SUP-0648,338.6,kg,108.1,173.0,52.57,in_stock,2026-11-22T12:39:49Z
+INV-0649,SKU-0649,Industrial Material 0649,Polymers,SUP-0649,88.9,units,94.9,151.8,112.44,low_stock,2026-11-15T13:04:47Z
+INV-0650,SKU-0650,Industrial Material 0650,Spare Parts,SUP-0650,90.2,kg,102.4,163.8,54.67,low_stock,2026-12-05T15:34:30Z
+INV-0651,SKU-0651,Industrial Material 0651,Spare Parts,SUP-0651,459.4,bars,55.3,88.5,22.91,in_stock,2026-11-30T04:28:22Z
+INV-0652,SKU-0652,Industrial Material 0652,Spare Parts,SUP-0652,250.0,units,44.0,70.4,46.59,in_stock,2026-11-18T05:43:53Z
+INV-0653,SKU-0653,Industrial Material 0653,Consumables,SUP-0653,31.9,kg,64.4,103.0,89.04,critical,2026-12-05T21:58:11Z
+INV-0654,SKU-0654,Industrial Material 0654,Consumables,SUP-0654,316.5,units,109.9,175.8,31.45,in_stock,2026-12-10T08:06:51Z
+INV-0655,SKU-0655,Industrial Material 0655,Spare Parts,SUP-0655,426.4,liters,109.3,174.9,181.24,in_stock,2026-12-07T20:42:11Z
+INV-0656,SKU-0656,Industrial Material 0656,Raw Metals,SUP-0656,379.6,bars,94.0,150.4,279.23,in_stock,2026-11-15T02:51:14Z
+INV-0657,SKU-0657,Industrial Material 0657,Raw Metals,SUP-0657,176.7,kg,94.4,151.0,14.68,in_stock,2026-12-06T07:37:22Z
+INV-0658,SKU-0658,Industrial Material 0658,Polymers,SUP-0658,148.3,kits,109.4,175.0,271.62,low_stock,2026-11-16T15:42:24Z
+INV-0659,SKU-0659,Industrial Material 0659,Polymers,SUP-0659,598.3,liters,95.9,153.4,182.94,in_stock,2026-11-22T20:54:09Z
+INV-0660,SKU-0660,Industrial Material 0660,Polymers,SUP-0660,202.0,liters,115.4,184.6,300.39,in_stock,2026-12-08T07:05:55Z
+INV-0661,SKU-0661,Industrial Material 0661,Polymers,SUP-0661,436.1,liters,82.7,132.3,305.8,in_stock,2026-12-07T06:18:19Z
+INV-0662,SKU-0662,Industrial Material 0662,Raw Metals,SUP-0662,99.2,kits,51.6,82.6,247.54,in_stock,2026-12-03T00:51:34Z
+INV-0663,SKU-0663,Industrial Material 0663,Consumables,SUP-0663,11.9,bars,112.3,179.7,229.25,critical,2026-11-18T19:47:11Z
+INV-0664,SKU-0664,Industrial Material 0664,Electronics,SUP-0664,256.4,units,55.5,88.8,39.23,in_stock,2026-11-21T12:13:29Z
+INV-0665,SKU-0665,Industrial Material 0665,Consumables,SUP-0665,306.0,kg,44.6,71.4,207.56,in_stock,2026-11-20T12:25:51Z
+INV-0666,SKU-0666,Industrial Material 0666,Polymers,SUP-0666,82.3,units,98.6,157.8,175.47,low_stock,2026-12-09T01:23:00Z
+INV-0667,SKU-0667,Industrial Material 0667,Raw Metals,SUP-0667,539.2,bars,68.5,109.6,77.77,in_stock,2026-12-01T18:42:40Z
+INV-0668,SKU-0668,Industrial Material 0668,Electronics,SUP-0668,69.1,liters,75.8,121.3,136.67,low_stock,2026-11-26T10:54:10Z
+INV-0669,SKU-0669,Industrial Material 0669,Polymers,SUP-0669,529.4,kits,77.3,123.7,280.35,in_stock,2026-11-25T07:29:50Z
+INV-0670,SKU-0670,Industrial Material 0670,Electronics,SUP-0670,127.7,kg,101.5,162.4,203.54,low_stock,2026-11-29T00:18:50Z
+INV-0671,SKU-0671,Industrial Material 0671,Electronics,SUP-0671,149.7,liters,83.9,134.2,219.08,in_stock,2026-11-14T21:21:40Z
+INV-0672,SKU-0672,Industrial Material 0672,Spare Parts,SUP-0672,490.1,bars,79.6,127.4,72.04,in_stock,2026-12-03T21:54:39Z
+INV-0673,SKU-0673,Industrial Material 0673,Raw Metals,SUP-0673,260.2,kg,51.6,82.6,90.69,in_stock,2026-11-15T03:32:19Z
+INV-0674,SKU-0674,Industrial Material 0674,Consumables,SUP-0674,258.5,kits,76.2,121.9,217.65,in_stock,2026-11-17T17:19:09Z
+INV-0675,SKU-0675,Industrial Material 0675,Electronics,SUP-0675,461.8,kits,109.4,175.0,114.69,in_stock,2026-11-21T17:25:03Z
+INV-0676,SKU-0676,Industrial Material 0676,Polymers,SUP-0676,528.3,kg,75.9,121.4,109.56,in_stock,2026-11-19T01:49:16Z
+INV-0677,SKU-0677,Industrial Material 0677,Polymers,SUP-0677,304.8,units,80.1,128.2,67.06,in_stock,2026-11-15T23:44:04Z
+INV-0678,SKU-0678,Industrial Material 0678,Consumables,SUP-0678,435.5,bars,31.8,50.9,217.28,in_stock,2026-12-07T09:42:04Z
+INV-0679,SKU-0679,Industrial Material 0679,Raw Metals,SUP-0679,575.0,liters,86.6,138.6,34.43,in_stock,2026-11-26T16:24:47Z
+INV-0680,SKU-0680,Industrial Material 0680,Raw Metals,SUP-0680,575.6,bars,117.4,187.8,30.64,in_stock,2026-12-03T16:23:19Z
+INV-0681,SKU-0681,Industrial Material 0681,Spare Parts,SUP-0681,229.3,units,53.1,85.0,154.81,in_stock,2026-12-12T15:47:32Z
+INV-0682,SKU-0682,Industrial Material 0682,Electronics,SUP-0682,98.3,bars,81.6,130.6,133.56,low_stock,2026-11-26T00:29:41Z
+INV-0683,SKU-0683,Industrial Material 0683,Electronics,SUP-0683,203.9,kg,80.6,129.0,296.07,in_stock,2026-12-09T20:37:16Z
+INV-0684,SKU-0684,Industrial Material 0684,Raw Metals,SUP-0684,415.5,kits,53.6,85.8,301.78,in_stock,2026-12-06T21:13:23Z
+INV-0685,SKU-0685,Industrial Material 0685,Spare Parts,SUP-0685,124.5,kits,83.3,133.3,178.4,low_stock,2026-11-30T04:20:58Z
+INV-0686,SKU-0686,Industrial Material 0686,Raw Metals,SUP-0686,369.0,kg,68.3,109.3,52.4,in_stock,2026-11-27T22:04:20Z
+INV-0687,SKU-0687,Industrial Material 0687,Consumables,SUP-0687,338.6,kg,73.7,117.9,100.38,in_stock,2026-11-18T04:30:41Z
+INV-0688,SKU-0688,Industrial Material 0688,Electronics,SUP-0688,331.6,kits,96.6,154.6,221.54,in_stock,2026-11-14T14:37:12Z
+INV-0689,SKU-0689,Industrial Material 0689,Raw Metals,SUP-0689,506.4,units,75.5,120.8,264.47,in_stock,2026-11-15T15:46:11Z
+INV-0690,SKU-0690,Industrial Material 0690,Spare Parts,SUP-0690,131.8,kits,55.0,88.0,293.56,in_stock,2026-12-11T13:57:08Z
+INV-0691,SKU-0691,Industrial Material 0691,Raw Metals,SUP-0691,428.3,bars,109.9,175.8,220.43,in_stock,2026-11-27T10:12:24Z
+INV-0692,SKU-0692,Industrial Material 0692,Polymers,SUP-0692,387.1,liters,21.3,34.1,316.89,in_stock,2026-12-10T05:30:39Z
+INV-0693,SKU-0693,Industrial Material 0693,Spare Parts,SUP-0693,545.0,bars,112.7,180.3,104.59,in_stock,2026-12-06T23:05:14Z
+INV-0694,SKU-0694,Industrial Material 0694,Consumables,SUP-0694,344.0,bars,81.7,130.7,232.57,in_stock,2026-11-28T13:17:42Z
+INV-0695,SKU-0695,Industrial Material 0695,Spare Parts,SUP-0695,275.2,units,64.0,102.4,55.47,in_stock,2026-11-17T01:59:23Z
+INV-0696,SKU-0696,Industrial Material 0696,Spare Parts,SUP-0696,544.0,kg,26.5,42.4,293.61,in_stock,2026-11-14T23:52:41Z
+INV-0697,SKU-0697,Industrial Material 0697,Spare Parts,SUP-0697,261.0,bars,57.5,92.0,187.74,in_stock,2026-11-25T16:40:09Z
+INV-0698,SKU-0698,Industrial Material 0698,Polymers,SUP-0698,510.0,liters,26.4,42.2,310.88,in_stock,2026-11-24T09:33:03Z
+INV-0699,SKU-0699,Industrial Material 0699,Raw Metals,SUP-0699,357.5,kg,119.4,191.0,247.01,in_stock,2026-12-01T18:16:37Z
+INV-0700,SKU-0700,Industrial Material 0700,Raw Metals,SUP-0700,313.8,bars,58.0,92.8,201.36,in_stock,2026-11-15T20:09:54Z
+INV-0701,SKU-0701,Industrial Material 0701,Polymers,SUP-0701,448.8,liters,68.5,109.6,33.99,in_stock,2026-12-09T11:06:39Z
+INV-0702,SKU-0702,Industrial Material 0702,Spare Parts,SUP-0702,271.0,bars,84.1,134.6,278.15,in_stock,2026-12-13T03:50:30Z
+INV-0703,SKU-0703,Industrial Material 0703,Electronics,SUP-0703,43.2,liters,68.5,109.6,115.55,low_stock,2026-12-05T04:29:32Z
+INV-0704,SKU-0704,Industrial Material 0704,Spare Parts,SUP-0704,37.8,bars,95.1,152.2,45.99,critical,2026-11-18T21:57:33Z
+INV-0705,SKU-0705,Industrial Material 0705,Raw Metals,SUP-0705,454.6,kg,103.5,165.6,280.97,in_stock,2026-12-02T17:11:55Z
+INV-0706,SKU-0706,Industrial Material 0706,Polymers,SUP-0706,534.7,liters,62.1,99.4,116.62,in_stock,2026-12-08T09:01:03Z
+INV-0707,SKU-0707,Industrial Material 0707,Polymers,SUP-0707,23.2,bars,69.0,110.4,232.82,critical,2026-12-09T22:16:22Z
+INV-0708,SKU-0708,Industrial Material 0708,Polymers,SUP-0708,163.8,kits,43.1,69.0,256.1,in_stock,2026-11-28T07:39:50Z
+INV-0709,SKU-0709,Industrial Material 0709,Electronics,SUP-0709,432.7,kg,29.9,47.8,135.86,in_stock,2026-12-04T06:32:49Z
+INV-0710,SKU-0710,Industrial Material 0710,Raw Metals,SUP-0710,44.8,bars,96.1,153.8,255.82,critical,2026-12-12T23:51:04Z
+INV-0711,SKU-0711,Industrial Material 0711,Polymers,SUP-0711,35.4,kits,55.1,88.2,224.88,low_stock,2026-12-10T15:44:03Z
+INV-0712,SKU-0712,Industrial Material 0712,Spare Parts,SUP-0712,67.4,units,77.2,123.5,98.19,low_stock,2026-11-25T03:01:02Z
+INV-0713,SKU-0713,Industrial Material 0713,Electronics,SUP-0713,220.7,kits,70.7,113.1,152.32,in_stock,2026-11-19T08:57:47Z
+INV-0714,SKU-0714,Industrial Material 0714,Raw Metals,SUP-0714,71.1,liters,94.2,150.7,173.3,low_stock,2026-12-08T14:30:53Z
+INV-0715,SKU-0715,Industrial Material 0715,Polymers,SUP-0715,452.6,liters,65.8,105.3,228.68,in_stock,2026-11-25T03:39:31Z
+INV-0716,SKU-0716,Industrial Material 0716,Consumables,SUP-0716,311.7,kits,47.0,75.2,14.47,in_stock,2026-12-09T15:39:23Z
+INV-0717,SKU-0717,Industrial Material 0717,Raw Metals,SUP-0717,192.0,kg,100.6,161.0,319.47,in_stock,2026-11-16T07:11:54Z
+INV-0718,SKU-0718,Industrial Material 0718,Raw Metals,SUP-0718,87.6,units,74.2,118.7,13.22,low_stock,2026-11-25T11:09:37Z
+INV-0719,SKU-0719,Industrial Material 0719,Raw Metals,SUP-0719,86.9,kg,45.1,72.2,90.09,in_stock,2026-11-24T20:43:05Z
+INV-0720,SKU-0720,Industrial Material 0720,Spare Parts,SUP-0720,575.1,units,86.8,138.9,192.02,in_stock,2026-12-01T18:48:46Z
+INV-0721,SKU-0721,Industrial Material 0721,Spare Parts,SUP-0721,80.3,liters,50.1,80.2,119.83,in_stock,2026-11-15T12:36:09Z
+INV-0722,SKU-0722,Industrial Material 0722,Spare Parts,SUP-0722,599.6,liters,101.1,161.8,130.82,in_stock,2026-11-25T14:37:41Z
+INV-0723,SKU-0723,Industrial Material 0723,Raw Metals,SUP-0723,390.7,bars,76.8,122.9,67.53,in_stock,2026-12-03T13:43:42Z
+INV-0724,SKU-0724,Industrial Material 0724,Consumables,SUP-0724,163.9,units,46.3,74.1,109.66,in_stock,2026-11-27T03:56:58Z
+INV-0725,SKU-0725,Industrial Material 0725,Consumables,SUP-0725,580.8,liters,27.4,43.8,250.63,in_stock,2026-11-17T03:46:32Z
+INV-0726,SKU-0726,Industrial Material 0726,Raw Metals,SUP-0726,389.6,bars,41.6,66.6,216.04,in_stock,2026-12-10T13:05:22Z
+INV-0727,SKU-0727,Industrial Material 0727,Spare Parts,SUP-0727,22.5,kits,80.8,129.3,114.92,critical,2026-12-02T17:46:09Z
+INV-0728,SKU-0728,Industrial Material 0728,Spare Parts,SUP-0728,111.6,bars,67.1,107.4,207.25,in_stock,2026-12-11T23:47:52Z
+INV-0729,SKU-0729,Industrial Material 0729,Raw Metals,SUP-0729,428.0,kg,52.0,83.2,253.56,in_stock,2026-11-15T16:33:20Z
+INV-0730,SKU-0730,Industrial Material 0730,Raw Metals,SUP-0730,154.5,kg,40.0,64.0,271.98,in_stock,2026-12-05T14:16:01Z
+INV-0731,SKU-0731,Industrial Material 0731,Spare Parts,SUP-0731,65.8,units,93.0,148.8,141.84,low_stock,2026-11-29T07:47:43Z
+INV-0732,SKU-0732,Industrial Material 0732,Raw Metals,SUP-0732,431.8,kg,100.1,160.2,185.82,in_stock,2026-11-28T05:38:30Z
+INV-0733,SKU-0733,Industrial Material 0733,Polymers,SUP-0733,163.1,bars,107.6,172.2,61.37,low_stock,2026-12-01T20:57:28Z
+INV-0734,SKU-0734,Industrial Material 0734,Spare Parts,SUP-0734,115.6,units,64.7,103.5,292.08,in_stock,2026-11-22T18:47:12Z
+INV-0735,SKU-0735,Industrial Material 0735,Raw Metals,SUP-0735,462.7,bars,33.1,53.0,210.65,in_stock,2026-11-17T16:39:40Z
+INV-0736,SKU-0736,Industrial Material 0736,Polymers,SUP-0736,17.7,units,96.1,153.8,127.49,critical,2026-11-24T08:07:29Z
+INV-0737,SKU-0737,Industrial Material 0737,Electronics,SUP-0737,185.5,liters,30.5,48.8,160.04,in_stock,2026-11-30T10:18:14Z
+INV-0738,SKU-0738,Industrial Material 0738,Polymers,SUP-0738,428.2,kits,78.3,125.3,108.97,in_stock,2026-12-09T08:03:15Z
+INV-0739,SKU-0739,Industrial Material 0739,Electronics,SUP-0739,573.2,liters,85.9,137.4,36.97,in_stock,2026-12-01T20:01:27Z
+INV-0740,SKU-0740,Industrial Material 0740,Spare Parts,SUP-0740,278.8,liters,95.4,152.6,85.53,in_stock,2026-12-05T13:10:33Z
+INV-0741,SKU-0741,Industrial Material 0741,Consumables,SUP-0741,479.0,liters,110.3,176.5,176.76,in_stock,2026-12-11T15:34:27Z
+INV-0742,SKU-0742,Industrial Material 0742,Polymers,SUP-0742,76.3,kits,117.8,188.5,274.89,low_stock,2026-11-17T14:10:22Z
+INV-0743,SKU-0743,Industrial Material 0743,Polymers,SUP-0743,296.3,units,47.4,75.8,247.11,in_stock,2026-12-03T12:11:10Z
+INV-0744,SKU-0744,Industrial Material 0744,Spare Parts,SUP-0744,415.5,liters,47.4,75.8,64.16,in_stock,2026-12-01T13:12:33Z
+INV-0745,SKU-0745,Industrial Material 0745,Consumables,SUP-0745,15.0,bars,34.2,54.7,17.73,critical,2026-12-12T23:25:24Z
+INV-0746,SKU-0746,Industrial Material 0746,Consumables,SUP-0746,557.6,kg,101.1,161.8,209.6,in_stock,2026-11-22T00:01:39Z
+INV-0747,SKU-0747,Industrial Material 0747,Electronics,SUP-0747,86.0,kits,64.4,103.0,116.48,low_stock,2026-11-19T09:08:16Z
+INV-0748,SKU-0748,Industrial Material 0748,Consumables,SUP-0748,368.1,liters,91.1,145.8,309.19,in_stock,2026-12-12T01:51:18Z
+INV-0749,SKU-0749,Industrial Material 0749,Consumables,SUP-0749,83.1,units,48.5,77.6,58.8,in_stock,2026-12-02T11:40:43Z
+INV-0750,SKU-0750,Industrial Material 0750,Electronics,SUP-0750,180.6,bars,54.9,87.8,276.28,in_stock,2026-12-06T07:25:39Z
+INV-0751,SKU-0751,Industrial Material 0751,Consumables,SUP-0751,148.2,kits,39.8,63.7,228.8,in_stock,2026-12-03T05:25:45Z
+INV-0752,SKU-0752,Industrial Material 0752,Consumables,SUP-0752,378.8,liters,44.6,71.4,306.16,in_stock,2026-12-08T17:46:17Z
+INV-0753,SKU-0753,Industrial Material 0753,Electronics,SUP-0753,81.6,kg,105.9,169.4,196.61,low_stock,2026-12-06T01:29:05Z
+INV-0754,SKU-0754,Industrial Material 0754,Consumables,SUP-0754,138.7,liters,71.1,113.8,250.72,in_stock,2026-11-21T01:20:52Z
+INV-0755,SKU-0755,Industrial Material 0755,Consumables,SUP-0755,22.2,kits,115.3,184.5,285.79,critical,2026-11-18T23:44:12Z
+INV-0756,SKU-0756,Industrial Material 0756,Electronics,SUP-0756,156.0,liters,35.1,56.2,43.82,in_stock,2026-12-10T23:30:03Z
+INV-0757,SKU-0757,Industrial Material 0757,Raw Metals,SUP-0757,351.4,kits,103.4,165.4,261.01,in_stock,2026-11-14T18:33:39Z
+INV-0758,SKU-0758,Industrial Material 0758,Raw Metals,SUP-0758,115.8,liters,102.6,164.2,154.04,low_stock,2026-11-26T13:12:35Z
+INV-0759,SKU-0759,Industrial Material 0759,Spare Parts,SUP-0759,582.2,bars,56.6,90.6,166.72,in_stock,2026-11-19T03:35:25Z
+INV-0760,SKU-0760,Industrial Material 0760,Raw Metals,SUP-0760,510.9,units,46.4,74.2,88.99,in_stock,2026-11-25T04:09:37Z
+INV-0761,SKU-0761,Industrial Material 0761,Polymers,SUP-0761,353.0,bars,65.8,105.3,53.35,in_stock,2026-11-30T09:45:42Z
+INV-0762,SKU-0762,Industrial Material 0762,Spare Parts,SUP-0762,35.3,kits,81.8,130.9,108.72,critical,2026-11-18T07:52:23Z
+INV-0763,SKU-0763,Industrial Material 0763,Consumables,SUP-0763,311.1,liters,84.0,134.4,96.41,in_stock,2026-12-08T08:17:51Z
+INV-0764,SKU-0764,Industrial Material 0764,Raw Metals,SUP-0764,345.0,bars,20.7,33.1,67.08,in_stock,2026-11-24T02:05:23Z
+INV-0765,SKU-0765,Industrial Material 0765,Polymers,SUP-0765,151.1,bars,77.7,124.3,220.46,in_stock,2026-12-06T03:48:47Z
+INV-0766,SKU-0766,Industrial Material 0766,Polymers,SUP-0766,470.1,bars,103.0,164.8,164.99,in_stock,2026-12-04T23:03:06Z
+INV-0767,SKU-0767,Industrial Material 0767,Consumables,SUP-0767,53.2,units,22.4,35.8,250.15,in_stock,2026-11-20T20:36:49Z
+INV-0768,SKU-0768,Industrial Material 0768,Spare Parts,SUP-0768,118.7,liters,55.6,89.0,68.88,in_stock,2026-11-21T18:55:28Z
+INV-0769,SKU-0769,Industrial Material 0769,Raw Metals,SUP-0769,244.2,liters,52.6,84.2,305.88,in_stock,2026-11-30T02:52:53Z
+INV-0770,SKU-0770,Industrial Material 0770,Raw Metals,SUP-0770,522.7,units,70.6,113.0,197.22,in_stock,2026-12-07T02:17:03Z
+INV-0771,SKU-0771,Industrial Material 0771,Polymers,SUP-0771,187.9,liters,72.7,116.3,288.23,in_stock,2026-11-15T11:54:05Z
+INV-0772,SKU-0772,Industrial Material 0772,Electronics,SUP-0772,567.1,kits,100.8,161.3,34.99,in_stock,2026-12-04T11:45:16Z
+INV-0773,SKU-0773,Industrial Material 0773,Polymers,SUP-0773,527.0,kg,34.9,55.8,251.85,in_stock,2026-12-10T22:19:07Z
+INV-0774,SKU-0774,Industrial Material 0774,Spare Parts,SUP-0774,151.9,liters,116.1,185.8,140.78,low_stock,2026-11-27T14:55:02Z
+INV-0775,SKU-0775,Industrial Material 0775,Electronics,SUP-0775,211.4,liters,86.1,137.8,94.5,in_stock,2026-12-04T15:27:29Z
+INV-0776,SKU-0776,Industrial Material 0776,Spare Parts,SUP-0776,226.4,kg,109.1,174.6,171.48,in_stock,2026-11-17T03:33:59Z
+INV-0777,SKU-0777,Industrial Material 0777,Raw Metals,SUP-0777,499.4,bars,72.5,116.0,266.73,in_stock,2026-11-26T02:01:21Z
+INV-0778,SKU-0778,Industrial Material 0778,Polymers,SUP-0778,172.8,kg,70.1,112.2,53.72,in_stock,2026-12-01T22:40:03Z
+INV-0779,SKU-0779,Industrial Material 0779,Electronics,SUP-0779,481.1,units,69.4,111.0,108.34,in_stock,2026-12-06T13:20:34Z
+INV-0780,SKU-0780,Industrial Material 0780,Polymers,SUP-0780,419.0,units,87.3,139.7,64.55,in_stock,2026-11-22T11:42:05Z
+INV-0781,SKU-0781,Industrial Material 0781,Spare Parts,SUP-0781,14.5,kg,105.4,168.6,143.32,critical,2026-12-10T20:22:45Z
+INV-0782,SKU-0782,Industrial Material 0782,Raw Metals,SUP-0782,71.1,kg,50.2,80.3,318.93,low_stock,2026-11-23T13:43:13Z
+INV-0783,SKU-0783,Industrial Material 0783,Polymers,SUP-0783,105.7,liters,34.3,54.9,113.57,in_stock,2026-12-11T22:59:41Z
+INV-0784,SKU-0784,Industrial Material 0784,Electronics,SUP-0784,544.2,kits,89.6,143.4,30.66,in_stock,2026-12-07T19:13:53Z
+INV-0785,SKU-0785,Industrial Material 0785,Electronics,SUP-0785,66.0,bars,71.7,114.7,32.02,low_stock,2026-12-01T22:36:39Z
+INV-0786,SKU-0786,Industrial Material 0786,Raw Metals,SUP-0786,40.4,kg,75.6,121.0,71.94,critical,2026-11-17T12:58:25Z
+INV-0787,SKU-0787,Industrial Material 0787,Raw Metals,SUP-0787,553.3,kg,38.7,61.9,193.26,in_stock,2026-11-26T00:26:57Z
+INV-0788,SKU-0788,Industrial Material 0788,Consumables,SUP-0788,437.5,kits,101.4,162.2,82.16,in_stock,2026-11-27T13:07:35Z
+INV-0789,SKU-0789,Industrial Material 0789,Consumables,SUP-0789,402.0,liters,110.1,176.2,316.61,in_stock,2026-12-11T12:53:17Z
+INV-0790,SKU-0790,Industrial Material 0790,Polymers,SUP-0790,410.7,units,49.4,79.0,299.27,in_stock,2026-11-19T02:50:38Z
+INV-0791,SKU-0791,Industrial Material 0791,Raw Metals,SUP-0791,449.0,bars,94.4,151.0,68.85,in_stock,2026-11-26T21:48:30Z
+INV-0792,SKU-0792,Industrial Material 0792,Raw Metals,SUP-0792,112.0,units,98.1,157.0,266.71,low_stock,2026-11-15T08:02:11Z
+INV-0793,SKU-0793,Industrial Material 0793,Electronics,SUP-0793,327.6,liters,75.5,120.8,261.51,in_stock,2026-12-04T14:27:06Z
+INV-0794,SKU-0794,Industrial Material 0794,Spare Parts,SUP-0794,205.8,units,101.0,161.6,176.96,in_stock,2026-12-02T00:47:30Z
+INV-0795,SKU-0795,Industrial Material 0795,Polymers,SUP-0795,548.6,liters,81.4,130.2,239.7,in_stock,2026-12-11T10:55:20Z
+INV-0796,SKU-0796,Industrial Material 0796,Consumables,SUP-0796,339.2,kg,80.3,128.5,253.92,in_stock,2026-11-15T09:46:54Z
+INV-0797,SKU-0797,Industrial Material 0797,Raw Metals,SUP-0797,80.8,units,96.5,154.4,282.57,low_stock,2026-11-17T11:30:49Z
+INV-0798,SKU-0798,Industrial Material 0798,Electronics,SUP-0798,422.2,units,117.6,188.2,233.73,in_stock,2026-11-21T10:42:08Z
+INV-0799,SKU-0799,Industrial Material 0799,Consumables,SUP-0799,208.4,units,52.7,84.3,319.9,in_stock,2026-11-14T09:17:16Z
+INV-0800,SKU-0800,Industrial Material 0800,Polymers,SUP-0800,447.4,liters,98.0,156.8,161.42,in_stock,2026-12-10T15:12:07Z
+INV-0801,SKU-0801,Industrial Material 0801,Spare Parts,SUP-0801,59.0,bars,68.6,109.8,276.2,low_stock,2026-11-25T14:48:52Z
+INV-0802,SKU-0802,Industrial Material 0802,Polymers,SUP-0802,332.6,liters,118.3,189.3,35.44,in_stock,2026-11-17T00:29:04Z
+INV-0803,SKU-0803,Industrial Material 0803,Consumables,SUP-0803,338.3,liters,22.1,35.4,266.57,in_stock,2026-11-19T02:23:46Z
+INV-0804,SKU-0804,Industrial Material 0804,Raw Metals,SUP-0804,128.7,units,57.9,92.6,13.52,in_stock,2026-11-20T23:56:48Z
+INV-0805,SKU-0805,Industrial Material 0805,Consumables,SUP-0805,432.9,kits,29.9,47.8,267.53,in_stock,2026-12-09T02:05:09Z
+INV-0806,SKU-0806,Industrial Material 0806,Consumables,SUP-0806,475.7,bars,101.2,161.9,77.33,in_stock,2026-11-14T10:56:05Z
+INV-0807,SKU-0807,Industrial Material 0807,Raw Metals,SUP-0807,159.4,kits,86.3,138.1,64.23,in_stock,2026-12-13T06:32:04Z
+INV-0808,SKU-0808,Industrial Material 0808,Consumables,SUP-0808,144.0,liters,98.2,157.1,23.99,low_stock,2026-11-18T14:02:07Z
+INV-0809,SKU-0809,Industrial Material 0809,Spare Parts,SUP-0809,186.7,kits,52.3,83.7,113.46,in_stock,2026-12-02T13:12:08Z
+INV-0810,SKU-0810,Industrial Material 0810,Polymers,SUP-0810,82.1,liters,113.0,180.8,268.44,low_stock,2026-11-20T06:38:41Z
+INV-0811,SKU-0811,Industrial Material 0811,Electronics,SUP-0811,337.3,units,100.6,161.0,12.69,in_stock,2026-12-04T17:16:05Z
+INV-0812,SKU-0812,Industrial Material 0812,Raw Metals,SUP-0812,212.4,liters,106.3,170.1,229.88,in_stock,2026-11-22T09:23:29Z
+INV-0813,SKU-0813,Industrial Material 0813,Consumables,SUP-0813,106.3,kits,30.7,49.1,41.19,in_stock,2026-12-04T09:29:08Z
+INV-0814,SKU-0814,Industrial Material 0814,Polymers,SUP-0814,478.9,units,71.3,114.1,103.62,in_stock,2026-11-27T09:45:45Z
+INV-0815,SKU-0815,Industrial Material 0815,Raw Metals,SUP-0815,583.3,kits,49.6,79.4,24.19,in_stock,2026-12-06T18:09:15Z
+INV-0816,SKU-0816,Industrial Material 0816,Spare Parts,SUP-0816,52.1,bars,54.5,87.2,295.62,low_stock,2026-11-27T14:47:03Z
+INV-0817,SKU-0817,Industrial Material 0817,Electronics,SUP-0817,578.8,bars,78.0,124.8,53.54,in_stock,2026-11-18T01:09:29Z
+INV-0818,SKU-0818,Industrial Material 0818,Polymers,SUP-0818,524.3,kits,44.6,71.4,124.73,in_stock,2026-11-21T03:06:00Z
+INV-0819,SKU-0819,Industrial Material 0819,Raw Metals,SUP-0819,71.1,bars,105.0,168.0,32.78,low_stock,2026-11-14T11:09:07Z
+INV-0820,SKU-0820,Industrial Material 0820,Spare Parts,SUP-0820,263.0,kits,51.7,82.7,308.61,in_stock,2026-11-29T05:00:39Z
+INV-0821,SKU-0821,Industrial Material 0821,Spare Parts,SUP-0821,423.9,kits,78.2,125.1,262.05,in_stock,2026-12-06T18:38:03Z
+INV-0822,SKU-0822,Industrial Material 0822,Spare Parts,SUP-0822,119.6,units,30.3,48.5,151.73,in_stock,2026-12-07T23:43:25Z
+INV-0823,SKU-0823,Industrial Material 0823,Polymers,SUP-0823,303.3,bars,49.2,78.7,191.49,in_stock,2026-11-30T10:24:35Z
+INV-0824,SKU-0824,Industrial Material 0824,Polymers,SUP-0824,557.6,liters,57.6,92.2,202.08,in_stock,2026-12-08T15:39:24Z
+INV-0825,SKU-0825,Industrial Material 0825,Polymers,SUP-0825,290.6,liters,21.0,33.6,292.23,in_stock,2026-12-12T00:46:44Z
+INV-0826,SKU-0826,Industrial Material 0826,Electronics,SUP-0826,386.5,kg,79.2,126.7,15.19,in_stock,2026-11-26T04:52:36Z
+INV-0827,SKU-0827,Industrial Material 0827,Consumables,SUP-0827,300.6,kg,96.9,155.0,57.39,in_stock,2026-12-11T15:06:25Z
+INV-0828,SKU-0828,Industrial Material 0828,Polymers,SUP-0828,26.8,liters,86.0,137.6,243.52,critical,2026-12-04T22:29:38Z
+INV-0829,SKU-0829,Industrial Material 0829,Consumables,SUP-0829,598.2,kg,66.9,107.0,52.5,in_stock,2026-11-27T21:33:27Z
+INV-0830,SKU-0830,Industrial Material 0830,Polymers,SUP-0830,16.7,units,50.2,80.3,100.08,critical,2026-11-19T11:13:35Z
+INV-0831,SKU-0831,Industrial Material 0831,Spare Parts,SUP-0831,27.6,bars,101.2,161.9,13.37,critical,2026-12-08T05:33:02Z
+INV-0832,SKU-0832,Industrial Material 0832,Spare Parts,SUP-0832,21.8,kg,109.3,174.9,66.33,critical,2026-12-02T17:00:53Z
+INV-0833,SKU-0833,Industrial Material 0833,Consumables,SUP-0833,150.3,liters,90.2,144.3,269.68,in_stock,2026-11-27T12:45:59Z
+INV-0834,SKU-0834,Industrial Material 0834,Consumables,SUP-0834,380.3,kits,118.7,189.9,131.63,in_stock,2026-12-06T21:05:22Z
+INV-0835,SKU-0835,Industrial Material 0835,Raw Metals,SUP-0835,398.3,units,63.7,101.9,169.56,in_stock,2026-12-01T09:02:50Z
+INV-0836,SKU-0836,Industrial Material 0836,Electronics,SUP-0836,336.6,units,50.8,81.3,250.05,in_stock,2026-12-03T02:39:28Z
+INV-0837,SKU-0837,Industrial Material 0837,Raw Metals,SUP-0837,211.5,kits,94.9,151.8,59.34,in_stock,2026-11-29T19:09:53Z
+INV-0838,SKU-0838,Industrial Material 0838,Raw Metals,SUP-0838,288.5,liters,51.6,82.6,16.63,in_stock,2026-11-29T20:44:46Z
+INV-0839,SKU-0839,Industrial Material 0839,Electronics,SUP-0839,188.2,liters,96.6,154.6,216.27,in_stock,2026-11-25T04:59:07Z
+INV-0840,SKU-0840,Industrial Material 0840,Consumables,SUP-0840,82.0,bars,55.3,88.5,17.24,low_stock,2026-11-27T05:08:44Z
+INV-0841,SKU-0841,Industrial Material 0841,Spare Parts,SUP-0841,599.0,units,52.0,83.2,252.18,in_stock,2026-11-24T16:21:38Z
+INV-0842,SKU-0842,Industrial Material 0842,Spare Parts,SUP-0842,598.6,kg,51.7,82.7,205.75,in_stock,2026-11-17T01:37:17Z
+INV-0843,SKU-0843,Industrial Material 0843,Raw Metals,SUP-0843,522.7,bars,78.8,126.1,159.95,in_stock,2026-11-21T15:17:43Z
+INV-0844,SKU-0844,Industrial Material 0844,Raw Metals,SUP-0844,569.8,kg,25.9,41.4,236.23,in_stock,2026-12-01T09:25:17Z
+INV-0845,SKU-0845,Industrial Material 0845,Consumables,SUP-0845,173.8,liters,113.1,181.0,157.54,low_stock,2026-11-17T00:23:43Z
+INV-0846,SKU-0846,Industrial Material 0846,Spare Parts,SUP-0846,5.7,kg,113.2,181.1,315.72,critical,2026-11-29T09:18:55Z
+INV-0847,SKU-0847,Industrial Material 0847,Polymers,SUP-0847,156.2,kg,103.9,166.2,289.72,low_stock,2026-12-08T00:06:04Z
+INV-0848,SKU-0848,Industrial Material 0848,Electronics,SUP-0848,466.6,bars,36.0,57.6,179.28,in_stock,2026-11-28T00:53:45Z
+INV-0849,SKU-0849,Industrial Material 0849,Spare Parts,SUP-0849,566.2,kg,118.3,189.3,32.25,in_stock,2026-12-12T03:46:57Z
+INV-0850,SKU-0850,Industrial Material 0850,Electronics,SUP-0850,220.8,bars,85.7,137.1,171.16,in_stock,2026-11-14T09:17:57Z
+INV-0851,SKU-0851,Industrial Material 0851,Electronics,SUP-0851,427.3,bars,24.5,39.2,29.48,in_stock,2026-11-29T19:31:29Z
+INV-0852,SKU-0852,Industrial Material 0852,Spare Parts,SUP-0852,28.8,liters,77.9,124.6,92.91,critical,2026-11-30T16:04:43Z
+INV-0853,SKU-0853,Industrial Material 0853,Raw Metals,SUP-0853,418.2,kits,86.8,138.9,16.58,in_stock,2026-12-05T21:53:17Z
+INV-0854,SKU-0854,Industrial Material 0854,Polymers,SUP-0854,305.0,bars,29.4,47.0,84.75,in_stock,2026-11-30T22:47:24Z
+INV-0855,SKU-0855,Industrial Material 0855,Polymers,SUP-0855,405.8,bars,83.0,132.8,62.32,in_stock,2026-11-24T07:32:35Z
+INV-0856,SKU-0856,Industrial Material 0856,Consumables,SUP-0856,367.6,kg,34.7,55.5,248.55,in_stock,2026-11-19T12:21:17Z
+INV-0857,SKU-0857,Industrial Material 0857,Electronics,SUP-0857,221.5,kg,81.4,130.2,230.05,in_stock,2026-11-21T20:04:02Z
+INV-0858,SKU-0858,Industrial Material 0858,Raw Metals,SUP-0858,67.3,bars,84.9,135.8,25.86,low_stock,2026-12-04T10:36:25Z
+INV-0859,SKU-0859,Industrial Material 0859,Raw Metals,SUP-0859,503.5,kg,91.3,146.1,161.93,in_stock,2026-11-30T19:07:53Z
+INV-0860,SKU-0860,Industrial Material 0860,Raw Metals,SUP-0860,359.1,bars,40.9,65.4,24.05,in_stock,2026-11-24T19:31:35Z
+INV-0861,SKU-0861,Industrial Material 0861,Electronics,SUP-0861,49.6,bars,49.9,79.8,153.87,low_stock,2026-12-06T08:57:39Z
+INV-0862,SKU-0862,Industrial Material 0862,Raw Metals,SUP-0862,529.0,kg,29.3,46.9,32.99,in_stock,2026-12-07T11:49:56Z
+INV-0863,SKU-0863,Industrial Material 0863,Spare Parts,SUP-0863,323.3,units,110.8,177.3,121.17,in_stock,2026-11-21T04:11:35Z
+INV-0864,SKU-0864,Industrial Material 0864,Electronics,SUP-0864,498.3,units,111.1,177.8,139.92,in_stock,2026-12-12T14:44:30Z
+INV-0865,SKU-0865,Industrial Material 0865,Raw Metals,SUP-0865,551.0,kits,21.8,34.9,75.32,in_stock,2026-11-15T05:08:46Z
+INV-0866,SKU-0866,Industrial Material 0866,Raw Metals,SUP-0866,428.2,kits,83.7,133.9,110.12,in_stock,2026-11-14T09:23:42Z
+INV-0867,SKU-0867,Industrial Material 0867,Electronics,SUP-0867,339.9,liters,90.6,145.0,208.08,in_stock,2026-11-16T19:08:04Z
+INV-0868,SKU-0868,Industrial Material 0868,Spare Parts,SUP-0868,283.1,kits,97.8,156.5,70.11,in_stock,2026-12-05T20:25:07Z
+INV-0869,SKU-0869,Industrial Material 0869,Polymers,SUP-0869,403.5,units,109.1,174.6,104.75,in_stock,2026-11-22T05:02:18Z
+INV-0870,SKU-0870,Industrial Material 0870,Electronics,SUP-0870,138.2,bars,27.5,44.0,309.85,in_stock,2026-11-29T15:20:21Z
+INV-0871,SKU-0871,Industrial Material 0871,Raw Metals,SUP-0871,85.3,liters,99.8,159.7,290.48,low_stock,2026-12-10T10:13:30Z
+INV-0872,SKU-0872,Industrial Material 0872,Consumables,SUP-0872,366.6,units,76.2,121.9,187.04,in_stock,2026-12-07T06:17:54Z
+INV-0873,SKU-0873,Industrial Material 0873,Spare Parts,SUP-0873,267.6,units,32.1,51.4,221.64,in_stock,2026-12-10T19:02:21Z
+INV-0874,SKU-0874,Industrial Material 0874,Consumables,SUP-0874,262.5,kits,64.5,103.2,259.4,in_stock,2026-11-29T19:16:23Z
+INV-0875,SKU-0875,Industrial Material 0875,Raw Metals,SUP-0875,89.0,kg,96.4,154.2,27.42,low_stock,2026-11-22T20:33:58Z
+INV-0876,SKU-0876,Industrial Material 0876,Polymers,SUP-0876,297.4,units,38.4,61.4,248.14,in_stock,2026-11-19T06:44:04Z
+INV-0877,SKU-0877,Industrial Material 0877,Consumables,SUP-0877,557.4,liters,23.1,37.0,22.67,in_stock,2026-12-08T06:41:57Z
+INV-0878,SKU-0878,Industrial Material 0878,Consumables,SUP-0878,270.6,kg,91.1,145.8,306.23,in_stock,2026-11-30T13:24:42Z
+INV-0879,SKU-0879,Industrial Material 0879,Electronics,SUP-0879,423.7,kits,94.0,150.4,285.59,in_stock,2026-11-16T14:00:13Z
+INV-0880,SKU-0880,Industrial Material 0880,Polymers,SUP-0880,18.9,kg,45.3,72.5,300.28,critical,2026-12-02T06:48:05Z
+INV-0881,SKU-0881,Industrial Material 0881,Consumables,SUP-0881,163.8,units,60.4,96.6,312.36,in_stock,2026-11-14T23:01:04Z
+INV-0882,SKU-0882,Industrial Material 0882,Consumables,SUP-0882,68.7,units,66.5,106.4,160.32,low_stock,2026-12-04T15:11:51Z
+INV-0883,SKU-0883,Industrial Material 0883,Spare Parts,SUP-0883,257.5,kits,31.5,50.4,78.03,in_stock,2026-12-01T14:12:17Z
+INV-0884,SKU-0884,Industrial Material 0884,Electronics,SUP-0884,425.0,bars,109.7,175.5,267.19,in_stock,2026-12-09T22:15:22Z
+INV-0885,SKU-0885,Industrial Material 0885,Consumables,SUP-0885,222.8,kg,77.0,123.2,46.09,in_stock,2026-12-13T04:42:04Z
+INV-0886,SKU-0886,Industrial Material 0886,Electronics,SUP-0886,160.8,kg,85.3,136.5,194.29,in_stock,2026-12-11T15:59:31Z
+INV-0887,SKU-0887,Industrial Material 0887,Spare Parts,SUP-0887,443.5,kg,77.3,123.7,118.68,in_stock,2026-12-05T00:57:01Z
+INV-0888,SKU-0888,Industrial Material 0888,Polymers,SUP-0888,393.5,liters,59.7,95.5,144.66,in_stock,2026-12-07T19:39:19Z
+INV-0889,SKU-0889,Industrial Material 0889,Polymers,SUP-0889,456.3,bars,26.7,42.7,288.7,in_stock,2026-12-13T01:23:37Z
+INV-0890,SKU-0890,Industrial Material 0890,Electronics,SUP-0890,150.3,liters,96.7,154.7,174.97,low_stock,2026-12-03T18:27:34Z
+INV-0891,SKU-0891,Industrial Material 0891,Spare Parts,SUP-0891,516.9,bars,94.7,151.5,22.26,in_stock,2026-12-06T02:31:46Z
+INV-0892,SKU-0892,Industrial Material 0892,Spare Parts,SUP-0892,444.5,kg,80.7,129.1,304.49,in_stock,2026-12-03T02:56:26Z
+INV-0893,SKU-0893,Industrial Material 0893,Consumables,SUP-0893,331.9,units,115.2,184.3,254.88,in_stock,2026-12-01T00:04:22Z
+INV-0894,SKU-0894,Industrial Material 0894,Raw Metals,SUP-0894,164.9,units,113.6,181.8,18.73,low_stock,2026-11-23T09:26:18Z
+INV-0895,SKU-0895,Industrial Material 0895,Raw Metals,SUP-0895,471.2,kg,72.4,115.8,173.07,in_stock,2026-11-21T00:38:48Z
+INV-0896,SKU-0896,Industrial Material 0896,Electronics,SUP-0896,457.7,kg,72.4,115.8,73.31,in_stock,2026-12-01T17:33:06Z
+INV-0897,SKU-0897,Industrial Material 0897,Polymers,SUP-0897,468.2,kits,61.0,97.6,204.06,in_stock,2026-11-28T01:21:06Z
+INV-0898,SKU-0898,Industrial Material 0898,Consumables,SUP-0898,50.6,kg,57.7,92.3,112.5,low_stock,2026-11-16T20:57:56Z
+INV-0899,SKU-0899,Industrial Material 0899,Polymers,SUP-0899,261.1,kg,41.7,66.7,292.33,in_stock,2026-12-01T22:25:53Z
+INV-0900,SKU-0900,Industrial Material 0900,Consumables,SUP-0900,346.2,kg,59.9,95.8,18.06,in_stock,2026-12-12T02:38:34Z
+INV-0901,SKU-0901,Industrial Material 0901,Spare Parts,SUP-0901,368.5,kits,46.4,74.2,189.66,in_stock,2026-11-16T05:51:01Z
+INV-0902,SKU-0902,Industrial Material 0902,Consumables,SUP-0902,475.4,kg,30.7,49.1,307.49,in_stock,2026-12-02T09:36:22Z
+INV-0903,SKU-0903,Industrial Material 0903,Electronics,SUP-0903,20.8,units,92.2,147.5,224.06,critical,2026-12-01T23:33:28Z
+INV-0904,SKU-0904,Industrial Material 0904,Electronics,SUP-0904,359.2,kg,69.7,111.5,27.9,in_stock,2026-11-28T18:13:06Z
+INV-0905,SKU-0905,Industrial Material 0905,Raw Metals,SUP-0905,357.8,kits,92.7,148.3,85.14,in_stock,2026-11-19T08:05:16Z
+INV-0906,SKU-0906,Industrial Material 0906,Spare Parts,SUP-0906,522.4,kits,73.4,117.4,265.05,in_stock,2026-12-01T09:33:10Z
+INV-0907,SKU-0907,Industrial Material 0907,Polymers,SUP-0907,113.0,kg,91.0,145.6,174.49,low_stock,2026-11-26T19:15:44Z
+INV-0908,SKU-0908,Industrial Material 0908,Raw Metals,SUP-0908,150.7,units,118.7,189.9,270.98,low_stock,2026-11-14T09:51:35Z
+INV-0909,SKU-0909,Industrial Material 0909,Raw Metals,SUP-0909,561.4,kits,27.0,43.2,127.74,in_stock,2026-11-21T00:27:17Z
+INV-0910,SKU-0910,Industrial Material 0910,Polymers,SUP-0910,379.9,kits,74.5,119.2,208.54,in_stock,2026-11-29T05:10:50Z
+INV-0911,SKU-0911,Industrial Material 0911,Polymers,SUP-0911,586.6,kits,21.8,34.9,206.95,in_stock,2026-11-29T20:20:35Z
+INV-0912,SKU-0912,Industrial Material 0912,Consumables,SUP-0912,262.3,bars,114.9,183.8,158.01,in_stock,2026-12-09T01:06:20Z
+INV-0913,SKU-0913,Industrial Material 0913,Raw Metals,SUP-0913,388.0,kits,38.9,62.2,172.83,in_stock,2026-11-16T20:05:59Z
+INV-0914,SKU-0914,Industrial Material 0914,Polymers,SUP-0914,445.5,kg,89.7,143.5,217.85,in_stock,2026-11-23T14:29:02Z
+INV-0915,SKU-0915,Industrial Material 0915,Spare Parts,SUP-0915,398.7,kg,118.4,189.4,55.22,in_stock,2026-11-21T15:07:02Z
+INV-0916,SKU-0916,Industrial Material 0916,Consumables,SUP-0916,64.6,units,55.7,89.1,65.89,low_stock,2026-12-05T21:14:17Z
+INV-0917,SKU-0917,Industrial Material 0917,Polymers,SUP-0917,276.2,liters,47.1,75.4,26.97,in_stock,2026-12-04T20:52:21Z
+INV-0918,SKU-0918,Industrial Material 0918,Spare Parts,SUP-0918,221.5,kits,61.5,98.4,46.11,in_stock,2026-11-25T08:29:24Z
+INV-0919,SKU-0919,Industrial Material 0919,Consumables,SUP-0919,34.9,bars,71.3,114.1,106.02,critical,2026-12-06T15:34:44Z
+INV-0920,SKU-0920,Industrial Material 0920,Consumables,SUP-0920,45.6,bars,96.4,154.2,180.48,critical,2026-11-25T16:18:14Z
+INV-0921,SKU-0921,Industrial Material 0921,Consumables,SUP-0921,524.6,kg,82.7,132.3,43.02,in_stock,2026-11-23T02:33:26Z
+INV-0922,SKU-0922,Industrial Material 0922,Electronics,SUP-0922,597.4,liters,86.0,137.6,47.61,in_stock,2026-12-02T12:36:17Z
+INV-0923,SKU-0923,Industrial Material 0923,Polymers,SUP-0923,245.1,bars,55.2,88.3,202.64,in_stock,2026-12-10T22:14:42Z
+INV-0924,SKU-0924,Industrial Material 0924,Electronics,SUP-0924,271.2,kits,41.1,65.8,156.38,in_stock,2026-12-10T23:07:27Z
+INV-0925,SKU-0925,Industrial Material 0925,Consumables,SUP-0925,398.3,liters,60.8,97.3,200.15,in_stock,2026-11-23T16:46:07Z
+INV-0926,SKU-0926,Industrial Material 0926,Electronics,SUP-0926,557.2,liters,62.9,100.6,234.98,in_stock,2026-12-01T14:02:13Z
+INV-0927,SKU-0927,Industrial Material 0927,Polymers,SUP-0927,129.8,kits,61.1,97.8,19.49,in_stock,2026-11-21T13:21:17Z
+INV-0928,SKU-0928,Industrial Material 0928,Raw Metals,SUP-0928,181.4,kg,31.3,50.1,39.88,in_stock,2026-12-10T05:18:57Z
+INV-0929,SKU-0929,Industrial Material 0929,Consumables,SUP-0929,559.4,units,22.2,35.5,206.91,in_stock,2026-11-20T16:17:50Z
+INV-0930,SKU-0930,Industrial Material 0930,Consumables,SUP-0930,126.4,units,118.7,189.9,276.95,low_stock,2026-11-28T16:29:31Z
+INV-0931,SKU-0931,Industrial Material 0931,Electronics,SUP-0931,316.3,bars,47.6,76.2,237.93,in_stock,2026-11-30T08:48:11Z
+INV-0932,SKU-0932,Industrial Material 0932,Consumables,SUP-0932,179.3,kits,70.0,112.0,282.37,in_stock,2026-12-10T16:28:08Z
+INV-0933,SKU-0933,Industrial Material 0933,Spare Parts,SUP-0933,164.9,units,119.5,191.2,270.89,low_stock,2026-12-09T23:44:36Z
+INV-0934,SKU-0934,Industrial Material 0934,Raw Metals,SUP-0934,50.7,kits,86.6,138.6,147.44,critical,2026-12-08T23:25:12Z
+INV-0935,SKU-0935,Industrial Material 0935,Spare Parts,SUP-0935,569.6,bars,85.2,136.3,245.03,in_stock,2026-11-15T06:13:41Z
+INV-0936,SKU-0936,Industrial Material 0936,Raw Metals,SUP-0936,224.9,bars,40.3,64.5,258.05,in_stock,2026-12-03T10:08:25Z
+INV-0937,SKU-0937,Industrial Material 0937,Raw Metals,SUP-0937,180.4,kits,112.9,180.6,206.76,low_stock,2026-12-11T12:41:00Z
+INV-0938,SKU-0938,Industrial Material 0938,Electronics,SUP-0938,22.7,units,103.5,165.6,137.8,critical,2026-11-15T04:23:12Z
+INV-0939,SKU-0939,Industrial Material 0939,Polymers,SUP-0939,35.9,bars,100.5,160.8,157.89,critical,2026-11-16T22:14:26Z
+INV-0940,SKU-0940,Industrial Material 0940,Electronics,SUP-0940,455.8,units,107.9,172.6,50.55,in_stock,2026-11-22T14:29:10Z
+INV-0941,SKU-0941,Industrial Material 0941,Spare Parts,SUP-0941,208.5,units,80.8,129.3,162.72,in_stock,2026-11-28T02:23:20Z
+INV-0942,SKU-0942,Industrial Material 0942,Polymers,SUP-0942,387.0,liters,86.9,139.0,121.22,in_stock,2026-11-18T21:46:04Z
+INV-0943,SKU-0943,Industrial Material 0943,Polymers,SUP-0943,573.2,units,67.2,107.5,25.8,in_stock,2026-12-11T17:23:49Z
+INV-0944,SKU-0944,Industrial Material 0944,Polymers,SUP-0944,254.4,kits,111.3,178.1,144.86,in_stock,2026-12-06T20:56:32Z
+INV-0945,SKU-0945,Industrial Material 0945,Consumables,SUP-0945,143.1,kg,48.2,77.1,92.37,in_stock,2026-11-18T13:29:21Z
+INV-0946,SKU-0946,Industrial Material 0946,Spare Parts,SUP-0946,562.8,kg,80.9,129.4,282.13,in_stock,2026-12-08T22:34:44Z
+INV-0947,SKU-0947,Industrial Material 0947,Electronics,SUP-0947,574.8,bars,80.7,129.1,203.8,in_stock,2026-11-25T13:27:11Z
+INV-0948,SKU-0948,Industrial Material 0948,Raw Metals,SUP-0948,585.4,units,92.6,148.2,47.45,in_stock,2026-11-25T17:02:12Z
+INV-0949,SKU-0949,Industrial Material 0949,Spare Parts,SUP-0949,189.1,bars,37.9,60.6,191.56,in_stock,2026-12-02T03:10:54Z
+INV-0950,SKU-0950,Industrial Material 0950,Consumables,SUP-0950,3.5,kits,94.2,150.7,237.12,critical,2026-12-04T05:54:10Z
+INV-0951,SKU-0951,Industrial Material 0951,Raw Metals,SUP-0951,279.8,liters,42.1,67.4,305.65,in_stock,2026-12-09T12:34:22Z
+INV-0952,SKU-0952,Industrial Material 0952,Spare Parts,SUP-0952,84.0,units,54.6,87.4,93.72,low_stock,2026-12-09T18:31:04Z
+INV-0953,SKU-0953,Industrial Material 0953,Spare Parts,SUP-0953,57.0,kg,40.7,65.1,104.46,low_stock,2026-11-26T14:15:35Z
+INV-0954,SKU-0954,Industrial Material 0954,Polymers,SUP-0954,303.8,liters,49.5,79.2,178.71,in_stock,2026-12-04T23:40:38Z
+INV-0955,SKU-0955,Industrial Material 0955,Consumables,SUP-0955,27.0,bars,42.7,68.3,87.31,low_stock,2026-12-11T19:14:04Z
+INV-0956,SKU-0956,Industrial Material 0956,Raw Metals,SUP-0956,411.8,kg,109.1,174.6,226.75,in_stock,2026-11-22T04:25:22Z
+INV-0957,SKU-0957,Industrial Material 0957,Spare Parts,SUP-0957,317.7,bars,60.4,96.6,79.14,in_stock,2026-11-29T09:48:58Z
+INV-0958,SKU-0958,Industrial Material 0958,Spare Parts,SUP-0958,535.7,liters,26.0,41.6,295.96,in_stock,2026-11-28T03:17:08Z
+INV-0959,SKU-0959,Industrial Material 0959,Raw Metals,SUP-0959,534.0,liters,32.2,51.5,68.69,in_stock,2026-12-11T02:37:34Z
+INV-0960,SKU-0960,Industrial Material 0960,Electronics,SUP-0960,74.8,units,119.8,191.7,52.48,low_stock,2026-11-16T22:45:41Z
+INV-0961,SKU-0961,Industrial Material 0961,Polymers,SUP-0961,487.2,kg,56.0,89.6,124.45,in_stock,2026-11-16T18:38:48Z
+INV-0962,SKU-0962,Industrial Material 0962,Raw Metals,SUP-0962,174.1,kg,72.4,115.8,151.33,in_stock,2026-12-04T10:20:05Z
+INV-0963,SKU-0963,Industrial Material 0963,Spare Parts,SUP-0963,280.7,kg,114.0,182.4,140.28,in_stock,2026-12-01T19:31:07Z
+INV-0964,SKU-0964,Industrial Material 0964,Spare Parts,SUP-0964,586.0,kits,71.1,113.8,227.41,in_stock,2026-12-05T12:24:07Z
+INV-0965,SKU-0965,Industrial Material 0965,Raw Metals,SUP-0965,222.5,kits,103.6,165.8,174.18,in_stock,2026-12-04T20:18:14Z
+INV-0966,SKU-0966,Industrial Material 0966,Electronics,SUP-0966,297.1,bars,104.2,166.7,229.29,in_stock,2026-11-21T08:46:42Z
+INV-0967,SKU-0967,Industrial Material 0967,Electronics,SUP-0967,45.3,kg,110.0,176.0,173.39,critical,2026-12-07T19:56:18Z
+INV-0968,SKU-0968,Industrial Material 0968,Polymers,SUP-0968,134.5,units,79.9,127.8,219.28,in_stock,2026-11-30T17:53:21Z
+INV-0969,SKU-0969,Industrial Material 0969,Electronics,SUP-0969,436.8,kits,65.6,105.0,216.3,in_stock,2026-12-04T05:11:57Z
+INV-0970,SKU-0970,Industrial Material 0970,Electronics,SUP-0970,370.4,kits,97.5,156.0,204.07,in_stock,2026-11-29T11:48:19Z
+INV-0971,SKU-0971,Industrial Material 0971,Polymers,SUP-0971,55.4,units,99.9,159.8,259.87,critical,2026-11-19T19:03:07Z
+INV-0972,SKU-0972,Industrial Material 0972,Electronics,SUP-0972,594.6,kits,97.1,155.4,190.39,in_stock,2026-12-02T06:25:19Z
+INV-0973,SKU-0973,Industrial Material 0973,Polymers,SUP-0973,32.4,kits,101.4,162.2,219.1,critical,2026-11-19T01:42:49Z
+INV-0974,SKU-0974,Industrial Material 0974,Raw Metals,SUP-0974,519.8,liters,116.5,186.4,134.47,in_stock,2026-11-19T04:23:43Z
+INV-0975,SKU-0975,Industrial Material 0975,Consumables,SUP-0975,316.1,bars,32.5,52.0,107.45,in_stock,2026-12-06T03:18:16Z
+INV-0976,SKU-0976,Industrial Material 0976,Electronics,SUP-0976,423.4,kg,63.4,101.4,50.78,in_stock,2026-12-10T08:54:30Z
+INV-0977,SKU-0977,Industrial Material 0977,Spare Parts,SUP-0977,330.6,kg,115.5,184.8,263.91,in_stock,2026-12-13T04:41:38Z
+INV-0978,SKU-0978,Industrial Material 0978,Polymers,SUP-0978,404.3,liters,92.2,147.5,228.9,in_stock,2026-12-04T15:45:54Z
+INV-0979,SKU-0979,Industrial Material 0979,Polymers,SUP-0979,95.7,units,107.3,171.7,96.04,low_stock,2026-11-14T08:54:05Z
+INV-0980,SKU-0980,Industrial Material 0980,Spare Parts,SUP-0980,19.3,units,108.0,172.8,275.56,critical,2026-11-25T19:05:00Z
+INV-0981,SKU-0981,Industrial Material 0981,Consumables,SUP-0981,39.0,bars,60.6,97.0,108.7,low_stock,2026-12-08T17:25:03Z
+INV-0982,SKU-0982,Industrial Material 0982,Spare Parts,SUP-0982,555.3,bars,104.7,167.5,195.58,in_stock,2026-11-24T13:57:36Z
+INV-0983,SKU-0983,Industrial Material 0983,Electronics,SUP-0983,496.5,bars,96.3,154.1,184.93,in_stock,2026-12-06T23:43:19Z
+INV-0984,SKU-0984,Industrial Material 0984,Spare Parts,SUP-0984,306.2,units,46.6,74.6,255.28,in_stock,2026-11-16T15:01:27Z
+INV-0985,SKU-0985,Industrial Material 0985,Electronics,SUP-0985,109.3,bars,22.9,36.6,65.31,in_stock,2026-11-20T09:49:00Z
+INV-0986,SKU-0986,Industrial Material 0986,Polymers,SUP-0986,208.1,units,36.2,57.9,170.41,in_stock,2026-12-05T11:48:59Z
+INV-0987,SKU-0987,Industrial Material 0987,Polymers,SUP-0987,225.4,liters,65.1,104.2,274.48,in_stock,2026-11-26T03:23:26Z
+INV-0988,SKU-0988,Industrial Material 0988,Consumables,SUP-0988,87.7,units,57.2,91.5,212.03,low_stock,2026-12-08T18:32:20Z
+INV-0989,SKU-0989,Industrial Material 0989,Polymers,SUP-0989,124.8,bars,108.9,174.2,24.03,low_stock,2026-12-04T13:29:25Z
+INV-0990,SKU-0990,Industrial Material 0990,Raw Metals,SUP-0990,587.5,liters,56.5,90.4,308.58,in_stock,2026-12-02T15:39:26Z
+INV-0991,SKU-0991,Industrial Material 0991,Polymers,SUP-0991,577.0,kg,42.2,67.5,125.27,in_stock,2026-11-22T08:40:55Z
+INV-0992,SKU-0992,Industrial Material 0992,Polymers,SUP-0992,6.2,kg,105.4,168.6,184.76,critical,2026-11-27T16:15:29Z
+INV-0993,SKU-0993,Industrial Material 0993,Consumables,SUP-0993,359.1,units,24.1,38.6,60.14,in_stock,2026-12-11T12:59:57Z
+INV-0994,SKU-0994,Industrial Material 0994,Consumables,SUP-0994,559.4,liters,86.2,137.9,116.81,in_stock,2026-12-02T22:24:07Z
+INV-0995,SKU-0995,Industrial Material 0995,Consumables,SUP-0995,367.9,units,36.2,57.9,235.72,in_stock,2026-12-09T11:34:56Z
+INV-0996,SKU-0996,Industrial Material 0996,Polymers,SUP-0996,313.3,units,69.5,111.2,151.57,in_stock,2026-12-07T02:54:44Z
+INV-0997,SKU-0997,Industrial Material 0997,Polymers,SUP-0997,567.4,kits,42.8,68.5,223.12,in_stock,2026-11-25T07:32:19Z
+INV-0998,SKU-0998,Industrial Material 0998,Consumables,SUP-0998,225.9,liters,65.8,105.3,63.36,in_stock,2026-12-09T18:30:12Z
+INV-0999,SKU-0999,Industrial Material 0999,Raw Metals,SUP-0999,503.4,bars,40.3,64.5,58.63,in_stock,2026-11-23T20:38:42Z
+INV-1000,SKU-1000,Industrial Material 1000,Raw Metals,SUP-1000,256.6,kg,96.4,154.2,22.83,in_stock,2026-11-21T08:35:28Z
